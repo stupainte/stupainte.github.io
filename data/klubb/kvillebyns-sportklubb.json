@@ -4,7 +4,7 @@
   "namn": "Kvillebyns Sportklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-16T12:20:52Z",
+ "uppdaterad": "2026-11-29T12:56:53Z",
  "lag": [
   {
    "namn": "Kvillebyns SK",
@@ -32,42 +32,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-11-28",
-   "tid": "10:00",
-   "serie_id": "367-7463-0",
-   "serie": "6-Nordvästra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 5",
-   "hemma": "Kvillebyns SK B",
-   "borta": "Skee IF",
-   "hemma_klubb": "Kvillebyns Sportklubb",
-   "borta_klubb": "Skee Idrottsförening",
-   "plats": "-",
-   "arrangor": "Kvillebyns Sportklubb",
-   "arrangorer": [
-    "Kvillebyns Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7"
-  },
-  {
-   "datum": "2026-11-28",
-   "tid": "14:00",
-   "serie_id": "367-7463-0",
-   "serie": "6-Nordvästra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Kvillebyns SK B",
-   "borta": "Stenungsunds BTF C",
-   "hemma_klubb": "Kvillebyns Sportklubb",
-   "borta_klubb": "Stenungsunds Bordtennisförening",
-   "plats": "-",
-   "arrangor": "Kvillebyns Sportklubb",
-   "arrangorer": [
-    "Kvillebyns Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "10:00",
@@ -741,93 +705,49 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1081/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-11-28",
+   "tid": "10:00",
+   "serie_id": "367-7463-0",
+   "serie": "6-Nordvästra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 5",
+   "hemma": "Kvillebyns SK B",
+   "borta": "Skee IF",
+   "hemma_klubb": "Kvillebyns Sportklubb",
+   "borta_klubb": "Skee Idrottsförening",
+   "plats": "-",
+   "arrangor": "Kvillebyns Sportklubb",
+   "arrangorer": [
+    "Kvillebyns Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-11-28",
+   "tid": "14:00",
+   "serie_id": "367-7463-0",
+   "serie": "6-Nordvästra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Kvillebyns SK B",
+   "borta": "Stenungsunds BTF C",
+   "hemma_klubb": "Kvillebyns Sportklubb",
+   "borta_klubb": "Stenungsunds Bordtennisförening",
+   "plats": "-",
+   "arrangor": "Kvillebyns Sportklubb",
+   "arrangorer": [
+    "Kvillebyns Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-11-28",
-   "platser": [
-    "-"
-   ],
-   "serier": [
-    "6-Nordvästra"
-   ],
-   "antal": 4,
-   "matcher": [
-    {
-     "datum": "2026-11-28",
-     "tid": "10:00",
-     "serie_id": "367-7463-0",
-     "serie": "6-Nordvästra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 5",
-     "hemma": "Kvillebyns SK B",
-     "borta": "Skee IF",
-     "hemma_klubb": "Kvillebyns Sportklubb",
-     "borta_klubb": "Skee Idrottsförening",
-     "plats": "-",
-     "arrangor": "Kvillebyns Sportklubb",
-     "arrangorer": [
-      "Kvillebyns Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7"
-    },
-    {
-     "datum": "2026-11-28",
-     "tid": "10:00",
-     "serie_id": "367-7463-0",
-     "serie": "6-Nordvästra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 5",
-     "hemma": "Varekils IF",
-     "borta": "Stenungsunds BTF C",
-     "hemma_klubb": "Varekils Idrottsförening",
-     "borta_klubb": "Stenungsunds Bordtennisförening",
-     "plats": "-",
-     "arrangor": "Kvillebyns Sportklubb",
-     "arrangorer": [
-      "Kvillebyns Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7"
-    },
-    {
-     "datum": "2026-11-28",
-     "tid": "14:00",
-     "serie_id": "367-7463-0",
-     "serie": "6-Nordvästra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "Varekils IF",
-     "borta": "Skee IF",
-     "hemma_klubb": "Varekils Idrottsförening",
-     "borta_klubb": "Skee Idrottsförening",
-     "plats": "-",
-     "arrangor": "Kvillebyns Sportklubb",
-     "arrangorer": [
-      "Kvillebyns Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7"
-    },
-    {
-     "datum": "2026-11-28",
-     "tid": "14:00",
-     "serie_id": "367-7463-0",
-     "serie": "6-Nordvästra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "Kvillebyns SK B",
-     "borta": "Stenungsunds BTF C",
-     "hemma_klubb": "Kvillebyns Sportklubb",
-     "borta_klubb": "Stenungsunds Bordtennisförening",
-     "plats": "-",
-     "arrangor": "Kvillebyns Sportklubb",
-     "arrangorer": [
-      "Kvillebyns Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-10",
    "platser": [
@@ -1300,6 +1220,17 @@
     },
     {
      "placering": 3,
+     "lag": "Kvillebyns SK B",
+     "klubb": "Kvillebyns Sportklubb",
+     "spelade": 6,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Uddevalla BTK B2",
      "klubb": "Uddevalla Bordtennisklubb",
      "spelade": 4,
@@ -1310,42 +1241,31 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
+     "placering": 5,
      "lag": "Stenungsunds BTF C",
      "klubb": "Stenungsunds Bordtennisförening",
-     "spelade": 4,
-     "vunna": 2,
+     "spelade": 6,
+     "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
-     "lag": "Kvillebyns SK B",
-     "klubb": "Kvillebyns Sportklubb",
-     "spelade": 4,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 4,
+     "forlorade": 3,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
      "lag": "Skee IF",
      "klubb": "Skee Idrottsförening",
-     "spelade": 4,
-     "vunna": 1,
+     "spelade": 6,
+     "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 2,
+     "forlorade": 4,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Varekils IF",
-     "klubb": "Varekils Idrottsförening",
+     "lag": "BTK Dalen C",
+     "klubb": "Bordtennisklubben Dalen",
      "spelade": 4,
      "vunna": 0,
      "oavgjorda": 0,
@@ -1355,12 +1275,12 @@
     },
     {
      "placering": 8,
-     "lag": "BTK Dalen C",
-     "klubb": "Bordtennisklubben Dalen",
-     "spelade": 4,
+     "lag": "Varekils IF",
+     "klubb": "Varekils Idrottsförening",
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 6,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

@@ -4,7 +4,7 @@
   "namn": "Västerås Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-23T13:57:03Z",
+ "uppdaterad": "2026-11-29T12:56:53Z",
  "lag": [
   {
    "namn": "Västerås 1",
@@ -1504,6 +1504,24 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/482/1060/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "482-7764-0",
+   "serie": "Division 5",
+   "evenemang": "Västmanlands Distriktsserier 2026-2027",
+   "omgang": "Round 4",
+   "hemma": "Hallstahammar",
+   "borta": "Västerås 8",
+   "hemma_klubb": "Hallstahammars Bordtennisklubb",
+   "borta_klubb": "Västerås Bordtennisklubb",
+   "plats": null,
+   "arrangor": null,
+   "arrangorer": [],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/482/1060/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   },
   {
    "datum": "",
@@ -4530,6 +4548,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Västerås 8",
+     "klubb": "Västerås Bordtennisklubb",
+     "spelade": 4,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Västerås 4",
      "klubb": "Västerås Bordtennisklubb",
      "spelade": 4,
@@ -4537,17 +4566,6 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 7,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Västerås 8",
-     "klubb": "Västerås Bordtennisklubb",
-     "spelade": 3,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -4640,8 +4658,8 @@
     },
     {
      "placering": 11,
-     "lag": "Hallstahammar",
-     "klubb": "Hallstahammars Bordtennisklubb",
+     "lag": "Västerås 6",
+     "klubb": "Västerås Bordtennisklubb",
      "spelade": 3,
      "vunna": 0,
      "oavgjorda": 0,
@@ -4651,12 +4669,12 @@
     },
     {
      "placering": 12,
-     "lag": "Västerås 6",
-     "klubb": "Västerås Bordtennisklubb",
-     "spelade": 3,
+     "lag": "Hallstahammar",
+     "klubb": "Hallstahammars Bordtennisklubb",
+     "spelade": 4,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

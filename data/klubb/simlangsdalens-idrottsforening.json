@@ -4,7 +4,7 @@
   "namn": "Simlångsdalens Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-27T13:26:30Z",
+ "uppdaterad": "2026-11-29T12:56:53Z",
  "lag": [
   {
    "namn": "Simlångsdalens IF",
@@ -57,24 +57,6 @@
     "Simlångsdalens Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1247/2/7/7"
-  },
-  {
-   "datum": "2026-12-06",
-   "tid": "19:00",
-   "serie_id": "411-10536-0",
-   "serie": "300-399 Södra Halland",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 1",
-   "hemma": "Simlångsdalens IF 1",
-   "borta": "Skedala BTK",
-   "hemma_klubb": "Simlångsdalens Idrottsförening",
-   "borta_klubb": "Skedala Bordtennisklubb",
-   "plats": "Simlångsdalen",
-   "arrangor": "Simlångsdalens Idrottsförening",
-   "arrangorer": [
-    "Simlångsdalens Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1969/2/7/7"
   },
   {
    "datum": "2026-12-13",
@@ -399,6 +381,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-11-28",
+   "tid": "09:45",
+   "serie_id": "411-10536-0",
+   "serie": "300-399 Södra Halland",
+   "evenemang": "Hallands Bordtennisförbund 2026-27",
+   "omgang": "Round 1",
+   "hemma": "Simlångsdalens IF 1",
+   "borta": "Skedala BTK",
+   "hemma_klubb": "Simlångsdalens Idrottsförening",
+   "borta_klubb": "Skedala Bordtennisklubb",
+   "plats": "Simlångsdalen",
+   "arrangor": "Simlångsdalens Idrottsförening",
+   "arrangorer": [
+    "Simlångsdalens Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1969/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-11-29",
    "tid": "19:00",
    "serie_id": "411-7590-0",
@@ -426,29 +428,10 @@
     "Simlångsdalen"
    ],
    "serier": [
-    "300-399 Södra Halland",
     "Division 5 Södra (1)"
    ],
-   "antal": 2,
+   "antal": 1,
    "matcher": [
-    {
-     "datum": "2026-12-06",
-     "tid": "19:00",
-     "serie_id": "411-10536-0",
-     "serie": "300-399 Södra Halland",
-     "evenemang": "Hallands Bordtennisförbund 2026-27",
-     "omgang": "Round 1",
-     "hemma": "Simlångsdalens IF 1",
-     "borta": "Skedala BTK",
-     "hemma_klubb": "Simlångsdalens Idrottsförening",
-     "borta_klubb": "Skedala Bordtennisklubb",
-     "plats": "Simlångsdalen",
-     "arrangor": "Simlångsdalens Idrottsförening",
-     "arrangorer": [
-      "Simlångsdalens Idrottsförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1969/2/7/7"
-    },
     {
      "datum": "2026-12-06",
      "tid": "19:00",
@@ -611,6 +594,17 @@
     },
     {
      "placering": 2,
+     "lag": "Simlångsdalens IF 1",
+     "klubb": "Simlångsdalens Idrottsförening",
+     "spelade": 1,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Markaryds BTK 3",
      "klubb": "Markaryds Bordtennisklubb",
      "spelade": 0,
@@ -621,7 +615,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 3,
+     "placering": 4,
      "lag": "Halmstad BTK 3",
      "klubb": "Halmstad Bordtennisklubb",
      "spelade": 0,
@@ -632,29 +626,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
-     "lag": "Simlångsdalens IF 1",
-     "klubb": "Simlångsdalens Idrottsförening",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 5,
-     "lag": "Skedala BTK",
-     "klubb": "Skedala Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
      "lag": "Vakant",
      "klubb": "Vakant",
      "spelade": 0,
@@ -665,13 +637,24 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 7,
+     "placering": 6,
      "lag": "Falkenbergs BTK",
      "klubb": "Falkenbergs Bordtennisklubb",
      "spelade": 0,
      "vunna": 0,
      "oavgjorda": 0,
      "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
+     "lag": "Skedala BTK",
+     "klubb": "Skedala Bordtennisklubb",
+     "spelade": 1,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     },

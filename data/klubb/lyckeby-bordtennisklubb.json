@@ -4,7 +4,7 @@
   "namn": "Lyckeby Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-27T13:26:30Z",
+ "uppdaterad": "2026-11-29T12:56:53Z",
  "lag": [
   {
    "namn": "Lyckeby BTK",
@@ -152,24 +152,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-11-29",
-   "tid": "13:00",
-   "serie_id": "372-6762-0",
-   "serie": "DIV 4 SÖDRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Nävragöls BK ",
-   "borta": "Lyckeby BTK D",
-   "hemma_klubb": "Nävragöls Bollklubb",
-   "borta_klubb": "Lyckeby Bordtennisklubb",
-   "plats": "Ekegården",
-   "arrangor": "Nävragöls Bollklubb",
-   "arrangorer": [
-    "Nävragöls Bollklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1104/2/7/7"
-  },
   {
    "datum": "2026-11-29",
    "tid": "13:00",
@@ -3599,6 +3581,26 @@
   {
    "datum": "2026-11-29",
    "tid": "13:00",
+   "serie_id": "372-6762-0",
+   "serie": "DIV 4 SÖDRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Nävragöls BK ",
+   "borta": "Lyckeby BTK D",
+   "hemma_klubb": "Nävragöls Bollklubb",
+   "borta_klubb": "Lyckeby Bordtennisklubb",
+   "plats": "Ekegården",
+   "arrangor": "Nävragöls Bollklubb",
+   "arrangorer": [
+    "Nävragöls Bollklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1104/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-11-29",
+   "tid": "13:00",
    "serie_id": "372-6735-0",
    "serie": "Div 6 Syd/ÖSTRA",
    "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
@@ -5886,11 +5888,11 @@
      "placering": 1,
      "lag": "Lyckeby BTK D",
      "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 5,
+     "spelade": 6,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
@@ -5906,8 +5908,8 @@
     },
     {
      "placering": 3,
-     "lag": "Nävragöls BK ",
-     "klubb": "Nävragöls Bollklubb",
+     "lag": "Kyrkhults BTK A",
+     "klubb": "Kyrkhults Bordtennisklubb",
      "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
@@ -5917,12 +5919,12 @@
     },
     {
      "placering": 4,
-     "lag": "Kyrkhults BTK A",
-     "klubb": "Kyrkhults Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Nävragöls BK ",
+     "klubb": "Nävragöls Bollklubb",
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
@@ -6208,8 +6210,8 @@
     },
     {
      "placering": 4,
-     "lag": "Lyckeby BTK K",
-     "klubb": "Lyckeby Bordtennisklubb",
+     "lag": "Damnäs IF B",
+     "klubb": "Damsnäs Idrottsförening",
      "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
@@ -6219,13 +6221,13 @@
     },
     {
      "placering": 5,
-     "lag": "Damnäs IF B",
-     "klubb": "Damsnäs Idrottsförening",
-     "spelade": 5,
-     "vunna": 2,
+     "lag": "Lyckeby BTK K",
+     "klubb": "Lyckeby Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -6254,10 +6256,10 @@
      "placering": 8,
      "lag": "Sölvesborgs BTK B",
      "klubb": "Sölvesborgs Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 1,
      "setdiff": "0–0"
     }
@@ -6296,22 +6298,22 @@
      "placering": 3,
      "lag": "Nävragöls BK B",
      "klubb": "Nävragöls Bollklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 7,
+     "forlorade": 3,
+     "matchpoang": 8,
      "setdiff": "528–0"
     },
     {
      "placering": 4,
      "lag": "Kosta SK D",
      "klubb": "Kosta Sportklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 7,
+     "forlorade": 3,
+     "matchpoang": 8,
      "setdiff": "528–0"
     },
     {

@@ -4,7 +4,7 @@
   "namn": "Rudalens Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-26T13:29:19Z",
+ "uppdaterad": "2026-11-29T12:56:53Z",
  "lag": [
   {
    "namn": "Rudalen Blå Äldre",
@@ -128,25 +128,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-11-28",
-   "tid": "12:00",
-   "serie_id": "371-7239-0",
-   "serie": "Division 7",
-   "evenemang": " Göteborgs Distriktserie",
-   "omgang": "Round 4",
-   "hemma": "Lindome BTK C",
-   "borta": "Rudalens IF B",
-   "hemma_klubb": "Lindome Bordtennisklubb",
-   "borta_klubb": "Rudalens Idrottsförening",
-   "plats": "Almåshallen",
-   "arrangor": "Göteborgs Bordtennisförbund / Lindome Bordtennisklubb",
-   "arrangorer": [
-    "Göteborgs Bordtennisförbund",
-    "Lindome Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1062/2/7/7"
-  },
   {
    "datum": "2026-11-29",
    "tid": "12:30",
@@ -2295,6 +2276,27 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1062/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-11-28",
+   "tid": "12:00",
+   "serie_id": "371-7239-0",
+   "serie": "Division 7",
+   "evenemang": " Göteborgs Distriktserie",
+   "omgang": "Round 4",
+   "hemma": "Lindome BTK C",
+   "borta": "Rudalens IF B",
+   "hemma_klubb": "Lindome Bordtennisklubb",
+   "borta_klubb": "Rudalens Idrottsförening",
+   "plats": "Almåshallen",
+   "arrangor": "Göteborgs Bordtennisförbund / Lindome Bordtennisklubb",
+   "arrangorer": [
+    "Göteborgs Bordtennisförbund",
+    "Lindome Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1062/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -3153,28 +3155,6 @@
     },
     {
      "placering": 3,
-     "lag": "Askims BTK D",
-     "klubb": "Askims Bordtennisklubb",
-     "spelade": 2,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 1,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Lindome BTK C",
-     "klubb": "Lindome Bordtennisklubb",
-     "spelade": 2,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
      "lag": "Rudalens IF B",
      "klubb": "Rudalens Idrottsförening",
      "spelade": 1,
@@ -3185,7 +3165,18 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 6,
+     "placering": 4,
+     "lag": "Askims BTK D",
+     "klubb": "Askims Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 1,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Kungälvs BTK E",
      "klubb": "Kungälvs Bordtennisklubb",
      "spelade": 1,
@@ -3196,7 +3187,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 7,
+     "placering": 6,
      "lag": "Romelanda UF",
      "klubb": "Romelanda Ungdomsförening",
      "spelade": 0,
@@ -3207,13 +3198,24 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 8,
+     "placering": 7,
      "lag": "BTK Linné I",
      "klubb": "Bordtennisklubben Linné",
      "spelade": 1,
      "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 8,
+     "lag": "Lindome BTK C",
+     "klubb": "Lindome Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 1,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

@@ -4,7 +4,7 @@
   "namn": "FIFH Malmö Parasportförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-28T12:42:59Z",
+ "uppdaterad": "2026-11-29T12:56:53Z",
  "lag": [
   {
    "namn": "FIFH Malmö",
@@ -32,60 +32,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-11-28",
-   "tid": "10:00",
-   "serie_id": "605-10459-0",
-   "serie": "Ungdom L",
-   "evenemang": "Skånes ungdomsserier",
-   "omgang": "Round 1",
-   "hemma": "FIFH Malmö",
-   "borta": "BTK Kävlinge U3",
-   "hemma_klubb": "FIFH Malmö Parasportförening",
-   "borta_klubb": "Bordtennisklubben Kävlinge",
-   "plats": "Solanumhallen, Sockervägen i Kävlinge.",
-   "arrangor": "Bordtennisklubben Kävlinge",
-   "arrangorer": [
-    "Bordtennisklubben Kävlinge"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1863/2/7/7"
-  },
-  {
-   "datum": "2026-11-28",
-   "tid": "11:30",
-   "serie_id": "605-10459-0",
-   "serie": "Ungdom L",
-   "evenemang": "Skånes ungdomsserier",
-   "omgang": "Round 2",
-   "hemma": "Limhamns BTK U6",
-   "borta": "FIFH Malmö",
-   "hemma_klubb": "Limhamns Bordtennisklubb",
-   "borta_klubb": "FIFH Malmö Parasportförening",
-   "plats": "Solanumhallen, Sockervägen i Kävlinge.",
-   "arrangor": "Bordtennisklubben Kävlinge",
-   "arrangorer": [
-    "Bordtennisklubben Kävlinge"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1863/2/7/7"
-  },
-  {
-   "datum": "2026-11-28",
-   "tid": "13:00",
-   "serie_id": "605-10459-0",
-   "serie": "Ungdom L",
-   "evenemang": "Skånes ungdomsserier",
-   "omgang": "Round 3",
-   "hemma": "FIFH Malmö",
-   "borta": "Limhamns BTK U7",
-   "hemma_klubb": "FIFH Malmö Parasportförening",
-   "borta_klubb": "Limhamns Bordtennisklubb",
-   "plats": "Solanumhallen, Sockervägen i Kävlinge.",
-   "arrangor": "Bordtennisklubben Kävlinge",
-   "arrangorer": [
-    "Bordtennisklubben Kävlinge"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1863/2/7/7"
-  },
   {
    "datum": "2026-12-02",
    "tid": "18:30",
@@ -592,6 +538,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1481/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-11-28",
+   "tid": "11:30",
+   "serie_id": "605-10459-0",
+   "serie": "Ungdom L",
+   "evenemang": "Skånes ungdomsserier",
+   "omgang": "Round 2",
+   "hemma": "Limhamns BTK U6",
+   "borta": "FIFH Malmö",
+   "hemma_klubb": "Limhamns Bordtennisklubb",
+   "borta_klubb": "FIFH Malmö Parasportförening",
+   "plats": "Solanumhallen, Sockervägen i Kävlinge.",
+   "arrangor": "Bordtennisklubben Kävlinge",
+   "arrangorer": [
+    "Bordtennisklubben Kävlinge"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1863/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-11-28",
+   "tid": "13:00",
+   "serie_id": "605-10459-0",
+   "serie": "Ungdom L",
+   "evenemang": "Skånes ungdomsserier",
+   "omgang": "Round 3",
+   "hemma": "FIFH Malmö",
+   "borta": "Limhamns BTK U7",
+   "hemma_klubb": "FIFH Malmö Parasportförening",
+   "borta_klubb": "Limhamns Bordtennisklubb",
+   "plats": "Solanumhallen, Sockervägen i Kävlinge.",
+   "arrangor": "Bordtennisklubben Kävlinge",
+   "arrangorer": [
+    "Bordtennisklubben Kävlinge"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1863/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -632,50 +618,50 @@
    "serie": "Ungdom L",
    "evenemang": "Skånes ungdomsserier",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1863/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Limhamns BTK U6",
+     "lag": "Limhamns BTK U7",
      "klubb": "Limhamns Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 3,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "FIFH Malmö",
-     "klubb": "FIFH Malmö Parasportförening",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Kvarnby AK U5",
+     "klubb": "Kvarnby Atletklubb",
+     "spelade": 2,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Kvarnby AK U5",
-     "klubb": "Kvarnby Atletklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "FIFH Malmö",
+     "klubb": "FIFH Malmö Parasportförening",
+     "spelade": 2,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "IFK Lund U8",
-     "klubb": "IFK Lund Bordtennis",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Limhamns BTK U6",
+     "klubb": "Limhamns Bordtennisklubb",
+     "spelade": 3,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 2,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -691,12 +677,12 @@
     },
     {
      "placering": 6,
-     "lag": "Limhamns BTK U7",
-     "klubb": "Limhamns Bordtennisklubb",
-     "spelade": 0,
+     "lag": "IFK Lund U8",
+     "klubb": "IFK Lund Bordtennis",
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 2,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
