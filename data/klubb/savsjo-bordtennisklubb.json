@@ -4,7 +4,7 @@
   "namn": "Sävsjö Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-29T12:56:53Z",
+ "uppdaterad": "2026-11-30T14:47:10Z",
  "lag": [
   {
    "namn": "Sävsjö BTK A",
@@ -24,24 +24,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-11-29",
-   "tid": "18:00",
-   "serie_id": "372-6633-0",
-   "serie": "DIV 4 NORRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Huskvarna Södra IS B",
-   "borta": "Sävsjö BTK A",
-   "hemma_klubb": "Huskvarna Södra Idrottssällskap",
-   "borta_klubb": "Sävsjö Bordtennisklubb",
-   "plats": "Huskvarna Sporthall",
-   "arrangor": "Huskvarna Södra Idrottssällskap",
-   "arrangorer": [
-    "Huskvarna Södra Idrottssällskap"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "13:00",
@@ -513,41 +495,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1178/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-11-29",
+   "tid": "18:00",
+   "serie_id": "372-6633-0",
+   "serie": "DIV 4 NORRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Huskvarna Södra IS B",
+   "borta": "Sävsjö BTK A",
+   "hemma_klubb": "Huskvarna Södra Idrottssällskap",
+   "borta_klubb": "Sävsjö Bordtennisklubb",
+   "plats": "Huskvarna Sporthall",
+   "arrangor": "Huskvarna Södra Idrottssällskap",
+   "arrangorer": [
+    "Huskvarna Södra Idrottssällskap"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-11-29",
-   "platser": [
-    "Sandsjöfors Sporthall"
-   ],
-   "serier": [
-    "DIV 5 NORRA"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-11-29",
-     "tid": "13:00",
-     "serie_id": "372-6739-0",
-     "serie": "DIV 5 NORRA",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "Sävsjö BTK B",
-     "borta": "KFUM Jönköping IAS E",
-     "hemma_klubb": "Sävsjö Bordtennisklubb",
-     "borta_klubb": "KFUM Jönköping",
-     "plats": "Sandsjöfors Sporthall",
-     "arrangor": "Sävsjö Bordtennisklubb",
-     "arrangorer": [
-      "Sävsjö Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1178/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    }
-   ]
-  },
   {
    "datum": "2026-12-13",
    "platser": [
@@ -809,65 +779,65 @@
      "placering": 1,
      "lag": "Huskvarna Södra IS B",
      "klubb": "Huskvarna Södra Idrottssällskap",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 8,
+     "forlorade": 2,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Sävsjö BTK A",
      "klubb": "Sävsjö Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 8,
+     "forlorade": 2,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Tranås BTK A",
      "klubb": "Tranås Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "KFUM Jönköping IA D",
+     "lag": "KFUM Jönköping IA C",
      "klubb": "KFUM Jönköping",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 7,
+     "forlorade": 3,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "KFUM Jönköping IA C",
+     "lag": "KFUM Jönköping IA D",
      "klubb": "KFUM Jönköping",
-     "spelade": 5,
-     "vunna": 2,
+     "spelade": 6,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 6,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
      "lag": "Bruzaholms SK A",
      "klubb": "Bruzaholms Sportklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -961,10 +931,10 @@
      "placering": 6,
      "lag": "Ölmstad IF A",
      "klubb": "Ölmstad Idrottsällskap",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -972,11 +942,11 @@
      "placering": 7,
      "lag": "BTK Final B",
      "klubb": "Bordtennisklubben Final",
-     "spelade": 5,
-     "vunna": 0,
+     "spelade": 6,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     }
    ]

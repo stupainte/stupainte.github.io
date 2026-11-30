@@ -4,7 +4,7 @@
   "namn": "Sjömarkens Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-28T12:42:59Z",
+ "uppdaterad": "2026-11-30T14:47:10Z",
  "lag": [
   {
    "namn": "Sjömarkens BTK",
@@ -88,24 +88,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-11-29",
-   "tid": "11:00",
-   "serie_id": "367-7457-0",
-   "serie": "6-Södra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Byttorps IF C1",
-   "borta": "Sjömarkens BTK C",
-   "hemma_klubb": "Byttorps Idrottsförening",
-   "borta_klubb": "Sjömarkens Bordtennisklubb",
-   "plats": "-",
-   "arrangor": "Byttorps Idrottsförening",
-   "arrangorer": [
-    "Byttorps Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1367/2/7/7"
-  },
   {
    "datum": "2026-12-03",
    "tid": "10:00",
@@ -1813,6 +1795,26 @@
   },
   {
    "datum": "2026-11-15",
+   "tid": "11:00",
+   "serie_id": "367-7473-0",
+   "serie": "7-Södra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 5",
+   "hemma": "Sjömarkens BTK D1",
+   "borta": "Mariedals IK E2",
+   "hemma_klubb": "Sjömarkens Bordtennisklubb",
+   "borta_klubb": "Mariedals Idrottsklubb",
+   "plats": "-",
+   "arrangor": "Sjömarkens Bordtennisklubb",
+   "arrangorer": [
+    "Sjömarkens Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1371/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
+   "datum": "2026-11-15",
    "tid": "12:00",
    "serie_id": "367-7709-0",
    "serie": "Höst Ungd U-Södra",
@@ -2030,6 +2032,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1371/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-11-29",
+   "tid": "11:00",
+   "serie_id": "367-7457-0",
+   "serie": "6-Södra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Byttorps IF C1",
+   "borta": "Sjömarkens BTK C",
+   "hemma_klubb": "Byttorps Idrottsförening",
+   "borta_klubb": "Sjömarkens Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Byttorps Idrottsförening",
+   "arrangorer": [
+    "Byttorps Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1367/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -2806,11 +2828,11 @@
      "placering": 3,
      "lag": "Sandareds BTK",
      "klubb": "Sandareds Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -2850,10 +2872,10 @@
      "placering": 7,
      "lag": "Byttorps IF",
      "klubb": "Byttorps Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -2903,11 +2925,11 @@
      "placering": 3,
      "lag": "Kinna BTK B2",
      "klubb": "Kinna Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -2934,23 +2956,23 @@
     },
     {
      "placering": 6,
-     "lag": "Sjömarkens BTK C",
-     "klubb": "Sjömarkens Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 1,
+     "lag": "Byttorps IF C1",
+     "klubb": "Byttorps Idrottsförening",
+     "spelade": 7,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 2,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Byttorps IF C1",
-     "klubb": "Byttorps Idrottsförening",
-     "spelade": 6,
+     "lag": "Sjömarkens BTK C",
+     "klubb": "Sjömarkens Bordtennisklubb",
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -2958,10 +2980,10 @@
      "placering": 8,
      "lag": "Sandareds BTK C",
      "klubb": "Sandareds Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -3000,11 +3022,11 @@
      "placering": 3,
      "lag": "Mariedals IK E2",
      "klubb": "Mariedals Idrottsklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
+     "forlorade": 3,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -3022,11 +3044,11 @@
      "placering": 5,
      "lag": "Sjömarkens BTK D1",
      "klubb": "Sjömarkens Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 6,
+     "forlorade": 5,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {

@@ -4,7 +4,7 @@
   "namn": "IFK Klagshamn"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-29T12:56:53Z",
+ "uppdaterad": "2026-11-30T14:47:10Z",
  "lag": [
   {
    "namn": "IFK Klagshamn Blå",
@@ -300,6 +300,26 @@
   },
   {
    "datum": "2026-11-28",
+   "tid": "10:00",
+   "serie_id": "605-10439-0",
+   "serie": "Ungdom G",
+   "evenemang": "Skånes ungdomsserier",
+   "omgang": "Round 1",
+   "hemma": "Kvarnby AK U2",
+   "borta": "IFK Klagshamn Blå",
+   "hemma_klubb": "Kvarnby Atletklubb",
+   "borta_klubb": "IFK Klagshamn",
+   "plats": "Sandbäckskolans gymnastiksal, Sjöbo.",
+   "arrangor": "Sjöbo Bordtennisklubb",
+   "arrangorer": [
+    "Sjöbo Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1858/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-11-28",
    "tid": "11:30",
    "serie_id": "605-10421-0",
    "serie": "Ungdom F",
@@ -320,6 +340,26 @@
   },
   {
    "datum": "2026-11-28",
+   "tid": "11:30",
+   "serie_id": "605-10439-0",
+   "serie": "Ungdom G",
+   "evenemang": "Skånes ungdomsserier",
+   "omgang": "Round 2",
+   "hemma": "IFK Klagshamn Blå",
+   "borta": "Tomelilla AIS U1",
+   "hemma_klubb": "IFK Klagshamn",
+   "borta_klubb": "Tomelilla Allmänna IS",
+   "plats": "Sandbäckskolans gymnastiksal, Sjöbo.",
+   "arrangor": "Sjöbo Bordtennisklubb",
+   "arrangorer": [
+    "Sjöbo Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1858/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-11-28",
    "tid": "13:00",
    "serie_id": "605-10421-0",
    "serie": "Ungdom F",
@@ -335,6 +375,26 @@
     "Bjärreds Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1857/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-11-28",
+   "tid": "13:00",
+   "serie_id": "605-10439-0",
+   "serie": "Ungdom G",
+   "evenemang": "Skånes ungdomsserier",
+   "omgang": "Round 3",
+   "hemma": "Sjöbo BTK U1",
+   "borta": "IFK Klagshamn Blå",
+   "hemma_klubb": "Sjöbo Bordtennisklubb",
+   "borta_klubb": "IFK Klagshamn",
+   "plats": "Sandbäckskolans gymnastiksal, Sjöbo.",
+   "arrangor": "Sjöbo Bordtennisklubb",
+   "arrangorer": [
+    "Sjöbo Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1858/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
   }
@@ -771,72 +831,72 @@
    "serie": "Ungdom G",
    "evenemang": "Skånes ungdomsserier",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1858/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Kvarnby AK U2",
-     "klubb": "Kvarnby Atletklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Tomelilla AIS U1",
+     "klubb": "Tomelilla Allmänna IS",
+     "spelade": 3,
+     "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Sjöbo BTK U1",
-     "klubb": "Sjöbo Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Limhamns BTK U3",
+     "klubb": "Limhamns Bordtennisklubb",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Limhamns BTK U3",
-     "klubb": "Limhamns Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "IF Ale U1",
+     "klubb": "Idrottsföreningen Ale",
+     "spelade": 2,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "Tomelilla AIS U1",
-     "klubb": "Tomelilla Allmänna IS",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Kvarnby AK U2",
+     "klubb": "Kvarnby Atletklubb",
+     "spelade": 2,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "IF Ale U1",
-     "klubb": "Idrottsföreningen Ale",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "IFK Klagshamn Blå",
+     "klubb": "IFK Klagshamn",
+     "spelade": 3,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 2,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
-     "lag": "IFK Klagshamn Blå",
-     "klubb": "IFK Klagshamn",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Sjöbo BTK U1",
+     "klubb": "Sjöbo Bordtennisklubb",
+     "spelade": 3,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 2,
+     "matchpoang": 2,
      "setdiff": "0–0"
     }
    ]
