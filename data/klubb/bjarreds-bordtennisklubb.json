@@ -4,7 +4,7 @@
   "namn": "Bjärreds Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-30T14:47:10Z",
+ "uppdaterad": "2026-12-01T22:07:53Z",
  "lag": [
   {
    "namn": "Bjärreds BTK",
@@ -88,24 +88,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-11-30",
-   "tid": "13:00",
-   "serie_id": "573-8710-0",
-   "serie": "Pensionärsserier",
-   "evenemang": "Skåneserier Pensionär",
-   "omgang": "Round 6",
-   "hemma": "Bjärreds BTK V2",
-   "borta": "Pensionärernas BTK i Helsingborg 2",
-   "hemma_klubb": "Bjärreds Bordtennisklubb",
-   "borta_klubb": "Pensionärernas Bordtennisklubb i Helsingborg",
-   "plats": "Sågen-Möjligheternas hus Ängelholmsgatan 1-9 26433 Klippan",
-   "arrangor": "Klippans Bordtennisklubb",
-   "arrangorer": [
-    "Klippans Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/573/1072/2/7/7"
-  },
   {
    "datum": "2026-12-09",
    "tid": "18:00",
@@ -1701,6 +1683,26 @@
    "serie": "Pensionärsserier",
    "evenemang": "Skåneserier Pensionär",
    "omgang": "Round 6",
+   "hemma": "Bjärreds BTK V2",
+   "borta": "Pensionärernas BTK i Helsingborg 2",
+   "hemma_klubb": "Bjärreds Bordtennisklubb",
+   "borta_klubb": "Pensionärernas Bordtennisklubb i Helsingborg",
+   "plats": "Sågen-Möjligheternas hus Ängelholmsgatan 1-9 26433 Klippan",
+   "arrangor": "Klippans Bordtennisklubb",
+   "arrangorer": [
+    "Klippans Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/573/1072/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-11-30",
+   "tid": "13:00",
+   "serie_id": "573-8710-0",
+   "serie": "Pensionärsserier",
+   "evenemang": "Skåneserier Pensionär",
+   "omgang": "Round 6",
    "hemma": "Bjärreds BTK V1",
    "borta": "Skurups BTK",
    "hemma_klubb": "Bjärreds Bordtennisklubb",
@@ -2521,6 +2523,17 @@
     },
     {
      "placering": 3,
+     "lag": "Vellinge Näset BTK U3",
+     "klubb": "Vellinge Näsets Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 2,
+     "setdiff": "165–0"
+    },
+    {
+     "placering": 4,
      "lag": "Skurups BTK U2",
      "klubb": "Skurups Bordtennisklubb",
      "spelade": 3,
@@ -2528,18 +2541,7 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 2,
-     "setdiff": "99–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Vellinge Näset BTK U3",
-     "klubb": "Vellinge Näsets Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
+     "setdiff": "165–0"
     },
     {
      "placering": 5,
@@ -2556,17 +2558,17 @@
      "placering": 6,
      "lag": "Kvarnby AK U6",
      "klubb": "Kvarnby Atletklubb",
-     "spelade": 1,
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 0,
-     "setdiff": "0–99"
+     "setdiff": "0–330"
     },
     {
      "placering": 7,
-     "lag": "Tomelilla AIS U2",
-     "klubb": "Tomelilla Allmänna IS",
+     "lag": "Bjärnums BTK U3",
+     "klubb": "Bjärnums Bordtennisklubb",
      "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
@@ -2576,12 +2578,12 @@
     },
     {
      "placering": 8,
-     "lag": "Bjärnums BTK U3",
-     "klubb": "Bjärnums Bordtennisklubb",
-     "spelade": 2,
+     "lag": "Tomelilla AIS U2",
+     "klubb": "Tomelilla Allmänna IS",
+     "spelade": 3,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -2631,11 +2633,11 @@
      "placering": 4,
      "lag": "Pensionärernas BTK i Helsingborg 2",
      "klubb": "Pensionärernas Bordtennisklubb i Helsingborg",
-     "spelade": 4,
-     "vunna": 2,
+     "spelade": 5,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -2651,17 +2653,6 @@
     },
     {
      "placering": 6,
-     "lag": "Bjärreds BTK V2",
-     "klubb": "Bjärreds Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
      "lag": "Klippans BTK V2",
      "klubb": "Klippans Bordtennisklubb",
      "spelade": 5,
@@ -2672,13 +2663,24 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 8,
+     "placering": 7,
      "lag": "SK Hakoah",
      "klubb": "Sportklubben Hakoah",
      "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 4,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 8,
+     "lag": "Bjärreds BTK V2",
+     "klubb": "Bjärreds Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -2704,6 +2706,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Malmö IF E",
+     "klubb": "Malmö Idrottsförening",
+     "spelade": 4,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Kvarnby AK B",
      "klubb": "Kvarnby Atletklubb",
      "spelade": 5,
@@ -2711,17 +2724,6 @@
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 7,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Malmö IF E",
-     "klubb": "Malmö Idrottsförening",
-     "spelade": 3,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -2739,10 +2741,10 @@
      "placering": 4,
      "lag": "Skurups BTK B",
      "klubb": "Skurups Bordtennisklubb",
-     "spelade": 3,
+     "spelade": 4,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 4,
      "setdiff": "0–0"
     },

@@ -4,7 +4,7 @@
   "namn": "Stockholms-Postens IK"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-30T14:47:10Z",
+ "uppdaterad": "2026-12-01T22:07:53Z",
  "lag": [
   {
    "namn": "St.-Postens IK",
@@ -16,25 +16,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-01",
-   "tid": "12:30",
-   "serie_id": "464-7789-0",
-   "serie": "Pensionär Serie D Södra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "St.-Postens IK",
-   "borta": "Ingarö IF B",
-   "hemma_klubb": "Stockholms-Postens IK",
-   "borta_klubb": "Ingarö Idrottsförening",
-   "plats": "Arrangörs hall",
-   "arrangor": "Stockholms-Postens IK / Ingarö Idrottsförening",
-   "arrangorer": [
-    "Stockholms-Postens IK",
-    "Ingarö Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7"
-  },
   {
    "datum": "2026-12-10",
    "tid": "09:00",
@@ -293,6 +274,27 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-01",
+   "tid": "12:30",
+   "serie_id": "464-7789-0",
+   "serie": "Pensionär Serie D Södra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "St.-Postens IK",
+   "borta": "Ingarö IF B",
+   "hemma_klubb": "Stockholms-Postens IK",
+   "borta_klubb": "Ingarö Idrottsförening",
+   "plats": "Arrangörs hall",
+   "arrangor": "Stockholms-Postens IK / Ingarö Idrottsförening",
+   "arrangorer": [
+    "Stockholms-Postens IK",
+    "Ingarö Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -323,7 +325,9 @@
       "Stockholms-Postens IK",
       "Ingarö Idrottsförening"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     }
    ]
   },
@@ -586,6 +590,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Hammarby IF BTF C",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 5,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Fältöverstens BTK B",
      "klubb": "Fältöverstens Bordtennisklubb",
      "spelade": 5,
@@ -596,35 +611,24 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
-     "lag": "Hammarby IF BTF C",
-     "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 4,
+     "placering": 3,
+     "lag": "St.-Postens IK",
+     "klubb": "Stockholms-Postens IK",
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 6,
+     "forlorade": 3,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
-     "placering": 3,
+     "placering": 4,
      "lag": "Solna BTK A2",
      "klubb": "Solna Bordtennisklubb",
      "spelade": 4,
      "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "St.-Postens IK",
-     "klubb": "Stockholms-Postens IK",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
      "matchpoang": 5,
      "setdiff": "0–0"
     },
@@ -643,10 +647,10 @@
      "placering": 6,
      "lag": "Norrtulls SK A1",
      "klubb": "Norrtulls Sportklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -665,10 +669,10 @@
      "placering": 8,
      "lag": "Ingarö IF B",
      "klubb": "Ingarö Idrottsförening",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

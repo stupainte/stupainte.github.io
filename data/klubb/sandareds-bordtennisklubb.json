@@ -4,7 +4,7 @@
   "namn": "Sandareds Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-30T14:47:10Z",
+ "uppdaterad": "2026-12-01T22:07:53Z",
  "lag": [
   {
    "namn": "Sandareds BTK",
@@ -64,24 +64,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-01",
-   "tid": "18:00",
-   "serie_id": "367-6454-0",
-   "serie": "Div 5 Södra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 8",
-   "hemma": "Sandareds BTK B",
-   "borta": "Kinna BTK",
-   "hemma_klubb": "Sandareds Bordtennisklubb",
-   "borta_klubb": "Kinna Bordtennisklubb",
-   "plats": "-",
-   "arrangor": "Sandareds Bordtennisklubb",
-   "arrangorer": [
-    "Sandareds Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1244/2/7/7"
-  },
   {
    "datum": "2026-12-03",
    "tid": "18:00",
@@ -1497,6 +1479,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1367/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-01",
+   "tid": "18:00",
+   "serie_id": "367-6454-0",
+   "serie": "Div 5 Södra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 8",
+   "hemma": "Sandareds BTK B",
+   "borta": "Kinna BTK",
+   "hemma_klubb": "Sandareds Bordtennisklubb",
+   "borta_klubb": "Kinna Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Sandareds Bordtennisklubb",
+   "arrangorer": [
+    "Sandareds Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1244/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -1526,7 +1528,9 @@
      "arrangorer": [
       "Sandareds Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1244/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1244/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     }
    ]
   },
@@ -2600,13 +2604,13 @@
     },
     {
      "placering": 5,
-     "lag": "Kinna BTK",
-     "klubb": "Kinna Bordtennisklubb",
-     "spelade": 7,
-     "vunna": 1,
+     "lag": "Sandareds BTK B",
+     "klubb": "Sandareds Bordtennisklubb",
+     "spelade": 3,
+     "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
-     "matchpoang": 5,
+     "forlorade": 3,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -2622,13 +2626,13 @@
     },
     {
      "placering": 7,
-     "lag": "Sandareds BTK B",
-     "klubb": "Sandareds Bordtennisklubb",
-     "spelade": 3,
-     "vunna": 0,
+     "lag": "Kinna BTK",
+     "klubb": "Kinna Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 2,
+     "forlorade": 6,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {

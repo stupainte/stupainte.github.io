@@ -4,7 +4,7 @@
   "namn": "Huddinge Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-30T14:47:10Z",
+ "uppdaterad": "2026-12-01T22:07:53Z",
  "lag": [
   {
    "namn": "Huddinge BTK",
@@ -40,24 +40,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-01",
-   "tid": "19:30",
-   "serie_id": "464-7780-0",
-   "serie": "Div 4 Södra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Ängby SK D2",
-   "borta": "Huddinge BTK",
-   "hemma_klubb": "Ängby Sportklubb",
-   "borta_klubb": "Huddinge Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Ängby Sportklubb",
-   "arrangorer": [
-    "Ängby Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1533/2/7/7"
-  },
   {
    "datum": "2026-12-04",
    "tid": "19:00",
@@ -1031,6 +1013,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-01",
+   "tid": "19:30",
+   "serie_id": "464-7780-0",
+   "serie": "Div 4 Södra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Ängby SK D2",
+   "borta": "Huddinge BTK",
+   "hemma_klubb": "Ängby Sportklubb",
+   "borta_klubb": "Huddinge Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Ängby Sportklubb",
+   "arrangorer": [
+    "Ängby Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1533/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -1618,17 +1620,6 @@
     },
     {
      "placering": 4,
-     "lag": "Huddinge BTK",
-     "klubb": "Huddinge Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
      "lag": "Hammarby IF BTF D",
      "klubb": "Hammarby IF Bordtennisförening",
      "spelade": 5,
@@ -1639,7 +1630,29 @@
      "setdiff": "0–0"
     },
     {
+     "placering": 5,
+     "lag": "Huddinge BTK",
+     "klubb": "Huddinge Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
      "placering": 6,
+     "lag": "Ängby SK D2",
+     "klubb": "Ängby Sportklubb",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
      "lag": "Tullinge TP BTK B1",
      "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
      "spelade": 5,
@@ -1650,24 +1663,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 7,
+     "placering": 8,
      "lag": "Spårvägens BTK F2",
      "klubb": "Spårvägens Bordtennisklubb",
      "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 8,
-     "lag": "Ängby SK D2",
-     "klubb": "Ängby Sportklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
      "matchpoang": 2,
      "setdiff": "0–0"
     }
@@ -1779,6 +1781,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Hammarby IF BTF F1",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 6,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 10,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Ingarö IF C1",
      "klubb": "Ingarö Idrottsförening",
      "spelade": 5,
@@ -1786,17 +1799,6 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 9,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Hammarby IF BTF F1",
-     "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 5,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
@@ -1836,10 +1838,10 @@
      "placering": 6,
      "lag": "Tyresö BTK E3",
      "klubb": "Tyresö Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 4,
      "setdiff": "0–0"
     },

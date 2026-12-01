@@ -4,7 +4,7 @@
   "namn": "IFK Österåkers Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-30T14:47:10Z",
+ "uppdaterad": "2026-12-01T22:07:53Z",
  "lag": [
   {
    "namn": "IFK Österåkers BTK",
@@ -200,24 +200,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-01",
-   "tid": "19:30",
-   "serie_id": "464-7779-0",
-   "serie": "Div 4 Norra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "IFK Österåkers BTK C",
-   "borta": "IFK Lidingö BTK B2",
-   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
-   "borta_klubb": "IFK Lidingö Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "IFK Österåkers Bordtennisklubb",
-   "arrangorer": [
-    "IFK Österåkers Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1532/2/7/7"
-  },
   {
    "datum": "2026-12-03",
    "tid": "10:00",
@@ -5459,6 +5441,26 @@
    "borta_poang": 1
   },
   {
+   "datum": "2026-12-01",
+   "tid": "19:30",
+   "serie_id": "464-7779-0",
+   "serie": "Div 4 Norra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "IFK Österåkers BTK C",
+   "borta": "IFK Lidingö BTK B2",
+   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
+   "borta_klubb": "IFK Lidingö Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "IFK Österåkers Bordtennisklubb",
+   "arrangorer": [
+    "IFK Österåkers Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1532/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-01-16",
    "tid": "15:00",
    "serie_id": "417-5815-0",
@@ -5506,7 +5508,9 @@
      "arrangorer": [
       "IFK Österåkers Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1532/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1532/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     }
    ]
   },
@@ -8279,11 +8283,11 @@
      "placering": 2,
      "lag": "IFK Österåkers BTK C",
      "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -8332,19 +8336,19 @@
     },
     {
      "placering": 7,
-     "lag": "IFK Lidingö BTK B2",
-     "klubb": "IFK Lidingö Bordtennisklubb",
-     "spelade": 4,
+     "lag": "Järfälla BTK B",
+     "klubb": "Järfälla Bordtennisförening",
+     "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 8,
-     "lag": "Järfälla BTK B",
-     "klubb": "Järfälla Bordtennisförening",
+     "lag": "IFK Lidingö BTK B2",
+     "klubb": "IFK Lidingö Bordtennisklubb",
      "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
@@ -8570,11 +8574,11 @@
      "placering": 2,
      "lag": "Bro IK D",
      "klubb": "Bro Idrottsklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -8592,10 +8596,10 @@
      "placering": 4,
      "lag": "KFUM Stocksund E1",
      "klubb": "KFUM Stocksund IA",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
@@ -8753,11 +8757,11 @@
      "placering": 1,
      "lag": "Ängby SK A1",
      "klubb": "Ängby Sportklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -8775,10 +8779,10 @@
      "placering": 3,
      "lag": "Spånga P. A1",
      "klubb": "Spånga Tennis o Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 7,
      "setdiff": "0–0"
     },
@@ -8883,22 +8887,22 @@
      "placering": 4,
      "lag": "Hässelby PBK B",
      "klubb": "Hässelby Pensionärers Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 4,
+     "forlorade": 4,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
      "lag": "Spånga P. C2",
      "klubb": "Spånga Tennis o Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 4,
+     "forlorade": 4,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {

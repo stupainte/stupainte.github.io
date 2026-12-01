@@ -4,7 +4,7 @@
   "namn": "Vetlanda Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-30T14:47:10Z",
+ "uppdaterad": "2026-12-01T22:07:53Z",
  "lag": [
   {
    "namn": "Vetlanda 1",
@@ -112,42 +112,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-11-30",
-   "tid": "11:00",
-   "serie_id": "372-6763-0",
-   "serie": "Veteran Norra D",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Vetlanda BTK E",
-   "borta": "Tranås BTK C",
-   "hemma_klubb": "Vetlanda Bordtennisklubb",
-   "borta_klubb": "Tranås Bordtennisklubb",
-   "plats": "Vetlanda BT-hall",
-   "arrangor": "Vetlanda Bordtennisklubb",
-   "arrangorer": [
-    "Vetlanda Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1310/2/7/7"
-  },
-  {
-   "datum": "2026-12-01",
-   "tid": "12:00",
-   "serie_id": "372-6764-0",
-   "serie": "Veteran Norra C",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "KFUM Jönköping IA D",
-   "borta": "Vetlanda BTK G",
-   "hemma_klubb": "KFUM Jönköping",
-   "borta_klubb": "Vetlanda Bordtennisklubb",
-   "plats": "Ungdomens Hus",
-   "arrangor": "KFUM Jönköping",
-   "arrangorer": [
-    "KFUM Jönköping"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1309/2/7/7"
-  },
   {
    "datum": "2026-12-02",
    "tid": "10:00",
@@ -2791,6 +2755,46 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-11-30",
+   "tid": "11:00",
+   "serie_id": "372-6763-0",
+   "serie": "Veteran Norra D",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Vetlanda BTK E",
+   "borta": "Tranås BTK C",
+   "hemma_klubb": "Vetlanda Bordtennisklubb",
+   "borta_klubb": "Tranås Bordtennisklubb",
+   "plats": "Vetlanda BT-hall",
+   "arrangor": "Vetlanda Bordtennisklubb",
+   "arrangorer": [
+    "Vetlanda Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1310/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-01",
+   "tid": "12:00",
+   "serie_id": "372-6764-0",
+   "serie": "Veteran Norra C",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "KFUM Jönköping IA D",
+   "borta": "Vetlanda BTK G",
+   "hemma_klubb": "KFUM Jönköping",
+   "borta_klubb": "Vetlanda Bordtennisklubb",
+   "plats": "Ungdomens Hus",
+   "arrangor": "KFUM Jönköping",
+   "arrangorer": [
+    "KFUM Jönköping"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1309/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-02-14",
    "tid": "13:00",
    "serie_id": "372-6761-0",
@@ -2812,36 +2816,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-11-30",
-   "platser": [
-    "Vetlanda BT-hall"
-   ],
-   "serier": [
-    "Veteran Norra D"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-11-30",
-     "tid": "11:00",
-     "serie_id": "372-6763-0",
-     "serie": "Veteran Norra D",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "Vetlanda BTK E",
-     "borta": "Tranås BTK C",
-     "hemma_klubb": "Vetlanda Bordtennisklubb",
-     "borta_klubb": "Tranås Bordtennisklubb",
-     "plats": "Vetlanda BT-hall",
-     "arrangor": "Vetlanda Bordtennisklubb",
-     "arrangorer": [
-      "Vetlanda Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1310/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-02",
    "platser": [
@@ -4595,24 +4569,24 @@
     },
     {
      "placering": 6,
-     "lag": "KFUM Jönköping IA D",
-     "klubb": "KFUM Jönköping",
-     "spelade": 4,
-     "vunna": 0,
+     "lag": "Vetlanda BTK G",
+     "klubb": "Vetlanda Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Vetlanda BTK G",
-     "klubb": "Vetlanda Bordtennisklubb",
-     "spelade": 4,
+     "lag": "KFUM Jönköping IA D",
+     "klubb": "KFUM Jönköping",
+     "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 0,
+     "forlorade": 5,
+     "matchpoang": 1,
      "setdiff": "0–0"
     }
    ]
@@ -4628,16 +4602,16 @@
      "placering": 1,
      "lag": "Tranås BTK C",
      "klubb": "Tranås Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 3,
+     "spelade": 5,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Vetlanda BTK E",
+     "lag": "Vetlanda BTK H",
      "klubb": "Vetlanda Bordtennisklubb",
      "spelade": 4,
      "vunna": 3,
@@ -4648,12 +4622,12 @@
     },
     {
      "placering": 3,
-     "lag": "Vetlanda BTK H",
+     "lag": "Vetlanda BTK E",
      "klubb": "Vetlanda Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
