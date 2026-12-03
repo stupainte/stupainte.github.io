@@ -4,7 +4,7 @@
   "namn": "Varnhems Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-01T22:07:53Z",
+ "uppdaterad": "2026-12-03T03:22:41Z",
  "lag": [
   {
    "namn": "Varnhems IF",
@@ -32,24 +32,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-02",
-   "tid": "19:00",
-   "serie_id": "367-7540-0",
-   "serie": "7-Nordöstra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 5",
-   "hemma": "Lidan BTK C",
-   "borta": "Varnhems IF B",
-   "hemma_klubb": "Lidan Bordtennisklubb",
-   "borta_klubb": "Varnhems Idrottsförening",
-   "plats": "-",
-   "arrangor": "Lidan Bordtennisklubb",
-   "arrangorer": [
-    "Lidan Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1368/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "10:00",
@@ -583,6 +565,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1364/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-02",
+   "tid": "19:00",
+   "serie_id": "367-7540-0",
+   "serie": "7-Nordöstra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 5",
+   "hemma": "Lidan BTK C",
+   "borta": "Varnhems IF B",
+   "hemma_klubb": "Lidan Bordtennisklubb",
+   "borta_klubb": "Varnhems Idrottsförening",
+   "plats": "-",
+   "arrangor": "Lidan Bordtennisklubb",
+   "arrangorer": [
+    "Lidan Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1368/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -860,21 +862,21 @@
      "placering": 5,
      "lag": "Varnhems IF B",
      "klubb": "Varnhems Idrottsförening",
-     "spelade": 3,
-     "vunna": 0,
+     "spelade": 4,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 1,
+     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
      "lag": "Lidan BTK C",
      "klubb": "Lidan Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

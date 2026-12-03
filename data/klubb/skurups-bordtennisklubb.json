@@ -4,7 +4,7 @@
   "namn": "Skurups Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-01T22:07:53Z",
+ "uppdaterad": "2026-12-03T03:22:41Z",
  "lag": [
   {
    "namn": "Skurups BTK",
@@ -305,25 +305,6 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1174/2/7/7"
   },
   {
-   "datum": "2027-01-17",
-   "tid": "15:00",
-   "serie_id": "513-7442-0",
-   "serie": "Division 6 Södra 2",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 3",
-   "hemma": "Skurups BTK C",
-   "borta": "Limhamns BTK C2",
-   "hemma_klubb": "Skurups Bordtennisklubb",
-   "borta_klubb": "Limhamns Bordtennisklubb",
-   "plats": "Österlenhallen, Tomelilla",
-   "arrangor": "Skurups Bordtennisklubb / Tomelilla Allmänna IS",
-   "arrangorer": [
-    "Skurups Bordtennisklubb",
-    "Tomelilla Allmänna IS"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
-  },
-  {
    "datum": "2027-01-20",
    "tid": "19:00",
    "serie_id": "513-7450-0",
@@ -470,6 +451,25 @@
    "arrangor": "Skurups Bordtennisklubb",
    "arrangorer": [
     "Skurups Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
+  },
+  {
+   "datum": "2027-02-13",
+   "tid": "15:00",
+   "serie_id": "513-7442-0",
+   "serie": "Division 6 Södra 2",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 4",
+   "hemma": "IFK Lund F4",
+   "borta": "Skurups BTK C",
+   "hemma_klubb": "IFK Lund Bordtennis",
+   "borta_klubb": "Skurups Bordtennisklubb",
+   "plats": "Österlenhallen, Tomelilla",
+   "arrangor": "Idrottsföreningen Ale / IFK Lund Bordtennis",
+   "arrangorer": [
+    "Idrottsföreningen Ale",
+    "IFK Lund Bordtennis"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
   },
@@ -670,16 +670,16 @@
    "serie_id": "513-7442-0",
    "serie": "Division 6 Södra 2",
    "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 4",
-   "hemma": "IFK Lund F4",
-   "borta": "Skurups BTK C",
-   "hemma_klubb": "IFK Lund Bordtennis",
-   "borta_klubb": "Skurups Bordtennisklubb",
+   "omgang": "Round 3",
+   "hemma": "Skurups BTK C",
+   "borta": "Limhamns BTK C2",
+   "hemma_klubb": "Skurups Bordtennisklubb",
+   "borta_klubb": "Limhamns Bordtennisklubb",
    "plats": "Köpingebro Sporthall",
-   "arrangor": "Idrottsföreningen Ale / IFK Lund Bordtennis",
+   "arrangor": "Skurups Bordtennisklubb / Tomelilla Allmänna IS",
    "arrangorer": [
-    "Idrottsföreningen Ale",
-    "IFK Lund Bordtennis"
+    "Skurups Bordtennisklubb",
+    "Tomelilla Allmänna IS"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
   },
@@ -1336,37 +1336,6 @@
  ],
  "arrangerar": [
   {
-   "datum": "2027-01-17",
-   "platser": [
-    "Österlenhallen, Tomelilla"
-   ],
-   "serier": [
-    "Division 6 Södra 2"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2027-01-17",
-     "tid": "15:00",
-     "serie_id": "513-7442-0",
-     "serie": "Division 6 Södra 2",
-     "evenemang": "Skåneserier Senior herr/dam",
-     "omgang": "Round 3",
-     "hemma": "Skurups BTK C",
-     "borta": "Limhamns BTK C2",
-     "hemma_klubb": "Skurups Bordtennisklubb",
-     "borta_klubb": "Limhamns Bordtennisklubb",
-     "plats": "Österlenhallen, Tomelilla",
-     "arrangor": "Skurups Bordtennisklubb / Tomelilla Allmänna IS",
-     "arrangorer": [
-      "Skurups Bordtennisklubb",
-      "Tomelilla Allmänna IS"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
-    }
-   ]
-  },
-  {
    "datum": "2027-02-13",
    "platser": [
     "Skurups Sparbank Arena"
@@ -1481,6 +1450,37 @@
      "arrangor": "Skurups Bordtennisklubb",
      "arrangorer": [
       "Skurups Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
+    }
+   ]
+  },
+  {
+   "datum": "2027-03-13",
+   "platser": [
+    "Köpingebro Sporthall"
+   ],
+   "serier": [
+    "Division 6 Södra 2"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2027-03-13",
+     "tid": "15:00",
+     "serie_id": "513-7442-0",
+     "serie": "Division 6 Södra 2",
+     "evenemang": "Skåneserier Senior herr/dam",
+     "omgang": "Round 3",
+     "hemma": "Skurups BTK C",
+     "borta": "Limhamns BTK C2",
+     "hemma_klubb": "Skurups Bordtennisklubb",
+     "borta_klubb": "Limhamns Bordtennisklubb",
+     "plats": "Köpingebro Sporthall",
+     "arrangor": "Skurups Bordtennisklubb / Tomelilla Allmänna IS",
+     "arrangorer": [
+      "Skurups Bordtennisklubb",
+      "Tomelilla Allmänna IS"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
     }

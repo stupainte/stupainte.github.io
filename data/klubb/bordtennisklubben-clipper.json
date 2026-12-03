@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Clipper"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-01T22:07:53Z",
+ "uppdaterad": "2026-12-03T03:22:41Z",
  "lag": [
   {
    "namn": "BTK Clipper 2",
@@ -56,42 +56,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-02",
-   "tid": "10:00",
-   "serie_id": "372-6763-0",
-   "serie": "Veteran Norra D",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "BTK Clipper D",
-   "borta": "Vetlanda BTK H",
-   "hemma_klubb": "Bordtennisklubben Clipper",
-   "borta_klubb": "Vetlanda Bordtennisklubb",
-   "plats": "Sporthallen Nässjö",
-   "arrangor": "Bordtennisklubben Clipper",
-   "arrangorer": [
-    "Bordtennisklubben Clipper"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1310/2/7/7"
-  },
-  {
-   "datum": "2026-12-02",
-   "tid": "10:00",
-   "serie_id": "372-6765-0",
-   "serie": "Veteran Norra B",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Vetlanda BTK C",
-   "borta": "BTK Clipper B",
-   "hemma_klubb": "Vetlanda Bordtennisklubb",
-   "borta_klubb": "Bordtennisklubben Clipper",
-   "plats": "Vetlanda BT-hall",
-   "arrangor": "Vetlanda Bordtennisklubb",
-   "arrangorer": [
-    "Vetlanda Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1308/2/7/7"
-  },
   {
    "datum": "2026-12-03",
    "tid": "10:00",
@@ -1259,39 +1223,49 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1178/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-02",
+   "tid": "10:00",
+   "serie_id": "372-6763-0",
+   "serie": "Veteran Norra D",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "BTK Clipper D",
+   "borta": "Vetlanda BTK H",
+   "hemma_klubb": "Bordtennisklubben Clipper",
+   "borta_klubb": "Vetlanda Bordtennisklubb",
+   "plats": "Sporthallen Nässjö",
+   "arrangor": "Bordtennisklubben Clipper",
+   "arrangorer": [
+    "Bordtennisklubben Clipper"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1310/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-02",
+   "tid": "10:00",
+   "serie_id": "372-6765-0",
+   "serie": "Veteran Norra B",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Vetlanda BTK C",
+   "borta": "BTK Clipper B",
+   "hemma_klubb": "Vetlanda Bordtennisklubb",
+   "borta_klubb": "Bordtennisklubben Clipper",
+   "plats": "Vetlanda BT-hall",
+   "arrangor": "Vetlanda Bordtennisklubb",
+   "arrangorer": [
+    "Vetlanda Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1308/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-02",
-   "platser": [
-    "Sporthallen Nässjö"
-   ],
-   "serier": [
-    "Veteran Norra D"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-02",
-     "tid": "10:00",
-     "serie_id": "372-6763-0",
-     "serie": "Veteran Norra D",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "BTK Clipper D",
-     "borta": "Vetlanda BTK H",
-     "hemma_klubb": "Bordtennisklubben Clipper",
-     "borta_klubb": "Vetlanda Bordtennisklubb",
-     "plats": "Sporthallen Nässjö",
-     "arrangor": "Bordtennisklubben Clipper",
-     "arrangorer": [
-      "Bordtennisklubben Clipper"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1310/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-03",
    "platser": [
@@ -2071,24 +2045,24 @@
     },
     {
      "placering": 4,
-     "lag": "BTK Clipper B",
-     "klubb": "Bordtennisklubben Clipper",
-     "spelade": 4,
+     "lag": "Vetlanda BTK C",
+     "klubb": "Vetlanda Bordtennisklubb",
+     "spelade": 5,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 4,
+     "forlorade": 3,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Vetlanda BTK C",
-     "klubb": "Vetlanda Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 1,
+     "lag": "BTK Clipper B",
+     "klubb": "Bordtennisklubben Clipper",
+     "spelade": 5,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 3,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
@@ -2223,11 +2197,11 @@
      "placering": 2,
      "lag": "Vetlanda BTK H",
      "klubb": "Vetlanda Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 3,
+     "spelade": 5,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
@@ -2278,10 +2252,10 @@
      "placering": 7,
      "lag": "BTK Clipper D",
      "klubb": "Bordtennisklubben Clipper",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

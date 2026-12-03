@@ -4,7 +4,7 @@
   "namn": "IFAH Parasportförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-30T14:47:10Z",
+ "uppdaterad": "2026-12-03T03:22:41Z",
  "lag": [
   {
    "namn": "IFAH Parasport",
@@ -16,24 +16,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-01",
-   "tid": "19:00",
-   "serie_id": "464-8168-0",
-   "serie": "Division 8",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "IFAH Parasport",
-   "borta": "Ängby SK H",
-   "hemma_klubb": "IFAH Parasportförening",
-   "borta_klubb": "Ängby Sportklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "IFAH Parasportförening",
-   "arrangorer": [
-    "IFAH Parasportförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1063/2/7/7"
-  },
   {
    "datum": "2026-12-09",
    "tid": "19:00",
@@ -279,39 +261,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1063/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-01",
+   "tid": "19:00",
+   "serie_id": "464-8168-0",
+   "serie": "Division 8",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "IFAH Parasport",
+   "borta": "Ängby SK H",
+   "hemma_klubb": "IFAH Parasportförening",
+   "borta_klubb": "Ängby Sportklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "IFAH Parasportförening",
+   "arrangorer": [
+    "IFAH Parasportförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1063/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-01",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Division 8"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-01",
-     "tid": "19:00",
-     "serie_id": "464-8168-0",
-     "serie": "Division 8",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "IFAH Parasport",
-     "borta": "Ängby SK H",
-     "hemma_klubb": "IFAH Parasportförening",
-     "borta_klubb": "Ängby Sportklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "IFAH Parasportförening",
-     "arrangorer": [
-      "IFAH Parasportförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1063/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-12",
    "platser": [
@@ -445,11 +417,11 @@
      "placering": 1,
      "lag": "Ängby SK H",
      "klubb": "Ängby Sportklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -509,8 +481,8 @@
     },
     {
      "placering": 7,
-     "lag": "IFAH Parasport",
-     "klubb": "IFAH Parasportförening",
+     "lag": "Djurgårdens IF BTF D",
+     "klubb": "Djurgårdens IF BTF",
      "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
@@ -520,12 +492,12 @@
     },
     {
      "placering": 8,
-     "lag": "Djurgårdens IF BTF D",
-     "klubb": "Djurgårdens IF BTF",
-     "spelade": 5,
+     "lag": "IFAH Parasport",
+     "klubb": "IFAH Parasportförening",
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

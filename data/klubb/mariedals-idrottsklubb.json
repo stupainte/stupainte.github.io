@@ -4,7 +4,7 @@
   "namn": "Mariedals Idrottsklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-01T22:07:53Z",
+ "uppdaterad": "2026-12-03T03:22:41Z",
  "lag": [
   {
    "namn": "Mariedals IK",
@@ -327,24 +327,6 @@
   {
    "datum": "2026-12-19",
    "tid": "09:00",
-   "serie_id": "511-10761-0",
-   "serie": "F12 lag Kvalgrupp 1",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "Mariedals IK",
-   "borta": "Linköpings PK",
-   "hemma_klubb": "Mariedals Idrottsklubb",
-   "borta_klubb": "Linköpings Pingisklubb",
-   "plats": "Hall 1",
-   "arrangor": "Mariedals IK",
-   "arrangorer": [
-    "Mariedals IK"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
    "serie_id": "511-10779-0",
    "serie": "P16 lag Kvalgrupp 2",
    "evenemang": "Lag-SM 2027 kvalspel",
@@ -395,24 +377,6 @@
     "Halmstad Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2037/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "13:00",
-   "serie_id": "511-10761-0",
-   "serie": "F12 lag Kvalgrupp 1",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 2",
-   "hemma": "BTK Rekord",
-   "borta": "Mariedals IK",
-   "hemma_klubb": "Bordtennisklubben Rekord",
-   "borta_klubb": "Mariedals Idrottsklubb",
-   "plats": "Hall 1",
-   "arrangor": "Mariedals IK",
-   "arrangorer": [
-    "Mariedals IK"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
   },
   {
    "datum": "2026-12-19",
@@ -485,6 +449,42 @@
     "Bordtennisklubben Linné"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2031/2/7/7"
+  },
+  {
+   "datum": "2026-12-20",
+   "tid": "13:00",
+   "serie_id": "511-10761-0",
+   "serie": "F12 lag Kvalgrupp 1",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 2",
+   "hemma": "BTK Rekord",
+   "borta": "Mariedals IK",
+   "hemma_klubb": "Bordtennisklubben Rekord",
+   "borta_klubb": "Mariedals Idrottsklubb",
+   "plats": "Hall 1",
+   "arrangor": "Mariedals IK",
+   "arrangorer": [
+    "Mariedals IK"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
+  },
+  {
+   "datum": "2026-12-20",
+   "tid": "16:00",
+   "serie_id": "511-10761-0",
+   "serie": "F12 lag Kvalgrupp 1",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 3",
+   "hemma": "Mariedals IK",
+   "borta": "Linköpings PK",
+   "hemma_klubb": "Mariedals Idrottsklubb",
+   "borta_klubb": "Linköpings Pingisklubb",
+   "plats": "Hall 1",
+   "arrangor": "Mariedals IK",
+   "arrangorer": [
+    "Mariedals IK"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
   },
   {
    "datum": "2027-01-05",
@@ -2619,6 +2619,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-11-29",
+   "tid": "14:30",
+   "serie_id": "367-6454-0",
+   "serie": "Div 5 Södra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "ÖSTK",
+   "borta": "Mariedals IK D1",
+   "hemma_klubb": "Östra Stadsgränsen Tennisklubb",
+   "borta_klubb": "Mariedals Idrottsklubb",
+   "plats": "-",
+   "arrangor": "Östra Stadsgränsen Tennisklubb",
+   "arrangorer": [
+    "Östra Stadsgränsen Tennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1244/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-12-02",
    "tid": "10:00",
    "serie_id": "367-6956-0",
@@ -3856,24 +3876,24 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Mariedals IK D1",
-     "klubb": "Mariedals Idrottsklubb",
-     "spelade": 5,
-     "vunna": 5,
+     "lag": "ÖSTK",
+     "klubb": "Östra Stadsgränsen Tennisklubb",
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 10,
+     "forlorade": 1,
+     "matchpoang": 13,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "ÖSTK",
-     "klubb": "Östra Stadsgränsen Tennisklubb",
+     "lag": "Mariedals IK D1",
+     "klubb": "Mariedals Idrottsklubb",
      "spelade": 6,
      "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 11,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {

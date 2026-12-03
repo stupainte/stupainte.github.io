@@ -4,7 +4,7 @@
   "namn": "IFK Täby Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-01T22:07:53Z",
+ "uppdaterad": "2026-12-03T03:22:41Z",
  "lag": [
   {
    "namn": "IFK Täby",
@@ -176,42 +176,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-01",
-   "tid": "19:00",
-   "serie_id": "464-7919-0",
-   "serie": "Div 6 Norra A",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Järfälla BTF D",
-   "borta": "IFK Täby BTK C2",
-   "hemma_klubb": "Järfälla Bordtennisförening",
-   "borta_klubb": "IFK Täby Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Järfälla Bordtennisförening",
-   "arrangorer": [
-    "Järfälla Bordtennisförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1585/2/7/7"
-  },
-  {
-   "datum": "2026-12-02",
-   "tid": "19:45",
-   "serie_id": "464-8292-0",
-   "serie": "Vet 35 Div 4",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "IFK Täby BTK C2",
-   "borta": "Tullinge TP BTK B2",
-   "hemma_klubb": "IFK Täby Bordtennisklubb",
-   "borta_klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "IFK Täby Bordtennisklubb",
-   "arrangorer": [
-    "IFK Täby Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1599/2/7/7"
-  },
   {
    "datum": "2026-12-03",
    "tid": "19:00",
@@ -4433,6 +4397,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-01",
+   "tid": "19:00",
+   "serie_id": "464-7919-0",
+   "serie": "Div 6 Norra A",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Järfälla BTF D",
+   "borta": "IFK Täby BTK C2",
+   "hemma_klubb": "Järfälla Bordtennisförening",
+   "borta_klubb": "IFK Täby Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Järfälla Bordtennisförening",
+   "arrangorer": [
+    "Järfälla Bordtennisförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1585/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-12-03",
    "tid": "19:45",
    "serie_id": "464-8289-0",
@@ -4454,36 +4438,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-02",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Vet 35 Div 4"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-02",
-     "tid": "19:45",
-     "serie_id": "464-8292-0",
-     "serie": "Vet 35 Div 4",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "IFK Täby BTK C2",
-     "borta": "Tullinge TP BTK B2",
-     "hemma_klubb": "IFK Täby Bordtennisklubb",
-     "borta_klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "IFK Täby Bordtennisklubb",
-     "arrangorer": [
-      "IFK Täby Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1599/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-03",
    "platser": [
@@ -6414,24 +6368,24 @@
     },
     {
      "placering": 4,
-     "lag": "Bro IK C",
-     "klubb": "Bro Idrottsklubb",
-     "spelade": 5,
+     "lag": "KFUM Stocksund C",
+     "klubb": "KFUM Stocksund IA",
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "KFUM Stocksund C",
-     "klubb": "KFUM Stocksund IA",
-     "spelade": 5,
-     "vunna": 2,
+     "lag": "Bro IK C",
+     "klubb": "Bro Idrottsklubb",
+     "spelade": 6,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -6478,24 +6432,24 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "IFK Täby BTK C2",
-     "klubb": "IFK Täby Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Järfälla BTF D",
+     "klubb": "Järfälla Bordtennisförening",
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 8,
+     "forlorade": 2,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Järfälla BTF D",
-     "klubb": "Järfälla Bordtennisförening",
-     "spelade": 5,
-     "vunna": 3,
+     "lag": "IFK Täby BTK C2",
+     "klubb": "IFK Täby Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
@@ -6855,6 +6809,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Hammarby IF BTF F4",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 6,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 10,
+     "setdiff": "264–0"
+    },
+    {
+     "placering": 2,
      "lag": "Solna BTK D1",
      "klubb": "Solna Bordtennisklubb",
      "spelade": 5,
@@ -6863,17 +6828,6 @@
      "forlorade": 1,
      "matchpoang": 9,
      "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Hammarby IF BTF F4",
-     "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 5,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 6,
-     "setdiff": "264–0"
     },
     {
      "placering": 3,
@@ -6901,10 +6855,10 @@
      "placering": 5,
      "lag": "Djurgårdens IF BTF C1",
      "klubb": "Djurgårdens IF BTF",
-     "spelade": 3,
+     "spelade": 4,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -7457,19 +7411,19 @@
     },
     {
      "placering": 2,
-     "lag": "Spårvägens BTK C",
-     "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "lag": "Tullinge TP BTK A2",
+     "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Tullinge TP BTK A2",
-     "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
+     "lag": "Spårvägens BTK C",
+     "klubb": "Spårvägens Bordtennisklubb",
      "spelade": 5,
      "vunna": 4,
      "oavgjorda": 0,
@@ -7481,10 +7435,10 @@
      "placering": 4,
      "lag": "IK Makkabi ",
      "klubb": "IK Makkabi",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
@@ -7642,21 +7596,21 @@
      "placering": 1,
      "lag": "IFK Lidingö BTK C",
      "klubb": "IFK Lidingö Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 5,
+     "spelade": 6,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Spånga TBK C",
      "klubb": "Spånga Tennis o Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 9,
      "setdiff": "0–0"
     },

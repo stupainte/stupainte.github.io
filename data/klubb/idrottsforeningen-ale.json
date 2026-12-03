@@ -4,7 +4,7 @@
   "namn": "Idrottsföreningen Ale"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-01T22:07:53Z",
+ "uppdaterad": "2026-12-03T03:22:41Z",
  "lag": [
   {
    "namn": "IF Ale",
@@ -261,25 +261,6 @@
     "Bordtennisklubben Scania"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1174/2/7/7"
-  },
-  {
-   "datum": "2027-01-17",
-   "tid": "15:00",
-   "serie_id": "513-7442-0",
-   "serie": "Division 6 Södra 2",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 3",
-   "hemma": "Trelleborgs BTK F",
-   "borta": "IF Ale D",
-   "hemma_klubb": "Trelleborgs Bordtennisklubb",
-   "borta_klubb": "Idrottsföreningen Ale",
-   "plats": "Österlenhallen, Tomelilla",
-   "arrangor": "Tomelilla Allmänna IS / Trelleborgs Bordtennisklubb",
-   "arrangorer": [
-    "Tomelilla Allmänna IS",
-    "Trelleborgs Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
   },
   {
    "datum": "2027-01-22",
@@ -554,6 +535,24 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
   },
   {
+   "datum": "2027-02-13",
+   "tid": "15:00",
+   "serie_id": "513-7442-0",
+   "serie": "Division 6 Södra 2",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 4",
+   "hemma": "IF Ale D",
+   "borta": "Tomelilla AIS",
+   "hemma_klubb": "Idrottsföreningen Ale",
+   "borta_klubb": "Tomelilla Allmänna IS",
+   "plats": "Österlenhallen, Tomelilla",
+   "arrangor": "Idrottsföreningen Ale",
+   "arrangorer": [
+    "Idrottsföreningen Ale"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
+  },
+  {
    "datum": "2027-02-14",
    "tid": "11:00",
    "serie_id": "417-5822-0",
@@ -752,15 +751,16 @@
    "serie_id": "513-7442-0",
    "serie": "Division 6 Södra 2",
    "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 4",
-   "hemma": "IF Ale D",
-   "borta": "Tomelilla AIS",
-   "hemma_klubb": "Idrottsföreningen Ale",
-   "borta_klubb": "Tomelilla Allmänna IS",
+   "omgang": "Round 3",
+   "hemma": "Trelleborgs BTK F",
+   "borta": "IF Ale D",
+   "hemma_klubb": "Trelleborgs Bordtennisklubb",
+   "borta_klubb": "Idrottsföreningen Ale",
    "plats": "Köpingebro Sporthall",
-   "arrangor": "Idrottsföreningen Ale",
+   "arrangor": "Tomelilla Allmänna IS / Trelleborgs Bordtennisklubb",
    "arrangorer": [
-    "Idrottsföreningen Ale"
+    "Tomelilla Allmänna IS",
+    "Trelleborgs Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
   },
@@ -1371,6 +1371,74 @@
  ],
  "arrangerar": [
   {
+   "datum": "2027-02-13",
+   "platser": [
+    "Österlenhallen, Tomelilla"
+   ],
+   "serier": [
+    "Division 6 Södra 2"
+   ],
+   "antal": 3,
+   "matcher": [
+    {
+     "datum": "2027-02-13",
+     "tid": "15:00",
+     "serie_id": "513-7442-0",
+     "serie": "Division 6 Södra 2",
+     "evenemang": "Skåneserier Senior herr/dam",
+     "omgang": "Round 4",
+     "hemma": "IFK Lund F4",
+     "borta": "Skurups BTK C",
+     "hemma_klubb": "IFK Lund Bordtennis",
+     "borta_klubb": "Skurups Bordtennisklubb",
+     "plats": "Österlenhallen, Tomelilla",
+     "arrangor": "Idrottsföreningen Ale / IFK Lund Bordtennis",
+     "arrangorer": [
+      "Idrottsföreningen Ale",
+      "IFK Lund Bordtennis"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
+    },
+    {
+     "datum": "2027-02-13",
+     "tid": "15:00",
+     "serie_id": "513-7442-0",
+     "serie": "Division 6 Södra 2",
+     "evenemang": "Skåneserier Senior herr/dam",
+     "omgang": "Round 4",
+     "hemma": "IF Ale D",
+     "borta": "Tomelilla AIS",
+     "hemma_klubb": "Idrottsföreningen Ale",
+     "borta_klubb": "Tomelilla Allmänna IS",
+     "plats": "Österlenhallen, Tomelilla",
+     "arrangor": "Idrottsföreningen Ale",
+     "arrangorer": [
+      "Idrottsföreningen Ale"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
+    },
+    {
+     "datum": "2027-02-13",
+     "tid": "15:00",
+     "serie_id": "513-7442-0",
+     "serie": "Division 6 Södra 2",
+     "evenemang": "Skåneserier Senior herr/dam",
+     "omgang": "Round 4",
+     "hemma": "IFK Lund F3",
+     "borta": "Trelleborgs BTK F",
+     "hemma_klubb": "IFK Lund Bordtennis",
+     "borta_klubb": "Trelleborgs Bordtennisklubb",
+     "plats": "Österlenhallen, Tomelilla",
+     "arrangor": "Idrottsföreningen Ale / IFK Lund Bordtennis",
+     "arrangorer": [
+      "Idrottsföreningen Ale",
+      "IFK Lund Bordtennis"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
+    }
+   ]
+  },
+  {
    "datum": "2027-03-13",
    "platser": [
     "Köpingebro Sporthall"
@@ -1378,7 +1446,7 @@
    "serier": [
     "Division 6 Södra 2"
    ],
-   "antal": 9,
+   "antal": 6,
    "matcher": [
     {
      "datum": "2027-03-13",
@@ -1485,62 +1553,6 @@
      "arrangor": "Idrottsföreningen Ale",
      "arrangorer": [
       "Idrottsföreningen Ale"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
-    },
-    {
-     "datum": "2027-03-13",
-     "tid": "15:00",
-     "serie_id": "513-7442-0",
-     "serie": "Division 6 Södra 2",
-     "evenemang": "Skåneserier Senior herr/dam",
-     "omgang": "Round 4",
-     "hemma": "IFK Lund F4",
-     "borta": "Skurups BTK C",
-     "hemma_klubb": "IFK Lund Bordtennis",
-     "borta_klubb": "Skurups Bordtennisklubb",
-     "plats": "Köpingebro Sporthall",
-     "arrangor": "Idrottsföreningen Ale / IFK Lund Bordtennis",
-     "arrangorer": [
-      "Idrottsföreningen Ale",
-      "IFK Lund Bordtennis"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
-    },
-    {
-     "datum": "2027-03-13",
-     "tid": "15:00",
-     "serie_id": "513-7442-0",
-     "serie": "Division 6 Södra 2",
-     "evenemang": "Skåneserier Senior herr/dam",
-     "omgang": "Round 4",
-     "hemma": "IF Ale D",
-     "borta": "Tomelilla AIS",
-     "hemma_klubb": "Idrottsföreningen Ale",
-     "borta_klubb": "Tomelilla Allmänna IS",
-     "plats": "Köpingebro Sporthall",
-     "arrangor": "Idrottsföreningen Ale",
-     "arrangorer": [
-      "Idrottsföreningen Ale"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
-    },
-    {
-     "datum": "2027-03-13",
-     "tid": "15:00",
-     "serie_id": "513-7442-0",
-     "serie": "Division 6 Södra 2",
-     "evenemang": "Skåneserier Senior herr/dam",
-     "omgang": "Round 4",
-     "hemma": "IFK Lund F3",
-     "borta": "Trelleborgs BTK F",
-     "hemma_klubb": "IFK Lund Bordtennis",
-     "borta_klubb": "Trelleborgs Bordtennisklubb",
-     "plats": "Köpingebro Sporthall",
-     "arrangor": "Idrottsföreningen Ale / IFK Lund Bordtennis",
-     "arrangorer": [
-      "Idrottsföreningen Ale",
-      "IFK Lund Bordtennis"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1476/2/7/7"
     }
