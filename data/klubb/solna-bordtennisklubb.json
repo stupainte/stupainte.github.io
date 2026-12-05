@@ -4,7 +4,7 @@
   "namn": "Solna Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-03T03:22:41Z",
+ "uppdaterad": "2026-12-05T12:53:01Z",
  "lag": [
   {
    "namn": "Silly Smashers",
@@ -136,42 +136,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-03",
-   "tid": "09:30",
-   "serie_id": "464-7787-0",
-   "serie": "Pensionär Serie D Norra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Bro IK B",
-   "borta": "Solna BTK A1",
-   "hemma_klubb": "Bro Idrottsklubb",
-   "borta_klubb": "Solna Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Bro Idrottsklubb",
-   "arrangorer": [
-    "Bro Idrottsklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1580/2/7/7"
-  },
-  {
-   "datum": "2026-12-04",
-   "tid": "19:00",
-   "serie_id": "464-7927-0",
-   "serie": "Div 6 Södra A",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Solna BTK C",
-   "borta": "Spårvägens BTK H2",
-   "hemma_klubb": "Solna Bordtennisklubb",
-   "borta_klubb": "Spårvägens Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Solna Bordtennisklubb",
-   "arrangorer": [
-    "Solna Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1587/2/7/7"
-  },
   {
    "datum": "2026-12-06",
    "tid": "18:30",
@@ -3115,6 +3079,46 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-02",
+   "tid": "19:00",
+   "serie_id": "464-7934-0",
+   "serie": "Div 7 Norra B",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Tibble Kungsängen BTK E2",
+   "borta": "Solna BTK D1",
+   "hemma_klubb": "Tibble-Kungsängen Bordtennisklubb",
+   "borta_klubb": "Solna Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Tibble-Kungsängen Bordtennisklubb",
+   "arrangorer": [
+    "Tibble-Kungsängen Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1590/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-03",
+   "tid": "09:30",
+   "serie_id": "464-7787-0",
+   "serie": "Pensionär Serie D Norra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Bro IK B",
+   "borta": "Solna BTK A1",
+   "hemma_klubb": "Bro Idrottsklubb",
+   "borta_klubb": "Solna Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Bro Idrottsklubb",
+   "arrangorer": [
+    "Bro Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1580/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-01-18",
    "tid": "12:30",
    "serie_id": "464-7789-0",
@@ -3137,36 +3141,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-04",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Div 6 Södra A"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-04",
-     "tid": "19:00",
-     "serie_id": "464-7927-0",
-     "serie": "Div 6 Södra A",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "Solna BTK C",
-     "borta": "Spårvägens BTK H2",
-     "hemma_klubb": "Solna Bordtennisklubb",
-     "borta_klubb": "Spårvägens Bordtennisklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "Solna Bordtennisklubb",
-     "arrangorer": [
-      "Solna Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1587/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-06",
    "platser": [
@@ -4740,11 +4714,11 @@
      "placering": 3,
      "lag": "Hammarby IF BTF E3",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 5,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
@@ -4760,8 +4734,8 @@
     },
     {
      "placering": 5,
-     "lag": "Ängby SK F2",
-     "klubb": "Ängby Sportklubb",
+     "lag": "Tyresö BTK D",
+     "klubb": "Tyresö Bordtennisklubb",
      "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
@@ -4771,12 +4745,12 @@
     },
     {
      "placering": 6,
-     "lag": "Tyresö BTK D",
-     "klubb": "Tyresö Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Ängby SK F2",
+     "klubb": "Ängby Sportklubb",
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -4899,6 +4873,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Solna BTK D1",
+     "klubb": "Solna Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 11,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Hammarby IF BTF F4",
      "klubb": "Hammarby IF Bordtennisförening",
      "spelade": 6,
@@ -4907,17 +4892,6 @@
      "forlorade": 1,
      "matchpoang": 10,
      "setdiff": "264–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Solna BTK D1",
-     "klubb": "Solna Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 9,
-     "setdiff": "0–0"
     },
     {
      "placering": 3,
@@ -4954,17 +4928,6 @@
     },
     {
      "placering": 6,
-     "lag": "Tibble Kungsängen BTK E2",
-     "klubb": "Tibble-Kungsängen Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
      "lag": "Upplands Väsby BTK C1",
      "klubb": "Upplands Väsby Bordtennisklubb",
      "spelade": 5,
@@ -4973,6 +4936,17 @@
      "forlorade": 4,
      "matchpoang": 2,
      "setdiff": "0–264"
+    },
+    {
+     "placering": 7,
+     "lag": "Tibble Kungsängen BTK E2",
+     "klubb": "Tibble-Kungsängen Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 2,
+     "setdiff": "0–0"
     },
     {
      "placering": 8,
@@ -5137,23 +5111,23 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Solna BTK A1",
-     "klubb": "Solna Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 5,
+     "lag": "IFK Österåkers BTK B",
+     "klubb": "IFK Österåkers Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "IFK Österåkers BTK B",
-     "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Solna BTK A1",
+     "klubb": "Solna Bordtennisklubb",
+     "spelade": 6,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 10,
      "setdiff": "0–0"
     },
@@ -5161,11 +5135,11 @@
      "placering": 3,
      "lag": "Bro IK B",
      "klubb": "Bro Idrottsklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -5203,8 +5177,8 @@
     },
     {
      "placering": 7,
-     "lag": "Spånga P. C1",
-     "klubb": "Spånga Tennis o Bordtennisklubb",
+     "lag": "Norrtulls SK A2",
+     "klubb": "Norrtulls Sportklubb",
      "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
@@ -5214,12 +5188,12 @@
     },
     {
      "placering": 8,
-     "lag": "Norrtulls SK A2",
-     "klubb": "Norrtulls Sportklubb",
-     "spelade": 5,
+     "lag": "Spånga P. C1",
+     "klubb": "Spånga Tennis o Bordtennisklubb",
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 1,
      "setdiff": "0–0"
     }

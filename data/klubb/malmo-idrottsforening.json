@@ -4,7 +4,7 @@
   "namn": "Malmö Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-03T03:22:41Z",
+ "uppdaterad": "2026-12-05T12:53:01Z",
  "lag": [
   {
    "namn": "Malmö IF",
@@ -144,24 +144,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-03",
-   "tid": "18:15",
-   "serie_id": "417-5741-0",
-   "serie": "Div 1 S Dam",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 4",
-   "hemma": "Malmö IF: A2",
-   "borta": "IFK Lund Bordtennis",
-   "hemma_klubb": "Malmö Idrottsförening",
-   "borta_klubb": "IFK Lund Bordtennis",
-   "plats": "A-hallen",
-   "arrangor": "IFK Lund Bordtennis",
-   "arrangorer": [
-    "IFK Lund Bordtennis"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1128/2/7/7"
-  },
   {
    "datum": "2026-12-07",
    "tid": "19:00",
@@ -3605,6 +3587,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-11-28",
+   "tid": "13:00",
+   "serie_id": "605-10418-0",
+   "serie": "Ungdom D",
+   "evenemang": "Skånes ungdomsserier",
+   "omgang": "Round 3",
+   "hemma": "Limhamns BTK U2",
+   "borta": "Malmö IF U4",
+   "hemma_klubb": "Limhamns Bordtennisklubb",
+   "borta_klubb": "Malmö Idrottsförening",
+   "plats": "Sofielunds Idrottshus, Lantmannagatan 22",
+   "arrangor": "Malmö Idrottsförening",
+   "arrangorer": [
+    "Malmö Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1855/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2026-11-29",
    "tid": "11:00",
    "serie_id": "513-7447-0",
@@ -3621,6 +3623,46 @@
     "Skurups Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1481/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-02",
+   "tid": "18:30",
+   "serie_id": "513-7452-0",
+   "serie": "Division 4 Södra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 5",
+   "hemma": "FIFH Malmö A",
+   "borta": "Malmö IF D",
+   "hemma_klubb": "FIFH Malmö Parasportförening",
+   "borta_klubb": "Malmö Idrottsförening",
+   "plats": "FIFH Hallen, Pildammsvägen 26",
+   "arrangor": "FIFH Malmö Parasportförening",
+   "arrangorer": [
+    "FIFH Malmö Parasportförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1478/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-03",
+   "tid": "18:15",
+   "serie_id": "417-5741-0",
+   "serie": "Div 1 S Dam",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 4",
+   "hemma": "Malmö IF: A2",
+   "borta": "IFK Lund Bordtennis",
+   "hemma_klubb": "Malmö Idrottsförening",
+   "borta_klubb": "IFK Lund Bordtennis",
+   "plats": "A-hallen",
+   "arrangor": "IFK Lund Bordtennis",
+   "arrangorer": [
+    "IFK Lund Bordtennis"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1128/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
   }
@@ -4555,23 +4597,23 @@
     },
     {
      "placering": 2,
-     "lag": "Malmö IF: A2",
-     "klubb": "Malmö Idrottsförening",
-     "spelade": 2,
+     "lag": "IFK Lund Bordtennis",
+     "klubb": "IFK Lund Bordtennis",
+     "spelade": 4,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 4,
+     "forlorade": 2,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "IFK Lund Bordtennis",
-     "klubb": "IFK Lund Bordtennis",
+     "lag": "Malmö IF: A2",
+     "klubb": "Malmö Idrottsförening",
      "spelade": 3,
-     "vunna": 1,
+     "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 1,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -5062,22 +5104,22 @@
      "placering": 1,
      "lag": "Malmö IF U4",
      "klubb": "Malmö Idrottsförening",
-     "spelade": 2,
-     "vunna": 2,
+     "spelade": 3,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "IFK Lund U5",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 2,
-     "vunna": 2,
+     "spelade": 3,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -5093,6 +5135,17 @@
     },
     {
      "placering": 4,
+     "lag": "Limhamns BTK U2",
+     "klubb": "Limhamns Bordtennisklubb",
+     "spelade": 3,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Kvarnby AK U1",
      "klubb": "Kvarnby Atletklubb",
      "spelade": 3,
@@ -5103,24 +5156,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
-     "lag": "Limhamns BTK U2",
-     "klubb": "Limhamns Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 6,
      "lag": "Bjärreds BTK U1",
      "klubb": "Bjärreds Bordtennisklubb",
-     "spelade": 2,
+     "spelade": 3,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -5135,6 +5177,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "FIFH Malmö A",
+     "klubb": "FIFH Malmö Parasportförening",
+     "spelade": 5,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 10,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Trelleborgs BTK C",
      "klubb": "Trelleborgs Bordtennisklubb",
      "spelade": 5,
@@ -5142,17 +5195,6 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 9,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "FIFH Malmö A",
-     "klubb": "FIFH Malmö Parasportförening",
-     "spelade": 4,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
@@ -5192,10 +5234,10 @@
      "placering": 6,
      "lag": "Malmö IF D",
      "klubb": "Malmö Idrottsförening",
-     "spelade": 3,
+     "spelade": 4,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 2,
      "setdiff": "0–0"
     },

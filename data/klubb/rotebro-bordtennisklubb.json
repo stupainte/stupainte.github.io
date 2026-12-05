@@ -4,7 +4,7 @@
   "namn": "Rotebro Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-03T03:22:41Z",
+ "uppdaterad": "2026-12-05T12:53:01Z",
  "lag": [
   {
    "namn": "Rotebro BTK",
@@ -40,24 +40,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-04",
-   "tid": "18:00",
-   "serie_id": "464-7934-0",
-   "serie": "Div 7 Norra B",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Rotebro BTK C2",
-   "borta": "Upplands Väsby BTK C1",
-   "hemma_klubb": "Rotebro Bordtennisklubb",
-   "borta_klubb": "Upplands Väsby Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Rotebro Bordtennisklubb",
-   "arrangorer": [
-    "Rotebro Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1590/2/7/7"
-  },
   {
    "datum": "2026-12-06",
    "tid": "18:00",
@@ -1015,36 +997,6 @@
  ],
  "arrangerar": [
   {
-   "datum": "2026-12-04",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Div 7 Norra B"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-04",
-     "tid": "18:00",
-     "serie_id": "464-7934-0",
-     "serie": "Div 7 Norra B",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "Rotebro BTK C2",
-     "borta": "Upplands Väsby BTK C1",
-     "hemma_klubb": "Rotebro Bordtennisklubb",
-     "borta_klubb": "Upplands Väsby Bordtennisklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "Rotebro Bordtennisklubb",
-     "arrangorer": [
-      "Rotebro Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1590/2/7/7"
-    }
-   ]
-  },
-  {
    "datum": "2026-12-06",
    "platser": [
     "Arrangörs hall"
@@ -1550,6 +1502,17 @@
     },
     {
      "placering": 3,
+     "lag": "Hammarby IF BTF E1",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 6,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Rotebro BTK B",
      "klubb": "Rotebro Bordtennisklubb",
      "spelade": 4,
@@ -1560,40 +1523,18 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
-     "lag": "Hammarby IF BTF E1",
-     "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 5,
      "lag": "Spånga TBK B",
      "klubb": "Spånga Tennis o Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 2,
+     "spelade": 5,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
-     "lag": "IFK Österåkers BTK E",
-     "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
      "lag": "Ängby SK F4",
      "klubb": "Ängby Sportklubb",
      "spelade": 5,
@@ -1604,13 +1545,24 @@
      "setdiff": "0–0"
     },
     {
+     "placering": 7,
+     "lag": "IFK Österåkers BTK E",
+     "klubb": "IFK Österåkers Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
      "placering": 8,
      "lag": "Tibble Kungsängen BTK D",
      "klubb": "Tibble-Kungsängen Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -1669,23 +1621,23 @@
     },
     {
      "placering": 5,
+     "lag": "Tibble Kungsängen BTK E1",
+     "klubb": "Tibble-Kungsängen Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
      "lag": "Järfälla BTF E",
      "klubb": "Järfälla Bordtennisförening",
      "spelade": 4,
      "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "Tibble Kungsängen BTK E1",
-     "klubb": "Tibble-Kungsängen Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -1704,10 +1656,10 @@
      "placering": 8,
      "lag": "Upplands Väsby BTK C2",
      "klubb": "Upplands Väsby Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -1722,6 +1674,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Solna BTK D1",
+     "klubb": "Solna Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 11,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Hammarby IF BTF F4",
      "klubb": "Hammarby IF Bordtennisförening",
      "spelade": 6,
@@ -1730,17 +1693,6 @@
      "forlorade": 1,
      "matchpoang": 10,
      "setdiff": "264–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Solna BTK D1",
-     "klubb": "Solna Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 9,
-     "setdiff": "0–0"
     },
     {
      "placering": 3,
@@ -1777,17 +1729,6 @@
     },
     {
      "placering": 6,
-     "lag": "Tibble Kungsängen BTK E2",
-     "klubb": "Tibble-Kungsängen Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
      "lag": "Upplands Väsby BTK C1",
      "klubb": "Upplands Väsby Bordtennisklubb",
      "spelade": 5,
@@ -1796,6 +1737,17 @@
      "forlorade": 4,
      "matchpoang": 2,
      "setdiff": "0–264"
+    },
+    {
+     "placering": 7,
+     "lag": "Tibble Kungsängen BTK E2",
+     "klubb": "Tibble-Kungsängen Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 2,
+     "setdiff": "0–0"
     },
     {
      "placering": 8,
