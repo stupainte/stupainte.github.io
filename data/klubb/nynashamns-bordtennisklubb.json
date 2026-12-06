@@ -4,7 +4,7 @@
   "namn": "Nynäshamns Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-05T12:53:01Z",
+ "uppdaterad": "2026-12-06T12:49:59Z",
  "lag": [
   {
    "namn": "NBTK Juniorer",
@@ -72,24 +72,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-06",
-   "tid": "12:30",
-   "serie_id": "464-7937-0",
-   "serie": "Div 7 Södra A",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Djurgårdens IF BTF C4",
-   "borta": "Nynäshamns BTK B2",
-   "hemma_klubb": "Djurgårdens IF BTF",
-   "borta_klubb": "Nynäshamns Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Djurgårdens IF BTF",
-   "arrangorer": [
-    "Djurgårdens IF BTF"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7"
-  },
   {
    "datum": "2026-12-06",
    "tid": "16:30",
@@ -1331,6 +1313,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-06",
+   "tid": "12:30",
+   "serie_id": "464-7937-0",
+   "serie": "Div 7 Södra A",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Djurgårdens IF BTF C4",
+   "borta": "Nynäshamns BTK B2",
+   "hemma_klubb": "Djurgårdens IF BTF",
+   "borta_klubb": "Nynäshamns Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Djurgårdens IF BTF",
+   "arrangorer": [
+    "Djurgårdens IF BTF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -1835,25 +1837,25 @@
     },
     {
      "placering": 7,
-     "lag": "Nynäshamns BTK B2",
-     "klubb": "Nynäshamns Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 0,
+     "lag": "Djurgårdens IF BTF C4",
+     "klubb": "Djurgårdens IF BTF",
+     "spelade": 6,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 0,
-     "setdiff": "0–0"
+     "matchpoang": 2,
+     "setdiff": "264–0"
     },
     {
      "placering": 8,
-     "lag": "Djurgårdens IF BTF C4",
-     "klubb": "Djurgårdens IF BTF",
-     "spelade": 5,
+     "lag": "Nynäshamns BTK B2",
+     "klubb": "Nynäshamns Bordtennisklubb",
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 0,
-     "setdiff": "0–0"
+     "setdiff": "0–264"
     }
    ]
   },

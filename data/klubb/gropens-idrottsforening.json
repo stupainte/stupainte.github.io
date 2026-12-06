@@ -4,7 +4,7 @@
   "namn": "Gropens Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-05T12:53:01Z",
+ "uppdaterad": "2026-12-06T12:49:59Z",
  "lag": [
   {
    "namn": "Gropens IF-A",
@@ -32,42 +32,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-05",
-   "tid": "10:00",
-   "serie_id": "460-8011-0",
-   "serie": "Division 4",
-   "evenemang": "Örebro Läns Distriktsserier 2026/2027",
-   "omgang": "Round 5",
-   "hemma": "BTK Safir-C2",
-   "borta": "Gropens IF-A",
-   "hemma_klubb": "Bordtennisklubben Safir",
-   "borta_klubb": "Gropens Idrottsförening",
-   "plats": "Västra Skolan Hallsberg",
-   "arrangor": "Östansjö Idrottsförening",
-   "arrangorer": [
-    "Östansjö Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/460/1059/2/7/7"
-  },
-  {
-   "datum": "2026-12-05",
-   "tid": "14:00",
-   "serie_id": "460-8011-0",
-   "serie": "Division 4",
-   "evenemang": "Örebro Läns Distriktsserier 2026/2027",
-   "omgang": "Round 6",
-   "hemma": "BTK Safir-C1",
-   "borta": "Gropens IF-A",
-   "hemma_klubb": "Bordtennisklubben Safir",
-   "borta_klubb": "Gropens Idrottsförening",
-   "plats": "Västra Skolan Hallsberg",
-   "arrangor": "Östansjö Idrottsförening",
-   "arrangorer": [
-    "Östansjö Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/460/1059/2/7/7"
-  },
   {
    "datum": "2026-12-10",
    "tid": "18:00",
@@ -834,6 +798,46 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-05",
+   "tid": "10:00",
+   "serie_id": "460-8011-0",
+   "serie": "Division 4",
+   "evenemang": "Örebro Läns Distriktsserier 2026/2027",
+   "omgang": "Round 5",
+   "hemma": "BTK Safir-C2",
+   "borta": "Gropens IF-A",
+   "hemma_klubb": "Bordtennisklubben Safir",
+   "borta_klubb": "Gropens Idrottsförening",
+   "plats": "Västra Skolan Hallsberg",
+   "arrangor": "Östansjö Idrottsförening",
+   "arrangorer": [
+    "Östansjö Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/460/1059/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-05",
+   "tid": "14:00",
+   "serie_id": "460-8011-0",
+   "serie": "Division 4",
+   "evenemang": "Örebro Läns Distriktsserier 2026/2027",
+   "omgang": "Round 6",
+   "hemma": "BTK Safir-C1",
+   "borta": "Gropens IF-A",
+   "hemma_klubb": "Bordtennisklubben Safir",
+   "borta_klubb": "Gropens Idrottsförening",
+   "plats": "Västra Skolan Hallsberg",
+   "arrangor": "Östansjö Idrottsförening",
+   "arrangorer": [
+    "Östansjö Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/460/1059/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-02-11",
    "tid": "18:00",
    "serie_id": "460-8125-0",
@@ -1256,22 +1260,22 @@
      "placering": 1,
      "lag": "BTK Safir-C1",
      "klubb": "Bordtennisklubben Safir",
-     "spelade": 4,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Gropens IF-A",
      "klubb": "Gropens Idrottsförening",
-     "spelade": 4,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 7,
+     "forlorade": 2,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
@@ -1300,10 +1304,10 @@
      "placering": 5,
      "lag": "AGA BTK-B",
      "klubb": "Aga Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -1311,33 +1315,33 @@
      "placering": 6,
      "lag": "BTK Safir-C2",
      "klubb": "Bordtennisklubben Safir",
-     "spelade": 4,
-     "vunna": 1,
+     "spelade": 6,
+     "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 2,
+     "forlorade": 4,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Örebro BTS-A",
-     "klubb": "Föreningen Örebro Bordtennis Seniorer",
-     "spelade": 4,
-     "vunna": 0,
+     "lag": "Östansjö IF-A",
+     "klubb": "Östansjö Idrottsförening",
+     "spelade": 5,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 8,
-     "lag": "Östansjö IF-A",
-     "klubb": "Östansjö Idrottsförening",
-     "spelade": 4,
+     "lag": "Örebro BTS-A",
+     "klubb": "Föreningen Örebro Bordtennis Seniorer",
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 0,
+     "forlorade": 6,
+     "matchpoang": 1,
      "setdiff": "0–0"
     }
    ]
