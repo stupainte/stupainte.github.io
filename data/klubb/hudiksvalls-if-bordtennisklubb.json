@@ -4,7 +4,7 @@
   "namn": "Hudiksvalls IF Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-16T12:20:52Z",
+ "uppdaterad": "2026-12-07T14:29:13Z",
  "lag": [
   {
    "namn": "Hudiksvalls IF BTK A",
@@ -85,24 +85,6 @@
     "Hudiksvalls IF Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
-  },
-  {
-   "datum": "2026-12-14",
-   "tid": "18:00",
-   "serie_id": "376-7265-0",
-   "serie": "Ungdomsserier",
-   "evenemang": "Norrlands BTF",
-   "omgang": "Round 8",
-   "hemma": "Hudiksvalls IF BTK C",
-   "borta": "Alfta BTK F",
-   "hemma_klubb": "Hudiksvalls IF Bordtennisklubb",
-   "borta_klubb": "Alfta Bordtennisklubb",
-   "plats": "Hudiksvall",
-   "arrangor": "Hudiksvalls IF Bordtennisklubb",
-   "arrangorer": [
-    "Hudiksvalls IF Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1065/2/7/7"
   },
   {
    "datum": "2026-12-19",
@@ -695,6 +677,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-14",
+   "tid": "18:00",
+   "serie_id": "376-7265-0",
+   "serie": "Ungdomsserier",
+   "evenemang": "Norrlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Hudiksvalls IF BTK C",
+   "borta": "Alfta BTK F",
+   "hemma_klubb": "Hudiksvalls IF Bordtennisklubb",
+   "borta_klubb": "Alfta Bordtennisklubb",
+   "plats": "Hudiksvall",
+   "arrangor": "Hudiksvalls IF Bordtennisklubb",
+   "arrangorer": [
+    "Hudiksvalls IF Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1065/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-12-19",
    "tid": "18:00",
    "serie_id": "376-7265-0",
@@ -916,7 +918,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1065/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1065/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     }
    ]
   },
@@ -1426,6 +1430,17 @@
     },
     {
      "placering": 4,
+     "lag": "Hudiksvalls IF BTK C",
+     "klubb": "Hudiksvalls IF Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 3,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Ortvikens PK F",
      "klubb": "Ortvikens Pingisklubb",
      "spelade": 5,
@@ -1436,7 +1451,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
+     "placering": 6,
      "lag": "Söderhamns UIF G",
      "klubb": "Söderhamns Ungdomsgårds IF",
      "spelade": 4,
@@ -1447,7 +1462,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 6,
+     "placering": 7,
      "lag": "Söderhamns UIF H",
      "klubb": "Söderhamns Ungdomsgårds IF",
      "spelade": 4,
@@ -1455,17 +1470,6 @@
      "oavgjorda": 0,
      "forlorade": 4,
      "matchpoang": 1,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
-     "lag": "Hudiksvalls IF BTK C",
-     "klubb": "Hudiksvalls IF Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {

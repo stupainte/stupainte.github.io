@@ -4,7 +4,7 @@
   "namn": "Nynäshamns Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-06T12:49:59Z",
+ "uppdaterad": "2026-12-07T14:29:13Z",
  "lag": [
   {
    "namn": "NBTK Juniorer",
@@ -72,24 +72,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-06",
-   "tid": "16:30",
-   "serie_id": "464-7930-0",
-   "serie": "Div 6 Södra B",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Nynäshamns BTK",
-   "borta": "Tullinge TP BTK D",
-   "hemma_klubb": "Nynäshamns Bordtennisklubb",
-   "borta_klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Nynäshamns Bordtennisklubb",
-   "arrangorer": [
-    "Nynäshamns Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7"
-  },
   {
    "datum": "2026-12-11",
    "tid": "19:00",
@@ -1333,39 +1315,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-06",
+   "tid": "16:30",
+   "serie_id": "464-7930-0",
+   "serie": "Div 6 Södra B",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Nynäshamns BTK",
+   "borta": "Tullinge TP BTK D",
+   "hemma_klubb": "Nynäshamns Bordtennisklubb",
+   "borta_klubb": "Tullinge Triangelpojkar Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Nynäshamns Bordtennisklubb",
+   "arrangorer": [
+    "Nynäshamns Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-06",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Div 6 Södra B"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-06",
-     "tid": "16:30",
-     "serie_id": "464-7930-0",
-     "serie": "Div 6 Södra B",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 6",
-     "hemma": "Nynäshamns BTK",
-     "borta": "Tullinge TP BTK D",
-     "hemma_klubb": "Nynäshamns Bordtennisklubb",
-     "borta_klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "Nynäshamns Bordtennisklubb",
-     "arrangorer": [
-      "Nynäshamns Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-13",
    "platser": [
@@ -1685,35 +1657,35 @@
     },
     {
      "placering": 2,
-     "lag": "Nynäshamns BTK",
-     "klubb": "Nynäshamns Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
+     "lag": "Ängby SK F3",
+     "klubb": "Ängby Sportklubb",
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Ängby SK F3",
-     "klubb": "Ängby Sportklubb",
-     "spelade": 5,
+     "lag": "Nynäshamns BTK",
+     "klubb": "Nynäshamns Bordtennisklubb",
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 7,
+     "forlorade": 3,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
      "lag": "Tullinge TP BTK D",
      "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 6,
+     "forlorade": 4,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -1729,8 +1701,8 @@
     },
     {
      "placering": 6,
-     "lag": "Boo RK E1",
-     "klubb": "Boo Racketklubb",
+     "lag": "Spårvägens BTK H1",
+     "klubb": "Spårvägens Bordtennisklubb",
      "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
@@ -1740,12 +1712,12 @@
     },
     {
      "placering": 7,
-     "lag": "Spårvägens BTK H1",
-     "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Boo RK E1",
+     "klubb": "Boo Racketklubb",
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -1795,11 +1767,11 @@
      "placering": 3,
      "lag": "Jarlabergs BTK B2",
      "klubb": "Jarlabergs Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
@@ -1828,10 +1800,10 @@
      "placering": 6,
      "lag": "Tyresö BTK E3",
      "klubb": "Tyresö Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 4,
      "setdiff": "0–0"
     },

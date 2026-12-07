@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Final"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-01T22:07:53Z",
+ "uppdaterad": "2026-12-07T14:29:13Z",
  "lag": [
   {
    "namn": "BTK Final",
@@ -56,24 +56,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-06",
-   "tid": "13:00",
-   "serie_id": "372-6633-0",
-   "serie": "DIV 4 NORRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Vaggeryds BTK B",
-   "borta": "BTK Final A",
-   "hemma_klubb": "Vaggeryds Bordtennisklubb",
-   "borta_klubb": "Bordtennisklubben Final",
-   "plats": "Vaggeryds Idrottshall",
-   "arrangor": "Vaggeryds Bordtennisklubb",
-   "arrangorer": [
-    "Vaggeryds Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "10:00",
@@ -980,6 +962,37 @@
   }
  ],
  "arrangerar": [
+  {
+   "datum": "2026-12-12",
+   "platser": [
+    "Tranås"
+   ],
+   "serier": [
+    "Höst Ungd U3 Norr"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2026-12-12",
+     "tid": "13:00",
+     "serie_id": "372-10406-0",
+     "serie": "Höst Ungd U3 Norr",
+     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+     "omgang": "Round 1",
+     "hemma": "Tranås BTK 1",
+     "borta": "KFUM Jönköping 1",
+     "hemma_klubb": "Tranås Bordtennisklubb",
+     "borta_klubb": "KFUM Jönköping",
+     "plats": "Tranås",
+     "arrangor": "Bordtennisklubben Final / Tranås Bordtennisklubb",
+     "arrangorer": [
+      "Bordtennisklubben Final",
+      "Tranås Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1951/2/7/7"
+    }
+   ]
+  },
   {
    "datum": "2026-12-13",
    "platser": [

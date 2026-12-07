@@ -4,7 +4,7 @@
   "namn": "Bro Idrottsklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-06T12:49:59Z",
+ "uppdaterad": "2026-12-07T14:29:13Z",
  "lag": [
   {
    "namn": "Bro IK",
@@ -112,24 +112,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-06",
-   "tid": "15:30",
-   "serie_id": "464-8289-0",
-   "serie": "Vet 35 Div 1",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "IFK Österåkers BTK ",
-   "borta": "Bro IK",
-   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
-   "borta_klubb": "Bro Idrottsklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "IFK Österåkers Bordtennisklubb",
-   "arrangorer": [
-    "IFK Österåkers Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1595/2/7/7"
-  },
   {
    "datum": "2026-12-07",
    "tid": "12:30",
@@ -3089,6 +3071,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1580/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-05",
+   "tid": "17:30",
+   "serie_id": "464-8290-0",
+   "serie": "Vet 35 Div 2",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Boo RK B",
+   "borta": "Bro IK B",
+   "hemma_klubb": "Boo Racketklubb",
+   "borta_klubb": "Bro Idrottsklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Boo Racketklubb",
+   "arrangorer": [
+    "Boo Racketklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1596/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-06",
+   "tid": "15:30",
+   "serie_id": "464-8289-0",
+   "serie": "Vet 35 Div 1",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "IFK Österåkers BTK ",
+   "borta": "Bro IK",
+   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
+   "borta_klubb": "Bro Idrottsklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "IFK Österåkers Bordtennisklubb",
+   "arrangorer": [
+    "IFK Österåkers Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1595/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
   }
  ],
  "arrangerar": [
@@ -4202,21 +4224,21 @@
      "placering": 1,
      "lag": "IFK Täby BTK B",
      "klubb": "IFK Täby Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "IFK Österåkers BTK D",
      "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 9,
      "setdiff": "0–0"
     },
@@ -4257,11 +4279,11 @@
      "placering": 6,
      "lag": "Ängby SK E",
      "klubb": "Ängby Sportklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 3,
+     "forlorade": 5,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
@@ -4279,11 +4301,11 @@
      "placering": 8,
      "lag": "Sundbybergs IK",
      "klubb": "Sundbybergs Idrottsklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 0,
+     "forlorade": 6,
+     "matchpoang": 1,
      "setdiff": "0–0"
     }
    ]
@@ -4740,15 +4762,26 @@
      "placering": 2,
      "lag": "Bro IK",
      "klubb": "Bro Idrottsklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 8,
+     "forlorade": 3,
+     "matchpoang": 9,
      "setdiff": "198–0"
     },
     {
      "placering": 3,
+     "lag": "IFK Österåkers BTK ",
+     "klubb": "IFK Österåkers Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 7,
+     "setdiff": "198–0"
+    },
+    {
+     "placering": 4,
      "lag": "KFUM Stocksund A",
      "klubb": "KFUM Stocksund IA",
      "spelade": 5,
@@ -4759,20 +4792,9 @@
      "setdiff": "198–0"
     },
     {
-     "placering": 4,
+     "placering": 5,
      "lag": "Spårvägens BTK",
      "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
-     "setdiff": "198–0"
-    },
-    {
-     "placering": 5,
-     "lag": "IFK Österåkers BTK ",
-     "klubb": "IFK Österåkers Bordtennisklubb",
      "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
@@ -4826,10 +4848,10 @@
      "placering": 1,
      "lag": "IFK Österåkers BTK B",
      "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 9,
      "setdiff": "0–0"
     },
@@ -4837,15 +4859,37 @@
      "placering": 2,
      "lag": "Bro IK B",
      "klubb": "Bro Idrottsklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
+     "lag": "KFUM Stocksund B",
+     "klubb": "KFUM Stocksund IA",
+     "spelade": 6,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Boo RK B",
+     "klubb": "Boo Racketklubb",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Hammarby IF BTF ",
      "klubb": "Hammarby IF Bordtennisförening",
      "spelade": 6,
@@ -4856,47 +4900,25 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
-     "lag": "KFUM Stocksund B",
-     "klubb": "KFUM Stocksund IA",
-     "spelade": 5,
+     "placering": 6,
+     "lag": "Norrtulls SK B",
+     "klubb": "Norrtulls Sportklubb",
+     "spelade": 6,
      "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
-     "lag": "Boo RK B",
-     "klubb": "Boo Racketklubb",
-     "spelade": 5,
-     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 4,
      "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "Spårvägens BTK B",
-     "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Norrtulls SK B",
-     "klubb": "Norrtulls Sportklubb",
-     "spelade": 5,
-     "vunna": 1,
+     "lag": "Spårvägens BTK B",
+     "klubb": "Spårvägens Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 3,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
@@ -4954,23 +4976,23 @@
     },
     {
      "placering": 4,
+     "lag": "IFK Österåkers BTK C",
+     "klubb": "IFK Österåkers Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Hammarby IF BTF B2",
      "klubb": "Hammarby IF Bordtennisförening",
      "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
-     "lag": "IFK Österåkers BTK C",
-     "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
@@ -4989,10 +5011,10 @@
      "placering": 7,
      "lag": "IFK Täby BTK B1",
      "klubb": "IFK Täby Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 3,
      "setdiff": "0–0"
     },

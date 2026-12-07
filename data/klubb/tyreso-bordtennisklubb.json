@@ -4,7 +4,7 @@
   "namn": "Tyresö Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-06T12:49:59Z",
+ "uppdaterad": "2026-12-07T14:29:13Z",
  "lag": [
   {
    "namn": "Tyresö BTK",
@@ -136,60 +136,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-06",
-   "tid": "15:30",
-   "serie_id": "464-7911-0",
-   "serie": "Div 5 Södra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Norrtulls SK E",
-   "borta": "Tyresö BTK C",
-   "hemma_klubb": "Norrtulls Sportklubb",
-   "borta_klubb": "Tyresö Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Norrtulls Sportklubb",
-   "arrangorer": [
-    "Norrtulls Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1584/2/7/7"
-  },
-  {
-   "datum": "2026-12-06",
-   "tid": "15:30",
-   "serie_id": "464-7938-0",
-   "serie": "Div 7 Södra B",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Ingarö IF C2",
-   "borta": "Tyresö BTK E2",
-   "hemma_klubb": "Ingarö Idrottsförening",
-   "borta_klubb": "Tyresö Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Ingarö Idrottsförening",
-   "arrangorer": [
-    "Ingarö Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1594/2/7/7"
-  },
-  {
-   "datum": "2026-12-06",
-   "tid": "18:00",
-   "serie_id": "464-7937-0",
-   "serie": "Div 7 Södra A",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 6",
-   "hemma": "Jarlabergs BTK B2",
-   "borta": "Tyresö BTK E3",
-   "hemma_klubb": "Jarlabergs Bordtennisklubb",
-   "borta_klubb": "Tyresö Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Jarlabergs Bordtennisklubb",
-   "arrangorer": [
-    "Jarlabergs Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7"
-  },
   {
    "datum": "2026-12-09",
    "tid": "10:00",
@@ -3017,6 +2963,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1579/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-06",
+   "tid": "15:30",
+   "serie_id": "464-7911-0",
+   "serie": "Div 5 Södra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Norrtulls SK E",
+   "borta": "Tyresö BTK C",
+   "hemma_klubb": "Norrtulls Sportklubb",
+   "borta_klubb": "Tyresö Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Norrtulls Sportklubb",
+   "arrangorer": [
+    "Norrtulls Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1584/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-06",
+   "tid": "18:00",
+   "serie_id": "464-7937-0",
+   "serie": "Div 7 Södra A",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Jarlabergs BTK B2",
+   "borta": "Tyresö BTK E3",
+   "hemma_klubb": "Jarlabergs Bordtennisklubb",
+   "borta_klubb": "Tyresö Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Jarlabergs Bordtennisklubb",
+   "arrangorer": [
+    "Jarlabergs Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -3894,34 +3880,34 @@
     },
     {
      "placering": 2,
-     "lag": "Tyresö BTK C",
-     "klubb": "Tyresö Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Ingarö IF B",
+     "klubb": "Ingarö Idrottsförening",
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 8,
+     "forlorade": 2,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Ingarö IF B",
-     "klubb": "Ingarö Idrottsförening",
-     "spelade": 5,
-     "vunna": 3,
+     "lag": "Tyresö BTK C",
+     "klubb": "Tyresö Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
      "lag": "Boo RK D",
      "klubb": "Boo Racketklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
@@ -3929,11 +3915,11 @@
      "placering": 5,
      "lag": "Norrtulls SK E",
      "klubb": "Norrtulls Sportklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
+     "forlorade": 4,
+     "matchpoang": 6,
      "setdiff": "0–264"
     },
     {
@@ -3982,22 +3968,22 @@
      "placering": 1,
      "lag": "Norrtulls SK F1",
      "klubb": "Norrtulls Sportklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 9,
-     "setdiff": "0–0"
+     "matchpoang": 11,
+     "setdiff": "264–0"
     },
     {
      "placering": 2,
      "lag": "Solna BTK C",
      "klubb": "Solna Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 9,
+     "forlorade": 2,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -4035,6 +4021,17 @@
     },
     {
      "placering": 6,
+     "lag": "Spårvägens BTK H2",
+     "klubb": "Spårvägens Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 3,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
      "lag": "Ängby SK F2",
      "klubb": "Ängby Sportklubb",
      "spelade": 6,
@@ -4045,26 +4042,15 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 7,
-     "lag": "Spårvägens BTK H2",
-     "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 8,
      "lag": "Djurgårdens IF BTF B",
      "klubb": "Djurgårdens IF BTF",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
-     "setdiff": "0–0"
+     "setdiff": "0–264"
     }
    ]
   },
@@ -4090,10 +4076,10 @@
      "placering": 2,
      "lag": "Solna BTK D2",
      "klubb": "Solna Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
@@ -4110,6 +4096,17 @@
     },
     {
      "placering": 4,
+     "lag": "Spårvägens BTK I",
+     "klubb": "Spårvägens Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Tyresö BTK E1",
      "klubb": "Tyresö Bordtennisklubb",
      "spelade": 5,
@@ -4117,17 +4114,6 @@
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
-     "lag": "Spårvägens BTK I",
-     "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
@@ -4187,11 +4173,11 @@
      "placering": 3,
      "lag": "Jarlabergs BTK B2",
      "klubb": "Jarlabergs Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
@@ -4220,10 +4206,10 @@
      "placering": 6,
      "lag": "Tyresö BTK E3",
      "klubb": "Tyresö Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -4348,11 +4334,11 @@
      "placering": 1,
      "lag": "Ingarö IF",
      "klubb": "Ingarö Idrottsförening",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 7,
+     "forlorade": 3,
+     "matchpoang": 8,
      "setdiff": "0–198"
     },
     {
@@ -4425,11 +4411,11 @@
      "placering": 8,
      "lag": "Ängby SK C1",
      "klubb": "Ängby Sportklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 3,
+     "forlorade": 5,
+     "matchpoang": 4,
      "setdiff": "0–0"
     }
    ]

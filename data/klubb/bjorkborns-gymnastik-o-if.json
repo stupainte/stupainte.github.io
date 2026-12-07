@@ -4,7 +4,7 @@
   "namn": "Björkborns Gymnastik O IF"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-18T12:33:01Z",
+ "uppdaterad": "2026-12-07T14:29:13Z",
  "lag": [
   {
    "namn": "Björkborn",
@@ -23,7 +23,27 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
   }
  ],
- "kommande": [],
+ "kommande": [
+  {
+   "datum": "2026-12-12",
+   "tid": "13:30",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Arvika",
+   "borta": "Björkborn",
+   "hemma_klubb": "Arvika Bordtennisklubb",
+   "borta_klubb": "Björkborns Gymnastik O IF",
+   "plats": "Hall 1",
+   "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
+   "arrangorer": [
+    "Arvika Bordtennisklubb",
+    "Björkborns Gymnastik O IF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+  }
+ ],
  "resultat": [
   {
    "datum": "",
@@ -270,7 +290,78 @@
    "borta_poang": 2
   }
  ],
- "arrangerar": [],
+ "arrangerar": [
+  {
+   "datum": "2026-12-12",
+   "platser": [
+    "Björkborn",
+    "Hall 1"
+   ],
+   "serier": [
+    "Division 4"
+   ],
+   "antal": 3,
+   "matcher": [
+    {
+     "datum": "2026-12-12",
+     "tid": "10:00",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 7",
+     "hemma": "Arvika",
+     "borta": "Värmskog",
+     "hemma_klubb": "Arvika Bordtennisklubb",
+     "borta_klubb": "Värmskogs Sportklubb",
+     "plats": "Björkborn",
+     "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
+     "arrangorer": [
+      "Arvika Bordtennisklubb",
+      "Björkborns Gymnastik O IF"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    },
+    {
+     "datum": "2026-12-12",
+     "tid": "13:30",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 8",
+     "hemma": "Värmskog",
+     "borta": "Carlstad",
+     "hemma_klubb": "Värmskogs Sportklubb",
+     "borta_klubb": "Carlstads Bordtennisklubb",
+     "plats": "Hall 1",
+     "arrangor": "Björkborns Gymnastik O IF / Värmskogs Sportklubb",
+     "arrangorer": [
+      "Björkborns Gymnastik O IF",
+      "Värmskogs Sportklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    },
+    {
+     "datum": "2026-12-12",
+     "tid": "13:30",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 8",
+     "hemma": "Arvika",
+     "borta": "Björkborn",
+     "hemma_klubb": "Arvika Bordtennisklubb",
+     "borta_klubb": "Björkborns Gymnastik O IF",
+     "plats": "Hall 1",
+     "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
+     "arrangorer": [
+      "Arvika Bordtennisklubb",
+      "Björkborns Gymnastik O IF"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    }
+   ]
+  }
+ ],
  "tabeller": [
   {
    "serie_id": "501-7039-0",

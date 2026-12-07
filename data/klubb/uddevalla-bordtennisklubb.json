@@ -4,7 +4,7 @@
   "namn": "Uddevalla Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-06T12:49:59Z",
+ "uppdaterad": "2026-12-07T14:29:13Z",
  "lag": [
   {
    "namn": "Uddevalla BTK",
@@ -1368,7 +1368,7 @@
    "serier": [
     "4-Nordvästra"
    ],
-   "antal": 8,
+   "antal": 7,
    "matcher": [
     {
      "datum": "2026-12-12",
@@ -1489,24 +1489,6 @@
      "borta": "Bullarens GoIF",
      "hemma_klubb": "Kvillebyns Sportklubb",
      "borta_klubb": "Bullarens Gymnastik o Idrottsförening",
-     "plats": "Uddevalla",
-     "arrangor": "Uddevalla Bordtennisklubb",
-     "arrangorer": [
-      "Uddevalla Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1081/2/7/7"
-    },
-    {
-     "datum": "2026-12-12",
-     "tid": "14:00",
-     "serie_id": "367-6342-0",
-     "serie": "4-Nordvästra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 8",
-     "hemma": "Trollhättans BTK A1",
-     "borta": "Trollhättans BTK A2",
-     "hemma_klubb": "Trollhättans Bordtennisklubb",
-     "borta_klubb": "Trollhättans Bordtennisklubb",
      "plats": "Uddevalla",
      "arrangor": "Uddevalla Bordtennisklubb",
      "arrangorer": [
@@ -1669,6 +1651,37 @@
       "Uddevalla Bordtennisklubb"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1365/2/7/7"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-20",
+   "platser": [
+    "Uddevalla"
+   ],
+   "serier": [
+    "4-Nordvästra"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2026-12-20",
+     "tid": "10:00",
+     "serie_id": "367-6342-0",
+     "serie": "4-Nordvästra",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 8",
+     "hemma": "Trollhättans BTK A1",
+     "borta": "Trollhättans BTK A2",
+     "hemma_klubb": "Trollhättans Bordtennisklubb",
+     "borta_klubb": "Trollhättans Bordtennisklubb",
+     "plats": "Uddevalla",
+     "arrangor": "Trollhättans Bordtennisklubb / Uddevalla Bordtennisklubb",
+     "arrangorer": [
+      "Trollhättans Bordtennisklubb",
+      "Uddevalla Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1081/2/7/7"
     }
    ]
   },

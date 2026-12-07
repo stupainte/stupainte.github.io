@@ -4,7 +4,7 @@
   "namn": "Arvika Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-03T03:22:41Z",
+ "uppdaterad": "2026-12-07T14:29:13Z",
  "lag": [
   {
    "namn": "Arvika",
@@ -63,7 +63,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
   }
  ],
- "kommande": [],
+ "kommande": [
+  {
+   "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 7",
+   "hemma": "Arvika",
+   "borta": "Värmskog",
+   "hemma_klubb": "Arvika Bordtennisklubb",
+   "borta_klubb": "Värmskogs Sportklubb",
+   "plats": "Björkborn",
+   "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
+   "arrangorer": [
+    "Arvika Bordtennisklubb",
+    "Björkborns Gymnastik O IF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "13:30",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Arvika",
+   "borta": "Björkborn",
+   "hemma_klubb": "Arvika Bordtennisklubb",
+   "borta_klubb": "Björkborns Gymnastik O IF",
+   "plats": "Hall 1",
+   "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
+   "arrangorer": [
+    "Arvika Bordtennisklubb",
+    "Björkborns Gymnastik O IF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+  }
+ ],
  "resultat": [
   {
    "datum": "",
@@ -894,7 +933,59 @@
    "borta_poang": 2
   }
  ],
- "arrangerar": [],
+ "arrangerar": [
+  {
+   "datum": "2026-12-12",
+   "platser": [
+    "Björkborn",
+    "Hall 1"
+   ],
+   "serier": [
+    "Division 4"
+   ],
+   "antal": 2,
+   "matcher": [
+    {
+     "datum": "2026-12-12",
+     "tid": "10:00",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 7",
+     "hemma": "Arvika",
+     "borta": "Värmskog",
+     "hemma_klubb": "Arvika Bordtennisklubb",
+     "borta_klubb": "Värmskogs Sportklubb",
+     "plats": "Björkborn",
+     "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
+     "arrangorer": [
+      "Arvika Bordtennisklubb",
+      "Björkborns Gymnastik O IF"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    },
+    {
+     "datum": "2026-12-12",
+     "tid": "13:30",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 8",
+     "hemma": "Arvika",
+     "borta": "Björkborn",
+     "hemma_klubb": "Arvika Bordtennisklubb",
+     "borta_klubb": "Björkborns Gymnastik O IF",
+     "plats": "Hall 1",
+     "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
+     "arrangorer": [
+      "Arvika Bordtennisklubb",
+      "Björkborns Gymnastik O IF"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    }
+   ]
+  }
+ ],
  "tabeller": [
   {
    "serie_id": "501-7039-0",
@@ -1167,15 +1258,26 @@
      "placering": 7,
      "lag": "Sunne",
      "klubb": "Sunne Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
+     "spelade": 6,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 8,
+     "lag": "Kristinehamn 2",
+     "klubb": "Kristinehamns Bordtennisförening",
+     "spelade": 5,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 9,
      "lag": "Kristinehamn 1",
      "klubb": "Kristinehamns Bordtennisförening",
      "spelade": 5,
@@ -1183,17 +1285,6 @@
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 9,
-     "lag": "Kristinehamn 2",
-     "klubb": "Kristinehamns Bordtennisförening",
-     "spelade": 3,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
@@ -1244,10 +1335,10 @@
      "placering": 14,
      "lag": "Munkfors",
      "klubb": "Munkfors Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
