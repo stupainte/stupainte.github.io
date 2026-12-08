@@ -4,7 +4,7 @@
   "namn": "Kågeröds Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-28T12:42:59Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "Kågeröds BTK",
@@ -80,24 +80,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-07",
-   "tid": "19:15",
-   "serie_id": "513-7453-0",
-   "serie": "Division 4 Västra",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 6",
-   "hemma": "IFK Lund D1",
-   "borta": "Kågeröds BTK C",
-   "hemma_klubb": "IFK Lund Bordtennis",
-   "borta_klubb": "Kågeröds Bordtennisklubb",
-   "plats": "IFK-hallen, Centrala IP, Lund",
-   "arrangor": "IFK Lund Bordtennis",
-   "arrangorer": [
-    "IFK Lund Bordtennis"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1479/2/7/7"
-  },
   {
    "datum": "2026-12-09",
    "tid": "19:00",
@@ -2255,6 +2237,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1480/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-07",
+   "tid": "19:15",
+   "serie_id": "513-7453-0",
+   "serie": "Division 4 Västra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 6",
+   "hemma": "IFK Lund D1",
+   "borta": "Kågeröds BTK C",
+   "hemma_klubb": "IFK Lund Bordtennis",
+   "borta_klubb": "Kågeröds Bordtennisklubb",
+   "plats": "IFK-hallen, Centrala IP, Lund",
+   "arrangor": "IFK Lund Bordtennis",
+   "arrangorer": [
+    "IFK Lund Bordtennis"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1479/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -3136,10 +3138,10 @@
      "placering": 1,
      "lag": "IFK Lund D1",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 9,
      "setdiff": "0–0"
     },
@@ -3156,6 +3158,17 @@
     },
     {
      "placering": 3,
+     "lag": "Kågeröds BTK C",
+     "klubb": "Kågeröds Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Klippans BTK A",
      "klubb": "Klippans Bordtennisklubb",
      "spelade": 5,
@@ -3163,17 +3176,6 @@
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Kågeröds BTK C",
-     "klubb": "Kågeröds Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
@@ -3253,6 +3255,17 @@
     },
     {
      "placering": 3,
+     "lag": "IFK Lund E1",
+     "klubb": "IFK Lund Bordtennis",
+     "spelade": 5,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 6,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "IFK Lund E2",
      "klubb": "IFK Lund Bordtennis",
      "spelade": 4,
@@ -3263,24 +3276,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
-     "lag": "IFK Lund E1",
-     "klubb": "IFK Lund Bordtennis",
-     "spelade": 4,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 5,
      "lag": "BTK Scania C",
      "klubb": "Bordtennisklubben Scania",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 3,
      "setdiff": "0–0"
     },

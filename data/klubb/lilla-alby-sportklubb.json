@@ -4,7 +4,7 @@
   "namn": "Lilla Alby Sportklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-05T12:53:01Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "Lilla Alby SK",
@@ -16,24 +16,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-08",
-   "tid": "10:00",
-   "serie_id": "464-7787-0",
-   "serie": "Pensionär Serie D Norra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Spånga P. C2",
-   "borta": "Lilla Alby SK",
-   "hemma_klubb": "Spånga Tennis o Bordtennisklubb",
-   "borta_klubb": "Lilla Alby Sportklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Spånga Tennis o Bordtennisklubb",
-   "arrangorer": [
-    "Spånga Tennis o Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1580/2/7/7"
-  },
   {
    "datum": "2027-01-13",
    "tid": "09:00",
@@ -261,6 +243,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1580/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-08",
+   "tid": "10:00",
+   "serie_id": "464-7787-0",
+   "serie": "Pensionär Serie D Norra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Spånga P. C2",
+   "borta": "Lilla Alby SK",
+   "hemma_klubb": "Spånga Tennis o Bordtennisklubb",
+   "borta_klubb": "Lilla Alby Sportklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Spånga Tennis o Bordtennisklubb",
+   "arrangorer": [
+    "Spånga Tennis o Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1580/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -428,19 +430,19 @@
     },
     {
      "placering": 4,
-     "lag": "Hässelby PBK B",
-     "klubb": "Hässelby Pensionärers Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
+     "lag": "Spånga P. C2",
+     "klubb": "Spånga Tennis o Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Spånga P. C2",
-     "klubb": "Spånga Tennis o Bordtennisklubb",
+     "lag": "Hässelby PBK B",
+     "klubb": "Hässelby Pensionärers Bordtennisklubb",
      "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
@@ -452,10 +454,10 @@
      "placering": 6,
      "lag": "Lilla Alby SK",
      "klubb": "Lilla Alby Sportklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     },

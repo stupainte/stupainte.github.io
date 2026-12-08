@@ -4,7 +4,7 @@
   "namn": "Stocksunds Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "Stocksunds IF",
@@ -261,6 +261,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1063/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-06",
+   "tid": "12:30",
+   "serie_id": "464-8168-0",
+   "serie": "Division 8",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Djurgårdens IF BTF D",
+   "borta": "Stocksunds IF",
+   "hemma_klubb": "Djurgårdens IF BTF",
+   "borta_klubb": "Stocksunds Idrottsförening",
+   "plats": "Arrangörs hall",
+   "arrangor": "Djurgårdens IF BTF",
+   "arrangorer": [
+    "Djurgårdens IF BTF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1063/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -436,6 +456,17 @@
     },
     {
      "placering": 2,
+     "lag": "Stocksunds IF",
+     "klubb": "Stocksunds Idrottsförening",
+     "spelade": 6,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 9,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Spårvägens BTK J",
      "klubb": "Spårvägens Bordtennisklubb",
      "spelade": 6,
@@ -443,17 +474,6 @@
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 8,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Stocksunds IF",
-     "klubb": "Stocksunds Idrottsförening",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -491,19 +511,19 @@
     },
     {
      "placering": 7,
-     "lag": "Djurgårdens IF BTF D",
-     "klubb": "Djurgårdens IF BTF",
-     "spelade": 5,
+     "lag": "IFAH Parasport",
+     "klubb": "IFAH Parasportförening",
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 8,
-     "lag": "IFAH Parasport",
-     "klubb": "IFAH Parasportförening",
+     "lag": "Djurgårdens IF BTF D",
+     "klubb": "Djurgårdens IF BTF",
      "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,

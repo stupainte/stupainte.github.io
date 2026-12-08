@@ -4,7 +4,7 @@
   "namn": "Hässelby Pensionärers Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "Hässelby PBK",
@@ -32,24 +32,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-08",
-   "tid": "09:30",
-   "serie_id": "464-7784-0",
-   "serie": "Pensionär Serie B",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Hässelby PBK",
-   "borta": "Fältöverstens BTK",
-   "hemma_klubb": "Hässelby Pensionärers Bordtennisklubb",
-   "borta_klubb": "Fältöverstens Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Hässelby Pensionärers Bordtennisklubb",
-   "arrangorer": [
-    "Hässelby Pensionärers Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1578/2/7/7"
-  },
   {
    "datum": "2026-12-10",
    "tid": "10:00",
@@ -470,7 +452,7 @@
   },
   {
    "datum": "2026-10-06",
-   "tid": "11:00",
+   "tid": "11:15",
    "serie_id": "464-7784-0",
    "serie": "Pensionär Serie B",
    "evenemang": "Stockholms BTF 26/27",
@@ -650,7 +632,7 @@
   },
   {
    "datum": "2026-11-10",
-   "tid": "11:00",
+   "tid": "11:15",
    "serie_id": "464-7784-0",
    "serie": "Pensionär Serie B",
    "evenemang": "Stockholms BTF 26/27",
@@ -827,6 +809,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1582/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-08",
+   "tid": "09:30",
+   "serie_id": "464-7784-0",
+   "serie": "Pensionär Serie B",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Hässelby PBK",
+   "borta": "Fältöverstens BTK",
+   "hemma_klubb": "Hässelby Pensionärers Bordtennisklubb",
+   "borta_klubb": "Fältöverstens Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Hässelby Pensionärers Bordtennisklubb",
+   "arrangorer": [
+    "Hässelby Pensionärers Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1578/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -856,7 +858,9 @@
      "arrangorer": [
       "Hässelby Pensionärers Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1578/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1578/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   },
@@ -1182,6 +1186,17 @@
     },
     {
      "placering": 2,
+     "lag": "Bro IK",
+     "klubb": "Bro Idrottsklubb",
+     "spelade": 7,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 9,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Ängby SK B1",
      "klubb": "Ängby Sportklubb",
      "spelade": 6,
@@ -1192,7 +1207,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 3,
+     "placering": 4,
      "lag": "Ängby SK B2",
      "klubb": "Ängby Sportklubb",
      "spelade": 6,
@@ -1203,7 +1218,18 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
+     "placering": 5,
+     "lag": "Fältöverstens BTK",
+     "klubb": "Fältöverstens Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
      "lag": "Spårvägens V. BTK B1",
      "klubb": "Spårvägens Veteran Bordtennisklubb",
      "spelade": 6,
@@ -1214,35 +1240,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
-     "lag": "Bro IK",
-     "klubb": "Bro Idrottsklubb",
-     "spelade": 6,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 7,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "Fältöverstens BTK",
-     "klubb": "Fältöverstens Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 7,
      "lag": "Hammarby IF BTF ",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -1250,10 +1254,10 @@
      "placering": 8,
      "lag": "Hässelby PBK",
      "klubb": "Hässelby Pensionärers Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -1301,19 +1305,19 @@
     },
     {
      "placering": 4,
-     "lag": "Hässelby PBK B",
-     "klubb": "Hässelby Pensionärers Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
+     "lag": "Spånga P. C2",
+     "klubb": "Spånga Tennis o Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Spånga P. C2",
-     "klubb": "Spånga Tennis o Bordtennisklubb",
+     "lag": "Hässelby PBK B",
+     "klubb": "Hässelby Pensionärers Bordtennisklubb",
      "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
@@ -1325,10 +1329,10 @@
      "placering": 6,
      "lag": "Lilla Alby SK",
      "klubb": "Lilla Alby Sportklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     },

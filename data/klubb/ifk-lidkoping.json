@@ -4,7 +4,7 @@
   "namn": "IFK Lidköping"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-06T12:49:59Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "IFK Lidköping B1",
@@ -146,24 +146,6 @@
   },
   {
    "datum": "2027-01-04",
-   "tid": "18:00",
-   "serie_id": "367-6442-0",
-   "serie": "Div 5 Nordöstra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 9",
-   "hemma": "IFK Lidköping B1",
-   "borta": "Istrums SK",
-   "hemma_klubb": "IFK Lidköping",
-   "borta_klubb": "Istrums Skidklubb",
-   "plats": "-",
-   "arrangor": "IFK Lidköping",
-   "arrangorer": [
-    "IFK Lidköping"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1241/2/7/7"
-  },
-  {
-   "datum": "2027-01-04",
    "tid": "19:00",
    "serie_id": "367-7460-0",
    "serie": "6-Mellersta",
@@ -251,6 +233,24 @@
     "IFK Lidköping"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1243/2/7/7"
+  },
+  {
+   "datum": "2027-01-11",
+   "tid": "18:00",
+   "serie_id": "367-6442-0",
+   "serie": "Div 5 Nordöstra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 9",
+   "hemma": "IFK Lidköping B1",
+   "borta": "Istrums SK",
+   "hemma_klubb": "IFK Lidköping",
+   "borta_klubb": "Istrums Skidklubb",
+   "plats": "-",
+   "arrangor": "IFK Lidköping",
+   "arrangorer": [
+    "IFK Lidköping"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1241/2/7/7"
   },
   {
    "datum": "2027-01-11",
@@ -1912,29 +1912,10 @@
     "-"
    ],
    "serier": [
-    "6-Mellersta",
-    "Div 5 Nordöstra"
+    "6-Mellersta"
    ],
-   "antal": 2,
+   "antal": 1,
    "matcher": [
-    {
-     "datum": "2027-01-04",
-     "tid": "18:00",
-     "serie_id": "367-6442-0",
-     "serie": "Div 5 Nordöstra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 9",
-     "hemma": "IFK Lidköping B1",
-     "borta": "Istrums SK",
-     "hemma_klubb": "IFK Lidköping",
-     "borta_klubb": "Istrums Skidklubb",
-     "plats": "-",
-     "arrangor": "IFK Lidköping",
-     "arrangorer": [
-      "IFK Lidköping"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1241/2/7/7"
-    },
     {
      "datum": "2027-01-04",
      "tid": "19:00",
@@ -1962,9 +1943,10 @@
    ],
    "serier": [
     "6-Mellersta",
-    "Div 5 Mellersta"
+    "Div 5 Mellersta",
+    "Div 5 Nordöstra"
    ],
-   "antal": 2,
+   "antal": 3,
    "matcher": [
     {
      "datum": "2027-01-11",
@@ -1983,6 +1965,24 @@
       "IFK Lidköping"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1243/2/7/7"
+    },
+    {
+     "datum": "2027-01-11",
+     "tid": "18:00",
+     "serie_id": "367-6442-0",
+     "serie": "Div 5 Nordöstra",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 9",
+     "hemma": "IFK Lidköping B1",
+     "borta": "Istrums SK",
+     "hemma_klubb": "IFK Lidköping",
+     "borta_klubb": "Istrums Skidklubb",
+     "plats": "-",
+     "arrangor": "IFK Lidköping",
+     "arrangorer": [
+      "IFK Lidköping"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1241/2/7/7"
     },
     {
      "datum": "2027-01-11",

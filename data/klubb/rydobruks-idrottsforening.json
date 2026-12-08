@@ -4,7 +4,7 @@
   "namn": "Rydöbruks Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-05T12:53:01Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "Rydöbruks IF A",
@@ -56,24 +56,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "19:00",
-   "serie_id": "411-7533-0",
-   "serie": "Division 5 Mellersta (1)",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 8",
-   "hemma": "Rydöbruks IF A",
-   "borta": "BTK Ratic C1",
-   "hemma_klubb": "Rydöbruks Idrottsförening",
-   "borta_klubb": "Bordtennisklubben Ratic",
-   "plats": "Rydöbruk",
-   "arrangor": "Rydöbruks Idrottsförening",
-   "arrangorer": [
-    "Rydöbruks Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "19:00",
@@ -787,6 +769,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "19:00",
+   "serie_id": "411-7533-0",
+   "serie": "Division 5 Mellersta (1)",
+   "evenemang": "Hallands Bordtennisförbund 2026-27",
+   "omgang": "Round 8",
+   "hemma": "Rydöbruks IF A",
+   "borta": "BTK Ratic C1",
+   "hemma_klubb": "Rydöbruks Idrottsförening",
+   "borta_klubb": "Bordtennisklubben Ratic",
+   "plats": "Rydöbruk",
+   "arrangor": "Rydöbruks Idrottsförening",
+   "arrangorer": [
+    "Rydöbruks Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -816,7 +818,9 @@
      "arrangorer": [
       "Rydöbruks Idrottsförening"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   },

@@ -4,7 +4,7 @@
   "namn": "Lekstorps Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "Lekstorp Green Giants",
@@ -120,25 +120,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-07",
-   "tid": "19:00",
-   "serie_id": "371-7238-0",
-   "serie": "Division 6",
-   "evenemang": " Göteborgs Distriktserie",
-   "omgang": "Round 5",
-   "hemma": "Lekstorps IF E",
-   "borta": "IF IFO D",
-   "hemma_klubb": "Lekstorps Idrottsförening",
-   "borta_klubb": "Idrottsföreningen Ifo",
-   "plats": "Röselidsskolan",
-   "arrangor": "Göteborgs Bordtennisförbund / Lekstorps Idrottsförening",
-   "arrangorer": [
-    "Göteborgs Bordtennisförbund",
-    "Lekstorps Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1061/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "11:00",
@@ -2621,6 +2602,27 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-07",
+   "tid": "19:00",
+   "serie_id": "371-7238-0",
+   "serie": "Division 6",
+   "evenemang": " Göteborgs Distriktserie",
+   "omgang": "Round 5",
+   "hemma": "Lekstorps IF E",
+   "borta": "IF IFO D",
+   "hemma_klubb": "Lekstorps Idrottsförening",
+   "borta_klubb": "Idrottsföreningen Ifo",
+   "plats": "Röselidsskolan",
+   "arrangor": "Göteborgs Bordtennisförbund / Lekstorps Idrottsförening",
+   "arrangorer": [
+    "Göteborgs Bordtennisförbund",
+    "Lekstorps Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1061/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-12-13",
    "tid": "11:00",
    "serie_id": "417-5771-0",
@@ -2662,37 +2664,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-07",
-   "platser": [
-    "Röselidsskolan"
-   ],
-   "serier": [
-    "Division 6"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-07",
-     "tid": "19:00",
-     "serie_id": "371-7238-0",
-     "serie": "Division 6",
-     "evenemang": " Göteborgs Distriktserie",
-     "omgang": "Round 5",
-     "hemma": "Lekstorps IF E",
-     "borta": "IF IFO D",
-     "hemma_klubb": "Lekstorps Idrottsförening",
-     "borta_klubb": "Idrottsföreningen Ifo",
-     "plats": "Röselidsskolan",
-     "arrangor": "Göteborgs Bordtennisförbund / Lekstorps Idrottsförening",
-     "arrangorer": [
-      "Göteborgs Bordtennisförbund",
-      "Lekstorps Idrottsförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1061/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-13",
    "platser": [
@@ -3688,17 +3659,6 @@
     },
     {
      "placering": 3,
-     "lag": "Backa BTK B",
-     "klubb": "Backa Bordtennis Klubb",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
      "lag": "Rudalens IF A",
      "klubb": "Rudalens Idrottsförening",
      "spelade": 2,
@@ -3709,29 +3669,18 @@
      "setdiff": "0–0"
     },
     {
+     "placering": 4,
+     "lag": "Backa BTK B",
+     "klubb": "Backa Bordtennis Klubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
      "placering": 5,
-     "lag": "IF IFO D",
-     "klubb": "Idrottsföreningen Ifo",
-     "spelade": 2,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 1,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "IF IFO C",
-     "klubb": "Idrottsföreningen Ifo",
-     "spelade": 2,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
      "lag": "BTK Warta D",
      "klubb": "Bordtennisklubben Warta",
      "spelade": 1,
@@ -3742,14 +3691,36 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 8,
+     "placering": 6,
+     "lag": "IF IFO D",
+     "klubb": "Idrottsföreningen Ifo",
+     "spelade": 3,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 1,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
      "lag": "Lekstorps IF E",
      "klubb": "Lekstorps Idrottsförening",
+     "spelade": 3,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 3,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 8,
+     "lag": "IF IFO C",
+     "klubb": "Idrottsföreningen Ifo",
      "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     }
    ]

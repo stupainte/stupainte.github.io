@@ -4,7 +4,7 @@
   "namn": "Torslanda Idrottsklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "Team Tors-Björ",
@@ -496,6 +496,25 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1061/2/7/7"
   },
   {
+   "datum": "2027-02-06",
+   "tid": "17:45",
+   "serie_id": "371-7264-0",
+   "serie": "Division 10",
+   "evenemang": " Göteborgs Distriktserie",
+   "omgang": "Round 9",
+   "hemma": "Bohus IF A",
+   "borta": "Torslanda IK E",
+   "hemma_klubb": "Bohus Idrottsförening",
+   "borta_klubb": "Torslanda Idrottsklubb",
+   "plats": "Bohushallen",
+   "arrangor": "Göteborgs Bordtennisförbund / Bohus Idrottsförening",
+   "arrangorer": [
+    "Göteborgs Bordtennisförbund",
+    "Bohus Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1471/2/7/7"
+  },
+  {
    "datum": "2027-02-07",
    "tid": "14:00",
    "serie_id": "371-7232-0",
@@ -565,25 +584,6 @@
     "Torslanda Idrottsklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1063/2/7/7"
-  },
-  {
-   "datum": "2027-02-07",
-   "tid": "18:00",
-   "serie_id": "371-7264-0",
-   "serie": "Division 10",
-   "evenemang": " Göteborgs Distriktserie",
-   "omgang": "Round 9",
-   "hemma": "Bohus IF A",
-   "borta": "Torslanda IK E",
-   "hemma_klubb": "Bohus Idrottsförening",
-   "borta_klubb": "Torslanda Idrottsklubb",
-   "plats": "Bohushallen",
-   "arrangor": "Göteborgs Bordtennisförbund / Bohus Idrottsförening",
-   "arrangorer": [
-    "Göteborgs Bordtennisförbund",
-    "Bohus Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1471/2/7/7"
   },
   {
    "datum": "2027-02-14",
@@ -2694,17 +2694,6 @@
     },
     {
      "placering": 3,
-     "lag": "Backa BTK B",
-     "klubb": "Backa Bordtennis Klubb",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
      "lag": "Rudalens IF A",
      "klubb": "Rudalens Idrottsförening",
      "spelade": 2,
@@ -2715,29 +2704,18 @@
      "setdiff": "0–0"
     },
     {
+     "placering": 4,
+     "lag": "Backa BTK B",
+     "klubb": "Backa Bordtennis Klubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
      "placering": 5,
-     "lag": "IF IFO D",
-     "klubb": "Idrottsföreningen Ifo",
-     "spelade": 2,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 1,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "IF IFO C",
-     "klubb": "Idrottsföreningen Ifo",
-     "spelade": 2,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
      "lag": "BTK Warta D",
      "klubb": "Bordtennisklubben Warta",
      "spelade": 1,
@@ -2748,14 +2726,36 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 8,
+     "placering": 6,
+     "lag": "IF IFO D",
+     "klubb": "Idrottsföreningen Ifo",
+     "spelade": 3,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 1,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
      "lag": "Lekstorps IF E",
      "klubb": "Lekstorps Idrottsförening",
+     "spelade": 3,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 3,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 8,
+     "lag": "IF IFO C",
+     "klubb": "Idrottsföreningen Ifo",
      "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     }
    ]

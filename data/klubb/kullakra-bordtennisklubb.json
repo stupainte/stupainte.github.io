@@ -4,7 +4,7 @@
   "namn": "Kullåkra Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-06T12:49:59Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "Kullåkra BTK",
@@ -56,24 +56,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-07",
-   "tid": "19:00",
-   "serie_id": "372-6740-0",
-   "serie": "DIV 5 SÖDRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Kullåkra BTK A",
-   "borta": "Ihre BTK A",
-   "hemma_klubb": "Kullåkra Bordtennisklubb",
-   "borta_klubb": "Ihre Bordtennisklubb",
-   "plats": "Bräkne-Hoby Idrottshall",
-   "arrangor": "Kullåkra Bordtennisklubb",
-   "arrangorer": [
-    "Kullåkra Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1177/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "10:00",
@@ -1125,6 +1107,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-07",
+   "tid": "19:00",
+   "serie_id": "372-6740-0",
+   "serie": "DIV 5 SÖDRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Kullåkra BTK A",
+   "borta": "Ihre BTK A",
+   "hemma_klubb": "Kullåkra Bordtennisklubb",
+   "borta_klubb": "Ihre Bordtennisklubb",
+   "plats": "Bräkne-Hoby Idrottshall",
+   "arrangor": "Kullåkra Bordtennisklubb",
+   "arrangorer": [
+    "Kullåkra Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1177/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-01-17",
    "tid": "13:00",
    "serie_id": "372-6772-0",
@@ -1246,36 +1248,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-07",
-   "platser": [
-    "Bräkne-Hoby Idrottshall"
-   ],
-   "serier": [
-    "DIV 5 SÖDRA"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-07",
-     "tid": "19:00",
-     "serie_id": "372-6740-0",
-     "serie": "DIV 5 SÖDRA",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Kullåkra BTK A",
-     "borta": "Ihre BTK A",
-     "hemma_klubb": "Kullåkra Bordtennisklubb",
-     "borta_klubb": "Ihre Bordtennisklubb",
-     "plats": "Bräkne-Hoby Idrottshall",
-     "arrangor": "Kullåkra Bordtennisklubb",
-     "arrangorer": [
-      "Kullåkra Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1177/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-13",
    "platser": [
@@ -1775,11 +1747,11 @@
      "placering": 1,
      "lag": "Kullåkra BTK A",
      "klubb": "Kullåkra Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -1828,21 +1800,21 @@
     },
     {
      "placering": 6,
-     "lag": "Ihre BTK A",
-     "klubb": "Ihre Bordtennisklubb",
+     "lag": "Jämjö BTK C",
+     "klubb": "Jämjö Bordtennisklubb",
      "spelade": 6,
-     "vunna": 2,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Jämjö BTK C",
-     "klubb": "Jämjö Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 1,
+     "lag": "Ihre BTK A",
+     "klubb": "Ihre Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 5,
      "matchpoang": 4,

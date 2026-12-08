@@ -4,7 +4,7 @@
   "namn": "Motionsklubben Veteranen"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-08T15:07:20Z",
  "lag": [
   {
    "namn": "MK Veteranen A",
@@ -24,24 +24,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-07",
-   "tid": "13:00",
-   "serie_id": "372-6764-0",
-   "serie": "Veteran Norra C",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "MK Veteranen A",
-   "borta": "BTK Clipper C",
-   "hemma_klubb": "Motionsklubben Veteranen",
-   "borta_klubb": "Bordtennisklubben Clipper",
-   "plats": "I12 hallen",
-   "arrangor": "Motionsklubben Veteranen",
-   "arrangorer": [
-    "Motionsklubben Veteranen"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1309/2/7/7"
-  },
   {
    "datum": "2026-12-10",
    "tid": "13:00",
@@ -477,39 +459,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1309/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-07",
+   "tid": "13:00",
+   "serie_id": "372-6764-0",
+   "serie": "Veteran Norra C",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "MK Veteranen A",
+   "borta": "BTK Clipper C",
+   "hemma_klubb": "Motionsklubben Veteranen",
+   "borta_klubb": "Bordtennisklubben Clipper",
+   "plats": "I12 hallen",
+   "arrangor": "Motionsklubben Veteranen",
+   "arrangorer": [
+    "Motionsklubben Veteranen"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1309/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-07",
-   "platser": [
-    "I12 hallen"
-   ],
-   "serier": [
-    "Veteran Norra C"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-07",
-     "tid": "13:00",
-     "serie_id": "372-6764-0",
-     "serie": "Veteran Norra C",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "MK Veteranen A",
-     "borta": "BTK Clipper C",
-     "hemma_klubb": "Motionsklubben Veteranen",
-     "borta_klubb": "Bordtennisklubben Clipper",
-     "plats": "I12 hallen",
-     "arrangor": "Motionsklubben Veteranen",
-     "arrangorer": [
-      "Motionsklubben Veteranen"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1309/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-10",
    "platser": [
@@ -733,11 +705,11 @@
      "placering": 1,
      "lag": "MK Veteranen A",
      "klubb": "Motionsklubben Veteranen",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -755,10 +727,10 @@
      "placering": 3,
      "lag": "BTK Clipper C",
      "klubb": "Bordtennisklubben Clipper",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
