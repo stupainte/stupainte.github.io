@@ -4,7 +4,7 @@
   "namn": "Valdemarsviks Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-03T03:22:41Z",
+ "uppdaterad": "2026-12-09T17:35:10Z",
  "lag": [
   {
    "namn": "Valdemarsviks IF",
@@ -24,24 +24,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-08",
-   "tid": "18:00",
-   "serie_id": "467-6951-0",
-   "serie": "Öst",
-   "evenemang": "Östergötlands BTF 2026/2027",
-   "omgang": "Round 5",
-   "hemma": "Valdemarsviks IF",
-   "borta": "Åtvidabergs TK",
-   "hemma_klubb": "Valdemarsviks Idrottsförening",
-   "borta_klubb": "Åtvidabergs Tennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "Valdemarsviks Idrottsförening",
-   "arrangorer": [
-    "Valdemarsviks Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1361/2/7/7"
-  },
   {
    "datum": "2027-01-16",
    "tid": "09:00",
@@ -235,40 +217,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1955/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 0
-  }
- ],
- "arrangerar": [
+  },
   {
    "datum": "2026-12-08",
-   "platser": [
-    "Hall 1"
+   "tid": "18:00",
+   "serie_id": "467-6951-0",
+   "serie": "Öst",
+   "evenemang": "Östergötlands BTF 2026/2027",
+   "omgang": "Round 5",
+   "hemma": "Valdemarsviks IF",
+   "borta": "Åtvidabergs TK",
+   "hemma_klubb": "Valdemarsviks Idrottsförening",
+   "borta_klubb": "Åtvidabergs Tennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "Valdemarsviks Idrottsförening",
+   "arrangorer": [
+    "Valdemarsviks Idrottsförening"
    ],
-   "serier": [
-    "Öst"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-08",
-     "tid": "18:00",
-     "serie_id": "467-6951-0",
-     "serie": "Öst",
-     "evenemang": "Östergötlands BTF 2026/2027",
-     "omgang": "Round 5",
-     "hemma": "Valdemarsviks IF",
-     "borta": "Åtvidabergs TK",
-     "hemma_klubb": "Valdemarsviks Idrottsförening",
-     "borta_klubb": "Åtvidabergs Tennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "Valdemarsviks Idrottsförening",
-     "arrangorer": [
-      "Valdemarsviks Idrottsförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1361/2/7/7"
-    }
-   ]
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1361/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
+ "arrangerar": [],
  "tabeller": [
   {
    "serie_id": "467-10425-0",
@@ -420,23 +391,23 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Åtvidabergs TK",
-     "klubb": "Åtvidabergs Tennisklubb",
-     "spelade": 4,
-     "vunna": 4,
+     "lag": "Valdemarsviks IF",
+     "klubb": "Valdemarsviks Idrottsförening",
+     "spelade": 5,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Valdemarsviks IF",
-     "klubb": "Valdemarsviks Idrottsförening",
-     "spelade": 4,
+     "lag": "Åtvidabergs TK",
+     "klubb": "Åtvidabergs Tennisklubb",
+     "spelade": 5,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 8,
      "setdiff": "0–0"
     },

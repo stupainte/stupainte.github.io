@@ -4,7 +4,7 @@
   "namn": "Jarlabergs Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-09T17:35:10Z",
  "lag": [
   {
    "namn": "Jarlabergs BTK",
@@ -72,24 +72,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-08",
-   "tid": "19:45",
-   "serie_id": "464-7911-0",
-   "serie": "Div 5 Södra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Jarlabergs BTK",
-   "borta": "Djurgårdens IF BTF ",
-   "hemma_klubb": "Jarlabergs Bordtennisklubb",
-   "borta_klubb": "Djurgårdens IF BTF",
-   "plats": "Arrangörs hall",
-   "arrangor": "Jarlabergs Bordtennisklubb",
-   "arrangorer": [
-    "Jarlabergs Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1584/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "15:30",
@@ -341,6 +323,24 @@
     "Djurgårdens IF BTF"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7"
+  },
+  {
+   "datum": "2027-02-07",
+   "tid": "18:00",
+   "serie_id": "464-7936-0",
+   "serie": "Div 7 Mellersta B",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 10",
+   "hemma": "Jarlabergs BTK B3",
+   "borta": "Solna BTK D2",
+   "hemma_klubb": "Jarlabergs Bordtennisklubb",
+   "borta_klubb": "Solna Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Jarlabergs Bordtennisklubb",
+   "arrangorer": [
+    "Jarlabergs Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1592/2/7/7"
   },
   {
    "datum": "2027-02-12",
@@ -1477,39 +1477,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-08",
+   "tid": "19:45",
+   "serie_id": "464-7911-0",
+   "serie": "Div 5 Södra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Jarlabergs BTK",
+   "borta": "Djurgårdens IF BTF ",
+   "hemma_klubb": "Jarlabergs Bordtennisklubb",
+   "borta_klubb": "Djurgårdens IF BTF",
+   "plats": "Arrangörs hall",
+   "arrangor": "Jarlabergs Bordtennisklubb",
+   "arrangorer": [
+    "Jarlabergs Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1584/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-08",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Div 5 Södra"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-08",
-     "tid": "19:45",
-     "serie_id": "464-7911-0",
-     "serie": "Div 5 Södra",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Jarlabergs BTK",
-     "borta": "Djurgårdens IF BTF ",
-     "hemma_klubb": "Jarlabergs Bordtennisklubb",
-     "borta_klubb": "Djurgårdens IF BTF",
-     "plats": "Arrangörs hall",
-     "arrangor": "Jarlabergs Bordtennisklubb",
-     "arrangorer": [
-      "Jarlabergs Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1584/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-13",
    "platser": [
@@ -1717,6 +1707,36 @@
       "Jarlabergs Bordtennisklubb"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1591/2/7/7"
+    }
+   ]
+  },
+  {
+   "datum": "2027-02-07",
+   "platser": [
+    "Arrangörs hall"
+   ],
+   "serier": [
+    "Div 7 Mellersta B"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2027-02-07",
+     "tid": "18:00",
+     "serie_id": "464-7936-0",
+     "serie": "Div 7 Mellersta B",
+     "evenemang": "Stockholms BTF 26/27",
+     "omgang": "Round 10",
+     "hemma": "Jarlabergs BTK B3",
+     "borta": "Solna BTK D2",
+     "hemma_klubb": "Jarlabergs Bordtennisklubb",
+     "borta_klubb": "Solna Bordtennisklubb",
+     "plats": "Arrangörs hall",
+     "arrangor": "Jarlabergs Bordtennisklubb",
+     "arrangorer": [
+      "Jarlabergs Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1592/2/7/7"
     }
    ]
   },
@@ -2028,11 +2048,11 @@
      "placering": 6,
      "lag": "Jarlabergs BTK",
      "klubb": "Jarlabergs Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 0,
+     "spelade": 6,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 2,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
@@ -2050,10 +2070,10 @@
      "placering": 8,
      "lag": "Djurgårdens IF BTF ",
      "klubb": "Djurgårdens IF BTF",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "264–0"
     }

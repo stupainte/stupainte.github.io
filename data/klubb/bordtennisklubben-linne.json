@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Linné"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-09T17:35:10Z",
  "lag": [
   {
    "namn": "BTK Linné",
@@ -221,6 +221,24 @@
   },
   {
    "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "417-5775-0",
+   "serie": "Div 3 VSSV",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 7",
+   "hemma": "Åsa IF: A1",
+   "borta": "BTK Linné: C2",
+   "hemma_klubb": "Åsa Idrottsförening",
+   "borta_klubb": "Bordtennisklubben Linné",
+   "plats": "A-hallen",
+   "arrangor": "Lindome Bordtennisklubb",
+   "arrangorer": [
+    "Lindome Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1172/2/7/7"
+  },
+  {
+   "datum": "2026-12-12",
    "tid": "11:00",
    "serie_id": "417-5740-0",
    "serie": "Div 1 V Dam",
@@ -257,24 +275,6 @@
   },
   {
    "datum": "2026-12-12",
-   "tid": "11:00",
-   "serie_id": "417-5775-0",
-   "serie": "Div 3 VSSV",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 7",
-   "hemma": "Åsa IF: A1",
-   "borta": "BTK Linné: C2",
-   "hemma_klubb": "Åsa Idrottsförening",
-   "borta_klubb": "Bordtennisklubben Linné",
-   "plats": "A-hallen",
-   "arrangor": "Lindome Bordtennisklubb",
-   "arrangorer": [
-    "Lindome Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1172/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
    "tid": "12:00",
    "serie_id": "371-7239-0",
    "serie": "Division 7",
@@ -291,6 +291,24 @@
     "Lindome Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1062/2/7/7"
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "14:00",
+   "serie_id": "417-5775-0",
+   "serie": "Div 3 VSSV",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "Öckerö IF",
+   "borta": "BTK Linné: C2",
+   "hemma_klubb": "Öckerö Idrottsförening",
+   "borta_klubb": "Bordtennisklubben Linné",
+   "plats": "A-hallen",
+   "arrangor": "Lindome Bordtennisklubb",
+   "arrangorer": [
+    "Lindome Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1172/2/7/7"
   },
   {
    "datum": "2026-12-12",
@@ -327,24 +345,6 @@
     "Horreds Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1147/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "15:00",
-   "serie_id": "417-5775-0",
-   "serie": "Div 3 VSSV",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "Öckerö IF",
-   "borta": "BTK Linné: C2",
-   "hemma_klubb": "Öckerö Idrottsförening",
-   "borta_klubb": "Bordtennisklubben Linné",
-   "plats": "A-hallen",
-   "arrangor": "Lindome Bordtennisklubb",
-   "arrangorer": [
-    "Lindome Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1172/2/7/7"
   },
   {
    "datum": "2026-12-13",
@@ -4475,6 +4475,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-06",
+   "tid": "17:00",
+   "serie_id": "371-7240-0",
+   "serie": "Division 8",
+   "evenemang": " Göteborgs Distriktserie",
+   "omgang": "Round 4",
+   "hemma": "BTK Linné J",
+   "borta": "Rudalens IF C",
+   "hemma_klubb": "Bordtennisklubben Linné",
+   "borta_klubb": "Rudalens Idrottsförening",
+   "plats": "Dunrosshallen",
+   "arrangor": "Bordtennisklubben Linné",
+   "arrangorer": [
+    "Bordtennisklubben Linné"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1063/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-12-13",
    "tid": "15:00",
    "serie_id": "417-5771-0",
@@ -6518,17 +6538,6 @@
     },
     {
      "placering": 3,
-     "lag": "Rudalens IF C",
-     "klubb": "Rudalens Idrottsförening",
-     "spelade": 1,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 1,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
      "lag": "BTK Linné J",
      "klubb": "Bordtennisklubben Linné",
      "spelade": 1,
@@ -6536,6 +6545,17 @@
      "oavgjorda": 0,
      "forlorade": 0,
      "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Rudalens IF C",
+     "klubb": "Rudalens Idrottsförening",
+     "spelade": 1,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 1,
      "setdiff": "0–0"
     },
     {
@@ -6681,11 +6701,11 @@
      "placering": 1,
      "lag": "Stenungsunds BTF",
      "klubb": "Stenungsunds Bordtennisförening",
-     "spelade": 4,
-     "vunna": 4,
+     "spelade": 3,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -6736,10 +6756,10 @@
      "placering": 6,
      "lag": "Lindome BTK 3 Dam",
      "klubb": "Lindome Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 3,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 2,
      "matchpoang": 2,
      "setdiff": "0–0"
     },

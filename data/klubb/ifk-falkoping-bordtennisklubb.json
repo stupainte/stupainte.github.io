@@ -4,7 +4,7 @@
   "namn": "IFK Falköping Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-09T17:35:10Z",
  "lag": [
   {
    "namn": "IFK Falköping BTK",
@@ -80,42 +80,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-08",
-   "tid": "18:00",
-   "serie_id": "367-6440-0",
-   "serie": "4-Nordöstra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 8",
-   "hemma": "IFK Falköping BTK B",
-   "borta": "Lidan BTK",
-   "hemma_klubb": "IFK Falköping Bordtennisklubb",
-   "borta_klubb": "Lidan Bordtennisklubb",
-   "plats": "-",
-   "arrangor": "IFK Falköping Bordtennisklubb",
-   "arrangorer": [
-    "IFK Falköping Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
-  },
-  {
-   "datum": "2026-12-09",
-   "tid": "10:00",
-   "serie_id": "367-6956-0",
-   "serie": "Pensionärsserier",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 8",
-   "hemma": "IFK Falköping BTK",
-   "borta": "Ödenäs IF",
-   "hemma_klubb": "IFK Falköping Bordtennisklubb",
-   "borta_klubb": "Ödenäs Idrottsförening",
-   "plats": "-",
-   "arrangor": "IFK Falköping Bordtennisklubb",
-   "arrangorer": [
-    "IFK Falköping Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1072/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "11:00",
@@ -1887,6 +1851,26 @@
    "borta_poang": 1
   },
   {
+   "datum": "2026-12-09",
+   "tid": "10:00",
+   "serie_id": "367-6956-0",
+   "serie": "Pensionärsserier",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 8",
+   "hemma": "IFK Falköping BTK",
+   "borta": "Ödenäs IF",
+   "hemma_klubb": "IFK Falköping Bordtennisklubb",
+   "borta_klubb": "Ödenäs Idrottsförening",
+   "plats": "-",
+   "arrangor": "IFK Falköping Bordtennisklubb",
+   "arrangorer": [
+    "IFK Falköping Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1072/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
    "datum": "2027-01-05",
    "tid": "18:00",
    "serie_id": "367-6440-0",
@@ -1929,36 +1913,6 @@
  ],
  "arrangerar": [
   {
-   "datum": "2026-12-08",
-   "platser": [
-    "-"
-   ],
-   "serier": [
-    "4-Nordöstra"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-08",
-     "tid": "18:00",
-     "serie_id": "367-6440-0",
-     "serie": "4-Nordöstra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 8",
-     "hemma": "IFK Falköping BTK B",
-     "borta": "Lidan BTK",
-     "hemma_klubb": "IFK Falköping Bordtennisklubb",
-     "borta_klubb": "Lidan Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "IFK Falköping Bordtennisklubb",
-     "arrangorer": [
-      "IFK Falköping Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
-    }
-   ]
-  },
-  {
    "datum": "2026-12-09",
    "platser": [
     "-"
@@ -1984,7 +1938,9 @@
      "arrangorer": [
       "IFK Falköping Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1072/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1072/2/7/7",
+     "hemma_poang": 1,
+     "borta_poang": 1
     }
    ]
   },

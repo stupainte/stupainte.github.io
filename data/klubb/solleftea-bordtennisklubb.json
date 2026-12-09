@@ -4,7 +4,7 @@
   "namn": "Sollefteå Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-16T12:20:52Z",
+ "uppdaterad": "2026-12-09T17:35:10Z",
  "lag": [
   {
    "namn": "Sollefteå BTK A",
@@ -85,42 +85,6 @@
     "Sollefteå Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1348/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
-   "serie_id": "376-6945-0",
-   "serie": "Div 5 Mellersta B",
-   "evenemang": "Norrlands BTF",
-   "omgang": "Round 8",
-   "hemma": "Sollefteå BTK C",
-   "borta": "Sollefteå BTK B",
-   "hemma_klubb": "Sollefteå Bordtennisklubb",
-   "borta_klubb": "Sollefteå Bordtennisklubb",
-   "plats": "Vinstahallen",
-   "arrangor": "Sollefteå Bordtennisklubb",
-   "arrangorer": [
-    "Sollefteå Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1357/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
-   "serie_id": "376-6945-0",
-   "serie": "Div 5 Mellersta B",
-   "evenemang": "Norrlands BTF",
-   "omgang": "Round 8",
-   "hemma": "Sollefteå BTK C",
-   "borta": "Sollefteå BTK B",
-   "hemma_klubb": "Sollefteå Bordtennisklubb",
-   "borta_klubb": "Sollefteå Bordtennisklubb",
-   "plats": "Vinstahallen",
-   "arrangor": "Sollefteå Bordtennisklubb",
-   "arrangorer": [
-    "Sollefteå Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1357/2/7/7"
   },
   {
    "datum": "2026-12-13",
@@ -729,6 +693,46 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-13",
+   "tid": "13:00",
+   "serie_id": "376-6945-0",
+   "serie": "Div 5 Mellersta B",
+   "evenemang": "Norrlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Sollefteå BTK C",
+   "borta": "Sollefteå BTK B",
+   "hemma_klubb": "Sollefteå Bordtennisklubb",
+   "borta_klubb": "Sollefteå Bordtennisklubb",
+   "plats": "Vinstahallen",
+   "arrangor": "Sollefteå Bordtennisklubb",
+   "arrangorer": [
+    "Sollefteå Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1357/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "13:00",
+   "serie_id": "376-6945-0",
+   "serie": "Div 5 Mellersta B",
+   "evenemang": "Norrlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Sollefteå BTK C",
+   "borta": "Sollefteå BTK B",
+   "hemma_klubb": "Sollefteå Bordtennisklubb",
+   "borta_klubb": "Sollefteå Bordtennisklubb",
+   "plats": "Vinstahallen",
+   "arrangor": "Sollefteå Bordtennisklubb",
+   "arrangorer": [
+    "Sollefteå Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1357/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-02-13",
    "tid": "10:00",
    "serie_id": "376-6932-0",
@@ -1015,7 +1019,9 @@
      "arrangorer": [
       "Sollefteå Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1357/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1357/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-13",
@@ -1568,10 +1574,10 @@
     },
     {
      "placering": 5,
-     "lag": "Strömsunds BTK C",
-     "klubb": "Strömsunds Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 0,
+     "lag": "Sollefteå BTK B",
+     "klubb": "Sollefteå Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 5,
      "matchpoang": 3,
@@ -1579,10 +1585,10 @@
     },
     {
      "placering": 6,
-     "lag": "Sollefteå BTK B",
-     "klubb": "Sollefteå Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 1,
+     "lag": "Strömsunds BTK C",
+     "klubb": "Strömsunds Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 0,
      "oavgjorda": 0,
      "forlorade": 5,
      "matchpoang": 3,

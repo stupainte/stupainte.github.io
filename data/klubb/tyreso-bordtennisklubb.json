@@ -4,7 +4,7 @@
   "namn": "Tyresö Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-09T17:35:10Z",
  "lag": [
   {
    "namn": "Tyresö BTK",
@@ -335,6 +335,24 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1587/2/7/7"
   },
   {
+   "datum": "2027-01-08",
+   "tid": "10:00",
+   "serie_id": "464-7786-0",
+   "serie": "Pensionär Serie C",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 8",
+   "hemma": "Tyresö BTK",
+   "borta": "Spårvägens V. BTK C",
+   "hemma_klubb": "Tyresö Bordtennisklubb",
+   "borta_klubb": "Spårvägens Veteran Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Tyresö Bordtennisklubb",
+   "arrangorer": [
+    "Tyresö Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1579/2/7/7"
+  },
+  {
    "datum": "2027-01-10",
    "tid": "18:00",
    "serie_id": "464-7936-0",
@@ -369,24 +387,6 @@
     "Djurgårdens IF BTF"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1587/2/7/7"
-  },
-  {
-   "datum": "2027-01-13",
-   "tid": "10:00",
-   "serie_id": "464-7786-0",
-   "serie": "Pensionär Serie C",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 8",
-   "hemma": "Tyresö BTK",
-   "borta": "Spårvägens V. BTK C",
-   "hemma_klubb": "Tyresö Bordtennisklubb",
-   "borta_klubb": "Spårvägens Veteran Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Tyresö Bordtennisklubb",
-   "arrangorer": [
-    "Tyresö Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1579/2/7/7"
   },
   {
    "datum": "2027-01-15",
@@ -747,6 +747,24 @@
     "Ingarö Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7"
+  },
+  {
+   "datum": "2027-02-07",
+   "tid": "19:00",
+   "serie_id": "464-7936-0",
+   "serie": "Div 7 Mellersta B",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 10",
+   "hemma": "Spårvägens BTK I",
+   "borta": "Tyresö BTK E1",
+   "hemma_klubb": "Spårvägens Bordtennisklubb",
+   "borta_klubb": "Tyresö Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Spårvägens Bordtennisklubb",
+   "arrangorer": [
+    "Spårvägens Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1592/2/7/7"
   },
   {
    "datum": "2027-02-12",
@@ -3086,7 +3104,7 @@
    ]
   },
   {
-   "datum": "2027-01-13",
+   "datum": "2027-01-08",
    "platser": [
     "Arrangörs hall"
    ],
@@ -3096,7 +3114,7 @@
    "antal": 1,
    "matcher": [
     {
-     "datum": "2027-01-13",
+     "datum": "2027-01-08",
      "tid": "10:00",
      "serie_id": "464-7786-0",
      "serie": "Pensionär Serie C",
@@ -3926,11 +3944,11 @@
      "placering": 6,
      "lag": "Jarlabergs BTK",
      "klubb": "Jarlabergs Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 0,
+     "spelade": 6,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 2,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
@@ -3948,10 +3966,10 @@
      "placering": 8,
      "lag": "Djurgårdens IF BTF ",
      "klubb": "Djurgårdens IF BTF",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "264–0"
     }
@@ -4010,6 +4028,17 @@
     },
     {
      "placering": 5,
+     "lag": "Djurgårdens IF BTF B",
+     "klubb": "Djurgårdens IF BTF",
+     "spelade": 7,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 4,
+     "setdiff": "0–264"
+    },
+    {
+     "placering": 6,
      "lag": "Tyresö BTK D",
      "klubb": "Tyresö Bordtennisklubb",
      "spelade": 5,
@@ -4020,7 +4049,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 6,
+     "placering": 7,
      "lag": "Spårvägens BTK H2",
      "klubb": "Spårvägens Bordtennisklubb",
      "spelade": 6,
@@ -4031,26 +4060,15 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 7,
+     "placering": 8,
      "lag": "Ängby SK F2",
      "klubb": "Ängby Sportklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
-    },
-    {
-     "placering": 8,
-     "lag": "Djurgårdens IF BTF B",
-     "klubb": "Djurgårdens IF BTF",
-     "spelade": 6,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 2,
-     "setdiff": "0–264"
     }
    ]
   },

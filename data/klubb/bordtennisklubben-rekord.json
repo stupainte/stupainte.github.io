@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Rekord"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-09T17:35:10Z",
  "lag": [
   {
    "namn": "BTK Rekord",
@@ -120,24 +120,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-08",
-   "tid": "18:00",
-   "serie_id": "417-5727-0",
-   "serie": "Pingisligan (herr)",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 6",
-   "hemma": "BTK Rekord",
-   "borta": "Söderhamns UIF",
-   "hemma_klubb": "Bordtennisklubben Rekord",
-   "borta_klubb": "Söderhamns Ungdomsgårds IF",
-   "plats": "A-hallen",
-   "arrangor": "Bordtennisklubben Rekord",
-   "arrangorer": [
-    "Bordtennisklubben Rekord"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7"
-  },
   {
    "datum": "2026-12-09",
    "tid": "18:30",
@@ -2573,39 +2555,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/605/1864/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-08",
+   "tid": "18:00",
+   "serie_id": "417-5727-0",
+   "serie": "Pingisligan (herr)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 6",
+   "hemma": "BTK Rekord",
+   "borta": "Söderhamns UIF",
+   "hemma_klubb": "Bordtennisklubben Rekord",
+   "borta_klubb": "Söderhamns Ungdomsgårds IF",
+   "plats": "A-hallen",
+   "arrangor": "Bordtennisklubben Rekord",
+   "arrangorer": [
+    "Bordtennisklubben Rekord"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 3
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-08",
-   "platser": [
-    "A-hallen"
-   ],
-   "serier": [
-    "Pingisligan (herr)"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-08",
-     "tid": "18:00",
-     "serie_id": "417-5727-0",
-     "serie": "Pingisligan (herr)",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 6",
-     "hemma": "BTK Rekord",
-     "borta": "Söderhamns UIF",
-     "hemma_klubb": "Bordtennisklubben Rekord",
-     "borta_klubb": "Söderhamns Ungdomsgårds IF",
-     "plats": "A-hallen",
-     "arrangor": "Bordtennisklubben Rekord",
-     "arrangorer": [
-      "Bordtennisklubben Rekord"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-09",
    "platser": [
@@ -3980,17 +3952,6 @@
     },
     {
      "placering": 4,
-     "lag": "Kosta SK",
-     "klubb": "Kosta Sportklubb",
-     "spelade": 4,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
      "lag": "Halmstad BTK",
      "klubb": "Halmstad Bordtennisklubb",
      "spelade": 1,
@@ -3998,6 +3959,17 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
+     "lag": "Kosta SK",
+     "klubb": "Kosta Sportklubb",
+     "spelade": 4,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {

@@ -4,7 +4,7 @@
   "namn": "Huddinge Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-09T17:35:10Z",
  "lag": [
   {
    "namn": "Huddinge BTK",
@@ -40,24 +40,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-08",
-   "tid": "19:45",
-   "serie_id": "464-7780-0",
-   "serie": "Div 4 Södra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Huddinge BTK",
-   "borta": "IFK Lidingö BTK B1",
-   "hemma_klubb": "Huddinge Bordtennisklubb",
-   "borta_klubb": "IFK Lidingö Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Huddinge Bordtennisklubb",
-   "arrangorer": [
-    "Huddinge Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1533/2/7/7"
-  },
   {
    "datum": "2026-12-09",
    "tid": "19:45",
@@ -997,39 +979,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1533/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-04",
+   "tid": "19:00",
+   "serie_id": "464-7930-0",
+   "serie": "Div 6 Södra B",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Spårvägens BTK H1",
+   "borta": "Huddinge BTK B",
+   "hemma_klubb": "Spårvägens Bordtennisklubb",
+   "borta_klubb": "Huddinge Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Spårvägens Bordtennisklubb",
+   "arrangorer": [
+    "Spårvägens Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-08",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Div 4 Södra"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-08",
-     "tid": "19:45",
-     "serie_id": "464-7780-0",
-     "serie": "Div 4 Södra",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Huddinge BTK",
-     "borta": "IFK Lidingö BTK B1",
-     "hemma_klubb": "Huddinge Bordtennisklubb",
-     "borta_klubb": "IFK Lidingö Bordtennisklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "Huddinge Bordtennisklubb",
-     "arrangorer": [
-      "Huddinge Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1533/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-09",
    "platser": [
@@ -1675,11 +1647,11 @@
      "placering": 6,
      "lag": "Spårvägens BTK H1",
      "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 2,
+     "forlorade": 5,
+     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
@@ -1697,11 +1669,11 @@
      "placering": 8,
      "lag": "Huddinge BTK B",
      "klubb": "Huddinge Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 1,
+     "forlorade": 6,
+     "matchpoang": 2,
      "setdiff": "0–0"
     }
    ]
