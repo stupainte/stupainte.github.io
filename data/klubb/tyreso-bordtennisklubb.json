@@ -4,7 +4,7 @@
   "namn": "Tyresö Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-09T17:35:10Z",
+ "uppdaterad": "2026-12-10T19:07:43Z",
  "lag": [
   {
    "namn": "Tyresö BTK",
@@ -136,24 +136,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-09",
-   "tid": "10:00",
-   "serie_id": "464-7786-0",
-   "serie": "Pensionär Serie C",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Tyresö BTK",
-   "borta": "Ingarö IF",
-   "hemma_klubb": "Tyresö Bordtennisklubb",
-   "borta_klubb": "Ingarö Idrottsförening",
-   "plats": "Arrangörs hall",
-   "arrangor": "Tyresö Bordtennisklubb",
-   "arrangorer": [
-    "Tyresö Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1579/2/7/7"
-  },
   {
    "datum": "2026-12-11",
    "tid": "19:00",
@@ -2823,6 +2805,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-11-15",
+   "tid": "19:30",
+   "serie_id": "464-7937-0",
+   "serie": "Div 7 Södra A",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 4",
+   "hemma": "Huddinge BTK C2",
+   "borta": "Tyresö BTK E3",
+   "hemma_klubb": "Huddinge Bordtennisklubb",
+   "borta_klubb": "Tyresö Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Huddinge Bordtennisklubb",
+   "arrangorer": [
+    "Huddinge Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-11-18",
    "tid": "10:00",
    "serie_id": "464-7786-0",
@@ -3021,39 +3023,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-09",
+   "tid": "10:00",
+   "serie_id": "464-7786-0",
+   "serie": "Pensionär Serie C",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Tyresö BTK",
+   "borta": "Ingarö IF",
+   "hemma_klubb": "Tyresö Bordtennisklubb",
+   "borta_klubb": "Ingarö Idrottsförening",
+   "plats": "Arrangörs hall",
+   "arrangor": "Tyresö Bordtennisklubb",
+   "arrangorer": [
+    "Tyresö Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1579/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-09",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Pensionär Serie C"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-09",
-     "tid": "10:00",
-     "serie_id": "464-7786-0",
-     "serie": "Pensionär Serie C",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Tyresö BTK",
-     "borta": "Ingarö IF",
-     "hemma_klubb": "Tyresö Bordtennisklubb",
-     "borta_klubb": "Ingarö Idrottsförening",
-     "plats": "Arrangörs hall",
-     "arrangor": "Tyresö Bordtennisklubb",
-     "arrangorer": [
-      "Tyresö Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1579/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-11",
    "platser": [
@@ -4200,6 +4192,17 @@
     },
     {
      "placering": 4,
+     "lag": "Huddinge BTK C2",
+     "klubb": "Huddinge Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Boo RK F",
      "klubb": "Boo Racketklubb",
      "spelade": 6,
@@ -4210,24 +4213,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
-     "lag": "Huddinge BTK C2",
-     "klubb": "Huddinge Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 6,
      "lag": "Tyresö BTK E3",
      "klubb": "Tyresö Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -4266,21 +4258,21 @@
      "placering": 1,
      "lag": "Ingarö IF C2",
      "klubb": "Ingarö Idrottsförening",
-     "spelade": 4,
-     "vunna": 4,
+     "spelade": 5,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Tullinge TP BTK E",
      "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
@@ -4350,17 +4342,28 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Ingarö IF",
-     "klubb": "Ingarö Idrottsförening",
-     "spelade": 6,
+     "lag": "Tyresö BTK",
+     "klubb": "Tyresö Bordtennisklubb",
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
+     "matchpoang": 9,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "Ingarö IF",
+     "klubb": "Ingarö Idrottsförening",
+     "spelade": 7,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 4,
      "matchpoang": 8,
      "setdiff": "0–198"
     },
     {
-     "placering": 2,
+     "placering": 3,
      "lag": "Djurgårdens IF BTF ",
      "klubb": "Djurgårdens IF BTF",
      "spelade": 6,
@@ -4369,17 +4372,6 @@
      "forlorade": 3,
      "matchpoang": 7,
      "setdiff": "198–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Tyresö BTK",
-     "klubb": "Tyresö Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 7,
-     "setdiff": "0–0"
     },
     {
      "placering": 4,

@@ -4,7 +4,7 @@
   "namn": "Skurups Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-10T19:07:43Z",
  "lag": [
   {
    "namn": "Skurups BTK",
@@ -64,42 +64,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-09",
-   "tid": "19:00",
-   "serie_id": "513-7450-0",
-   "serie": "Division 5 Södra 2",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 6",
-   "hemma": "Skurups BTK C",
-   "borta": "IF Ale C ",
-   "hemma_klubb": "Skurups Bordtennisklubb",
-   "borta_klubb": "Idrottsföreningen Ale",
-   "plats": "Skurups Sparbank Arena",
-   "arrangor": "Skurups Bordtennisklubb",
-   "arrangorer": [
-    "Skurups Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1482/2/7/7"
-  },
-  {
-   "datum": "2026-12-09",
-   "tid": "19:00",
-   "serie_id": "513-7447-0",
-   "serie": "Division 5 Södra 1",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 6",
-   "hemma": "Limhamns BTK B",
-   "borta": "Skurups BTK B",
-   "hemma_klubb": "Limhamns Bordtennisklubb",
-   "borta_klubb": "Skurups Bordtennisklubb",
-   "plats": "Limhamns Sporthall, Grönalundsgatan 6",
-   "arrangor": "Limhamns Bordtennisklubb",
-   "arrangorer": [
-    "Limhamns Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1481/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "10:00",
@@ -1364,39 +1328,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/573/1072/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-09",
+   "tid": "19:00",
+   "serie_id": "513-7447-0",
+   "serie": "Division 5 Södra 1",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 6",
+   "hemma": "Limhamns BTK B",
+   "borta": "Skurups BTK B",
+   "hemma_klubb": "Limhamns Bordtennisklubb",
+   "borta_klubb": "Skurups Bordtennisklubb",
+   "plats": "Limhamns Sporthall, Grönalundsgatan 6",
+   "arrangor": "Limhamns Bordtennisklubb",
+   "arrangorer": [
+    "Limhamns Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1481/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-09",
-   "platser": [
-    "Skurups Sparbank Arena"
-   ],
-   "serier": [
-    "Division 5 Södra 2"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-09",
-     "tid": "19:00",
-     "serie_id": "513-7450-0",
-     "serie": "Division 5 Södra 2",
-     "evenemang": "Skåneserier Senior herr/dam",
-     "omgang": "Round 6",
-     "hemma": "Skurups BTK C",
-     "borta": "IF Ale C ",
-     "hemma_klubb": "Skurups Bordtennisklubb",
-     "borta_klubb": "Idrottsföreningen Ale",
-     "plats": "Skurups Sparbank Arena",
-     "arrangor": "Skurups Bordtennisklubb",
-     "arrangorer": [
-      "Skurups Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1482/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-20",
    "platser": [
@@ -2489,11 +2443,11 @@
      "placering": 1,
      "lag": "Malmö IF E",
      "klubb": "Malmö Idrottsförening",
-     "spelade": 4,
-     "vunna": 4,
+     "spelade": 5,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -2509,24 +2463,24 @@
     },
     {
      "placering": 3,
-     "lag": "Bjärreds BTK B",
-     "klubb": "Bjärreds Bordtennisklubb",
-     "spelade": 4,
+     "lag": "Skurups BTK B",
+     "klubb": "Skurups Bordtennisklubb",
+     "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "Skurups BTK B",
-     "klubb": "Skurups Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 2,
+     "lag": "Bjärreds BTK B",
+     "klubb": "Bjärreds Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -2544,10 +2498,10 @@
      "placering": 6,
      "lag": "Limhamns BTK B",
      "klubb": "Limhamns Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 2,
      "setdiff": "0–0"
     },

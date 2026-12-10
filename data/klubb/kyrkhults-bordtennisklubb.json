@@ -4,7 +4,7 @@
   "namn": "Kyrkhults Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-10T19:07:43Z",
  "lag": [
   {
    "namn": "Kyrkhults BTK A",
@@ -75,24 +75,6 @@
     "Kullåkra Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1306/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
-   "serie_id": "372-6762-0",
-   "serie": "DIV 4 SÖDRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Carlshamns BTK B",
-   "borta": "Kyrkhults BTK A",
-   "hemma_klubb": "Carlshamns Bordtennisklubb",
-   "borta_klubb": "Kyrkhults Bordtennisklubb",
-   "plats": "Väggahallen",
-   "arrangor": "Carlshamns Bordtennisklubb",
-   "arrangorer": [
-    "Carlshamns Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1104/2/7/7"
   },
   {
    "datum": "2026-12-13",
@@ -1061,6 +1043,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-13",
+   "tid": "13:00",
+   "serie_id": "372-6762-0",
+   "serie": "DIV 4 SÖDRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Carlshamns BTK B",
+   "borta": "Kyrkhults BTK A",
+   "hemma_klubb": "Carlshamns Bordtennisklubb",
+   "borta_klubb": "Kyrkhults Bordtennisklubb",
+   "plats": "Väggahallen",
+   "arrangor": "Carlshamns Bordtennisklubb",
+   "arrangorer": [
+    "Carlshamns Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1104/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-04-18",
    "tid": "17:00",
    "serie_id": "372-6772-0",
@@ -1498,23 +1500,23 @@
     },
     {
      "placering": 2,
+     "lag": "Kyrkhults BTK A",
+     "klubb": "Kyrkhults Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 10,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Dänningelanda BTK C",
      "klubb": "Dänningelanda Bordtennisklubb",
      "spelade": 5,
      "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Kyrkhults BTK A",
-     "klubb": "Kyrkhults Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 2,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
@@ -1566,10 +1568,10 @@
      "placering": 8,
      "lag": "Carlshamns BTK B",
      "klubb": "Carlshamns Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -1694,21 +1696,21 @@
      "placering": 2,
      "lag": "Carlshamns BTK D",
      "klubb": "Carlshamns Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 5,
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Lyckeby BTK H",
      "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 10,
      "setdiff": "0–0"
     },

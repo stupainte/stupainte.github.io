@@ -4,7 +4,7 @@
   "namn": "Fältöverstens Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-09T17:35:10Z",
+ "uppdaterad": "2026-12-10T19:07:43Z",
  "lag": [
   {
    "namn": "Fältöverstens BTK",
@@ -1000,6 +1000,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-03",
+   "tid": "10:00",
+   "serie_id": "464-7790-0",
+   "serie": "Pensionär Serie E",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "IFK Österåkers BTK C",
+   "borta": "Fältöverstens BTK C2",
+   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
+   "borta_klubb": "Fältöverstens Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "IFK Österåkers Bordtennisklubb",
+   "arrangorer": [
+    "IFK Österåkers Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1582/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-12-07",
    "tid": "12:30",
    "serie_id": "464-7789-0",
@@ -1062,38 +1082,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-09",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Pensionär Serie E"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-09",
-     "tid": "10:00",
-     "serie_id": "464-7790-0",
-     "serie": "Pensionär Serie E",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Fältöverstens BTK C2",
-     "borta": "Hammarby IF BTF D",
-     "hemma_klubb": "Fältöverstens Bordtennisklubb",
-     "borta_klubb": "Hammarby IF Bordtennisförening",
-     "plats": "Arrangörs hall",
-     "arrangor": "Fältöverstens Bordtennisklubb",
-     "arrangorer": [
-      "Fältöverstens Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1582/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    }
-   ]
-  },
   {
    "datum": "2027-01-11",
    "platser": [
@@ -1642,10 +1630,10 @@
      "placering": 1,
      "lag": "Spårvägens V. BTK B2",
      "klubb": "Spårvägens Veteran Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 10,
      "setdiff": "0–0"
     },
@@ -1662,6 +1650,17 @@
     },
     {
      "placering": 3,
+     "lag": "Spårvägens V. BTK B1",
+     "klubb": "Spårvägens Veteran Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 9,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Bro IK",
      "klubb": "Bro Idrottsklubb",
      "spelade": 7,
@@ -1672,7 +1671,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
+     "placering": 5,
      "lag": "Ängby SK B2",
      "klubb": "Ängby Sportklubb",
      "spelade": 7,
@@ -1683,7 +1682,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
+     "placering": 6,
      "lag": "Fältöverstens BTK",
      "klubb": "Fältöverstens Bordtennisklubb",
      "spelade": 7,
@@ -1691,17 +1690,6 @@
      "oavgjorda": 0,
      "forlorade": 4,
      "matchpoang": 8,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "Spårvägens V. BTK B1",
-     "klubb": "Spårvägens Veteran Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -1856,6 +1844,17 @@
     },
     {
      "placering": 3,
+     "lag": "IFK Österåkers BTK C",
+     "klubb": "IFK Österåkers Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Hässelby PBK C",
      "klubb": "Hässelby Pensionärers Bordtennisklubb",
      "spelade": 7,
@@ -1863,17 +1862,6 @@
      "oavgjorda": 0,
      "forlorade": 4,
      "matchpoang": 8,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "IFK Österåkers BTK C",
-     "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -1913,10 +1901,10 @@
      "placering": 8,
      "lag": "Fältöverstens BTK C2",
      "klubb": "Fältöverstens Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

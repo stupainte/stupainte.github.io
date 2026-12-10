@@ -4,7 +4,7 @@
   "namn": "Lyckeby Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-10T19:07:43Z",
  "lag": [
   {
    "namn": "Lyckeby BTK",
@@ -353,24 +353,6 @@
   {
    "datum": "2026-12-13",
    "tid": "13:00",
-   "serie_id": "372-6759-0",
-   "serie": "Div 6 Syd/VÄSTRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Carlshamns BTK D",
-   "borta": "Lyckeby BTK H",
-   "hemma_klubb": "Carlshamns Bordtennisklubb",
-   "borta_klubb": "Lyckeby Bordtennisklubb",
-   "plats": "Väggahallen",
-   "arrangor": "Carlshamns Bordtennisklubb",
-   "arrangorer": [
-    "Carlshamns Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1183/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
    "serie_id": "372-6762-0",
    "serie": "DIV 4 SÖDRA",
    "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
@@ -452,9 +434,9 @@
    "hemma_klubb": "IFK Lund Bordtennis",
    "borta_klubb": "Lyckeby Bordtennisklubb",
    "plats": "Hall 1",
-   "arrangor": "IFK Lund Bordtennis",
+   "arrangor": "Malmö Idrottsförening",
    "arrangorer": [
-    "IFK Lund Bordtennis"
+    "Malmö Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2027/2/7/7"
   },
@@ -488,9 +470,9 @@
    "hemma_klubb": "Lyckeby Bordtennisklubb",
    "borta_klubb": "Malmö Idrottsförening",
    "plats": "Hall 1",
-   "arrangor": "IFK Lund Bordtennis",
+   "arrangor": "Malmö Idrottsförening",
    "arrangorer": [
-    "IFK Lund Bordtennis"
+    "Malmö Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2027/2/7/7"
   },
@@ -524,9 +506,9 @@
    "hemma_klubb": "Halmstad Bordtennisklubb",
    "borta_klubb": "Lyckeby Bordtennisklubb",
    "plats": "Hall 1",
-   "arrangor": "IFK Lund Bordtennis",
+   "arrangor": "Malmö Idrottsförening",
    "arrangorer": [
-    "IFK Lund Bordtennis"
+    "Malmö Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2027/2/7/7"
   },
@@ -3665,6 +3647,26 @@
   {
    "datum": "2026-12-13",
    "tid": "13:00",
+   "serie_id": "372-6759-0",
+   "serie": "Div 6 Syd/VÄSTRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Carlshamns BTK D",
+   "borta": "Lyckeby BTK H",
+   "hemma_klubb": "Carlshamns Bordtennisklubb",
+   "borta_klubb": "Lyckeby Bordtennisklubb",
+   "plats": "Väggahallen",
+   "arrangor": "Carlshamns Bordtennisklubb",
+   "arrangorer": [
+    "Carlshamns Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1183/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "13:00",
    "serie_id": "372-6735-0",
    "serie": "Div 6 Syd/ÖSTRA",
    "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
@@ -5869,23 +5871,23 @@
     },
     {
      "placering": 2,
+     "lag": "Kyrkhults BTK A",
+     "klubb": "Kyrkhults Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 10,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Dänningelanda BTK C",
      "klubb": "Dänningelanda Bordtennisklubb",
      "spelade": 5,
      "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Kyrkhults BTK A",
-     "klubb": "Kyrkhults Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 2,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
@@ -5937,10 +5939,10 @@
      "placering": 8,
      "lag": "Carlshamns BTK B",
      "klubb": "Carlshamns Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -6087,11 +6089,11 @@
      "placering": 4,
      "lag": "Jämjö BTK D",
      "klubb": "Jämjö Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -6109,10 +6111,10 @@
      "placering": 6,
      "lag": "Listerby IK D",
      "klubb": "Listerby Idrottsklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -6162,21 +6164,21 @@
      "placering": 2,
      "lag": "Carlshamns BTK D",
      "klubb": "Carlshamns Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 5,
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Lyckeby BTK H",
      "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 10,
      "setdiff": "0–0"
     },

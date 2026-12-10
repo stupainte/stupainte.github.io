@@ -4,7 +4,7 @@
   "namn": "Norrtulls Sportklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-09T17:35:10Z",
+ "uppdaterad": "2026-12-10T19:07:43Z",
  "lag": [
   {
    "namn": "Norrtulls SK",
@@ -144,24 +144,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-09",
-   "tid": "19:30",
-   "serie_id": "464-8290-0",
-   "serie": "Vet 35 Div 2",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "KFUM Stocksund B",
-   "borta": "Norrtulls SK B",
-   "hemma_klubb": "KFUM Stocksund IA",
-   "borta_klubb": "Norrtulls Sportklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "KFUM Stocksund IA",
-   "arrangorer": [
-    "KFUM Stocksund IA"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1596/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "11:00",
@@ -3543,6 +3525,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-02",
+   "tid": "09:00",
+   "serie_id": "464-7787-0",
+   "serie": "Pensionär Serie D Norra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 6",
+   "hemma": "Lilla Alby SK",
+   "borta": "Norrtulls SK A2",
+   "hemma_klubb": "Lilla Alby Sportklubb",
+   "borta_klubb": "Norrtulls Sportklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Lilla Alby Sportklubb",
+   "arrangorer": [
+    "Lilla Alby Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1580/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-12-03",
    "tid": "19:00",
    "serie_id": "464-7941-0",
@@ -5625,11 +5627,11 @@
      "placering": 3,
      "lag": "IFK Täby BTK C1",
      "klubb": "IFK Täby Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -5667,8 +5669,8 @@
     },
     {
      "placering": 7,
-     "lag": "Upplands Väsby BTK B",
-     "klubb": "Upplands Väsby Bordtennisklubb",
+     "lag": "Boo RK E3",
+     "klubb": "Boo Racketklubb",
      "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
@@ -5678,12 +5680,12 @@
     },
     {
      "placering": 8,
-     "lag": "Boo RK E3",
-     "klubb": "Boo Racketklubb",
-     "spelade": 6,
+     "lag": "Upplands Väsby BTK B",
+     "klubb": "Upplands Väsby Bordtennisklubb",
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     }
@@ -5797,11 +5799,11 @@
      "placering": 1,
      "lag": "IFK Österåkers BTK B",
      "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "0–0"
     },
     {
@@ -5819,15 +5821,26 @@
      "placering": 3,
      "lag": "Solna BTK A1",
      "klubb": "Solna Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
+     "lag": "Hässelby PBK B",
+     "klubb": "Hässelby Pensionärers Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Spånga P. C2",
      "klubb": "Spånga Tennis o Bordtennisklubb",
      "spelade": 7,
@@ -5838,35 +5851,24 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
-     "lag": "Hässelby PBK B",
-     "klubb": "Hässelby Pensionärers Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 6,
      "lag": "Lilla Alby SK",
      "klubb": "Lilla Alby Sportklubb",
-     "spelade": 6,
-     "vunna": 1,
+     "spelade": 7,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 2,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
      "lag": "Spånga P. C1",
      "klubb": "Spånga Tennis o Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 1,
      "setdiff": "0–0"
     },
@@ -5874,10 +5876,10 @@
      "placering": 8,
      "lag": "Norrtulls SK A2",
      "klubb": "Norrtulls Sportklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 1,
      "setdiff": "0–0"
     }
@@ -6088,21 +6090,21 @@
      "placering": 1,
      "lag": "IFK Österåkers BTK B",
      "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Bro IK B",
      "klubb": "Bro Idrottsklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
@@ -6183,23 +6185,23 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Ängby SK",
+     "klubb": "Ängby Sportklubb",
+     "spelade": 6,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 10,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Bro IK C1",
      "klubb": "Bro Idrottsklubb",
      "spelade": 5,
      "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 8,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Ängby SK",
-     "klubb": "Ängby Sportklubb",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
@@ -6251,10 +6253,10 @@
      "placering": 7,
      "lag": "IFK Täby BTK B1",
      "klubb": "IFK Täby Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
     },

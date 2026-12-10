@@ -4,7 +4,7 @@
   "namn": "Huskvarna Södra Idrottssällskap"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-09T17:35:10Z",
+ "uppdaterad": "2026-12-10T19:07:43Z",
  "lag": [
   {
    "namn": "Huskvarna Södra IS",
@@ -64,42 +64,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-09",
-   "tid": "10:00",
-   "serie_id": "372-6765-0",
-   "serie": "Veteran Norra B",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Huskvarna Södra IS C",
-   "borta": "KFUM Jönköping IA B",
-   "hemma_klubb": "Huskvarna Södra Idrottssällskap",
-   "borta_klubb": "KFUM Jönköping",
-   "plats": "Huskvarna Sporthall",
-   "arrangor": "Huskvarna Södra Idrottssällskap",
-   "arrangorer": [
-    "Huskvarna Södra Idrottssällskap"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1308/2/7/7"
-  },
-  {
-   "datum": "2026-12-09",
-   "tid": "14:00",
-   "serie_id": "372-6764-0",
-   "serie": "Veteran Norra C",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Vetlanda BTK G",
-   "borta": "Huskvarna Södra IS D",
-   "hemma_klubb": "Vetlanda Bordtennisklubb",
-   "borta_klubb": "Huskvarna Södra Idrottssällskap",
-   "plats": "Vetlanda BT-hall",
-   "arrangor": "Vetlanda Bordtennisklubb",
-   "arrangorer": [
-    "Vetlanda Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1309/2/7/7"
-  },
   {
    "datum": "2026-12-11",
    "tid": "13:00",
@@ -1747,6 +1711,46 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-09",
+   "tid": "10:00",
+   "serie_id": "372-6765-0",
+   "serie": "Veteran Norra B",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Huskvarna Södra IS C",
+   "borta": "KFUM Jönköping IA B",
+   "hemma_klubb": "Huskvarna Södra Idrottssällskap",
+   "borta_klubb": "KFUM Jönköping",
+   "plats": "Huskvarna Sporthall",
+   "arrangor": "Huskvarna Södra Idrottssällskap",
+   "arrangorer": [
+    "Huskvarna Södra Idrottssällskap"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1308/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-09",
+   "tid": "14:00",
+   "serie_id": "372-6764-0",
+   "serie": "Veteran Norra C",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Vetlanda BTK G",
+   "borta": "Huskvarna Södra IS D",
+   "hemma_klubb": "Vetlanda Bordtennisklubb",
+   "borta_klubb": "Huskvarna Södra Idrottssällskap",
+   "plats": "Vetlanda BT-hall",
+   "arrangor": "Vetlanda Bordtennisklubb",
+   "arrangorer": [
+    "Vetlanda Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1309/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-02-28",
    "tid": "13:00",
    "serie_id": "372-6760-0",
@@ -1768,36 +1772,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-09",
-   "platser": [
-    "Huskvarna Sporthall"
-   ],
-   "serier": [
-    "Veteran Norra B"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-09",
-     "tid": "10:00",
-     "serie_id": "372-6765-0",
-     "serie": "Veteran Norra B",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Huskvarna Södra IS C",
-     "borta": "KFUM Jönköping IA B",
-     "hemma_klubb": "Huskvarna Södra Idrottssällskap",
-     "borta_klubb": "KFUM Jönköping",
-     "plats": "Huskvarna Sporthall",
-     "arrangor": "Huskvarna Södra Idrottssällskap",
-     "arrangorer": [
-      "Huskvarna Södra Idrottssällskap"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1308/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-17",
    "platser": [
@@ -2707,19 +2681,19 @@
     },
     {
      "placering": 3,
-     "lag": "KFUM Jönköping IA B",
-     "klubb": "KFUM Jönköping",
-     "spelade": 5,
+     "lag": "BTK Clipper B",
+     "klubb": "Bordtennisklubben Clipper",
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "BTK Clipper B",
-     "klubb": "Bordtennisklubben Clipper",
+     "lag": "KFUM Jönköping IA B",
+     "klubb": "KFUM Jönköping",
      "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
@@ -2742,11 +2716,11 @@
      "placering": 6,
      "lag": "Huskvarna Södra IS C",
      "klubb": "Huskvarna Södra Idrottssällskap",
-     "spelade": 5,
-     "vunna": 1,
+     "spelade": 6,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 3,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
@@ -2784,11 +2758,11 @@
      "placering": 2,
      "lag": "Vetlanda BTK D",
      "klubb": "Vetlanda Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -2804,6 +2778,17 @@
     },
     {
      "placering": 4,
+     "lag": "Huskvarna Södra IS D",
+     "klubb": "Huskvarna Södra Idrottssällskap",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "KFUM Jönköping IA E",
      "klubb": "KFUM Jönköping",
      "spelade": 6,
@@ -2814,24 +2799,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
-     "lag": "Huskvarna Södra IS D",
-     "klubb": "Huskvarna Södra Idrottssällskap",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 6,
      "lag": "Vetlanda BTK G",
      "klubb": "Vetlanda Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -2839,10 +2813,10 @@
      "placering": 7,
      "lag": "KFUM Jönköping IA D",
      "klubb": "KFUM Jönköping",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 1,
      "setdiff": "0–0"
     }
