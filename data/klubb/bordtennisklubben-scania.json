@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Scania"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-10T19:07:43Z",
+ "uppdaterad": "2026-12-11T20:23:26Z",
  "lag": [
   {
    "namn": "BTK Scania",
@@ -88,24 +88,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-10",
-   "tid": "19:00",
-   "serie_id": "513-7453-0",
-   "serie": "Division 4 Västra",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 6",
-   "hemma": "Klippans BTK A",
-   "borta": "BTK Scania B",
-   "hemma_klubb": "Klippans Bordtennisklubb",
-   "borta_klubb": "Bordtennisklubben Scania",
-   "plats": "Sågen-Möjligheternas hus Ängelholmsgatan 1-9 26433 Klippan",
-   "arrangor": "Klippans Bordtennisklubb",
-   "arrangorer": [
-    "Klippans Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1479/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "10:00",
@@ -1987,6 +1969,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1480/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-10",
+   "tid": "19:00",
+   "serie_id": "513-7453-0",
+   "serie": "Division 4 Västra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 6",
+   "hemma": "Klippans BTK A",
+   "borta": "BTK Scania B",
+   "hemma_klubb": "Klippans Bordtennisklubb",
+   "borta_klubb": "Bordtennisklubben Scania",
+   "plats": "Sågen-Möjligheternas hus Ängelholmsgatan 1-9 26433 Klippan",
+   "arrangor": "Klippans Bordtennisklubb",
+   "arrangorer": [
+    "Klippans Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1479/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -3001,6 +3003,17 @@
     },
     {
      "placering": 3,
+     "lag": "Klippans BTK A",
+     "klubb": "Klippans Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Kågeröds BTK C",
      "klubb": "Kågeröds Bordtennisklubb",
      "spelade": 6,
@@ -3008,17 +3021,6 @@
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 7,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Klippans BTK A",
-     "klubb": "Klippans Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -3058,10 +3060,10 @@
      "placering": 8,
      "lag": "BTK Scania B",
      "klubb": "Bordtennisklubben Scania",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

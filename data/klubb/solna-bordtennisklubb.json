@@ -4,7 +4,7 @@
   "namn": "Solna Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-10T19:07:43Z",
+ "uppdaterad": "2026-12-11T20:23:26Z",
  "lag": [
   {
    "namn": "Silly Smashers",
@@ -136,25 +136,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-10",
-   "tid": "11:45",
-   "serie_id": "464-7789-0",
-   "serie": "Pensionär Serie D Södra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Solna BTK A2",
-   "borta": "Spårvägens BTK",
-   "hemma_klubb": "Solna Bordtennisklubb",
-   "borta_klubb": "Spårvägens Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Solna Bordtennisklubb / Spårvägens Bordtennisklubb",
-   "arrangorer": [
-    "Solna Bordtennisklubb",
-    "Spårvägens Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7"
-  },
   {
    "datum": "2026-12-11",
    "tid": "19:15",
@@ -641,6 +622,25 @@
     "IFK Täby Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1591/2/7/7"
+  },
+  {
+   "datum": "2027-01-18",
+   "tid": "12:30",
+   "serie_id": "464-7789-0",
+   "serie": "Pensionär Serie D Södra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 9",
+   "hemma": "Hammarby IF BTF C",
+   "borta": "Solna BTK A2",
+   "hemma_klubb": "Hammarby IF Bordtennisförening",
+   "borta_klubb": "Solna Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Hammarby IF Bordtennisförening / Solna Bordtennisklubb",
+   "arrangorer": [
+    "Hammarby IF Bordtennisförening",
+    "Solna Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7"
   },
   {
    "datum": "2027-01-19",
@@ -2027,6 +2027,27 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-10-15",
+   "tid": "11:45",
+   "serie_id": "464-7789-0",
+   "serie": "Pensionär Serie D Södra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 2",
+   "hemma": "Solna BTK A2",
+   "borta": "Hammarby IF BTF C",
+   "hemma_klubb": "Solna Bordtennisklubb",
+   "borta_klubb": "Hammarby IF Bordtennisförening",
+   "plats": "Arrangörs hall",
+   "arrangor": "Hammarby IF Bordtennisförening / Solna Bordtennisklubb",
+   "arrangorer": [
+    "Hammarby IF Bordtennisförening",
+    "Solna Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
    "datum": "2026-10-16",
    "tid": "17:45",
    "serie_id": "464-7934-0",
@@ -3145,61 +3166,9 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1532/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
-  },
-  {
-   "datum": "2027-01-18",
-   "tid": "12:30",
-   "serie_id": "464-7789-0",
-   "serie": "Pensionär Serie D Södra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 9",
-   "hemma": "Hammarby IF BTF C",
-   "borta": "Solna BTK A2",
-   "hemma_klubb": "Hammarby IF Bordtennisförening",
-   "borta_klubb": "Solna Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Hammarby IF Bordtennisförening / Solna Bordtennisklubb",
-   "arrangorer": [
-    "Hammarby IF Bordtennisförening",
-    "Solna Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7",
-   "hemma_poang": 1,
-   "borta_poang": 1
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-10",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Pensionär Serie D Södra"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-10",
-     "tid": "11:45",
-     "serie_id": "464-7789-0",
-     "serie": "Pensionär Serie D Södra",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Solna BTK A2",
-     "borta": "Spårvägens BTK",
-     "hemma_klubb": "Solna Bordtennisklubb",
-     "borta_klubb": "Spårvägens Bordtennisklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "Solna Bordtennisklubb / Spårvägens Bordtennisklubb",
-     "arrangorer": [
-      "Solna Bordtennisklubb",
-      "Spårvägens Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-11",
    "platser": [
@@ -3507,9 +3476,7 @@
       "Hammarby IF Bordtennisförening",
       "Solna Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7",
-     "hemma_poang": 1,
-     "borta_poang": 1
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7"
     }
    ]
   },
@@ -5178,11 +5145,11 @@
      "placering": 1,
      "lag": "Hammarby IF BTF C",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 10,
+     "forlorade": 2,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -5222,11 +5189,11 @@
      "placering": 5,
      "lag": "Solna BTK A2",
      "klubb": "Solna Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
+     "forlorade": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {

@@ -4,7 +4,7 @@
   "namn": "Markaryds Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-10T19:07:43Z",
+ "uppdaterad": "2026-12-11T20:23:26Z",
  "lag": [
   {
    "namn": "Markaryds BTK 1",
@@ -179,42 +179,6 @@
     "Simlångsdalens Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1969/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "19:00",
-   "serie_id": "411-7596-0",
-   "serie": "Division 6 Södra (1)",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 8",
-   "hemma": "Markaryds BTK B",
-   "borta": "LBTK Serve C2",
-   "hemma_klubb": "Markaryds Bordtennisklubb",
-   "borta_klubb": "Laholms Bordtennisklubb Serve",
-   "plats": "Sparbankshallen Markaryd",
-   "arrangor": "Markaryds Bordtennisklubb",
-   "arrangorer": [
-    "Markaryds Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1257/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "19:00",
-   "serie_id": "411-7590-0",
-   "serie": "Division 5 Södra (1)",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 8",
-   "hemma": "Markaryds BTK A ",
-   "borta": "Våxtorps BoIS A",
-   "hemma_klubb": "Markaryds Bordtennisklubb",
-   "borta_klubb": "Våxtorps Boll O IS",
-   "plats": "Sparbankshallen Markaryd",
-   "arrangor": "Markaryds Bordtennisklubb",
-   "arrangorer": [
-    "Markaryds Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1247/2/7/7"
   },
   {
    "datum": "2027-01-17",
@@ -1207,6 +1171,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1969/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "19:00",
+   "serie_id": "411-7596-0",
+   "serie": "Division 6 Södra (1)",
+   "evenemang": "Hallands Bordtennisförbund 2026-27",
+   "omgang": "Round 8",
+   "hemma": "Markaryds BTK B",
+   "borta": "LBTK Serve C2",
+   "hemma_klubb": "Markaryds Bordtennisklubb",
+   "borta_klubb": "Laholms Bordtennisklubb Serve",
+   "plats": "Sparbankshallen Markaryd",
+   "arrangor": "Markaryds Bordtennisklubb",
+   "arrangorer": [
+    "Markaryds Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1257/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "19:00",
+   "serie_id": "411-7590-0",
+   "serie": "Division 5 Södra (1)",
+   "evenemang": "Hallands Bordtennisförbund 2026-27",
+   "omgang": "Round 8",
+   "hemma": "Markaryds BTK A ",
+   "borta": "Våxtorps BoIS A",
+   "hemma_klubb": "Markaryds Bordtennisklubb",
+   "borta_klubb": "Våxtorps Boll O IS",
+   "plats": "Sparbankshallen Markaryd",
+   "arrangor": "Markaryds Bordtennisklubb",
+   "arrangorer": [
+    "Markaryds Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1247/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -1237,7 +1241,9 @@
      "arrangorer": [
       "Markaryds Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1247/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1247/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-13",
@@ -1255,7 +1261,9 @@
      "arrangorer": [
       "Markaryds Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1257/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1257/2/7/7",
+     "hemma_poang": 1,
+     "borta_poang": 1
     }
    ]
   },

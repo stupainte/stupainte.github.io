@@ -4,7 +4,7 @@
   "namn": "IFK Haninge"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-10T19:07:43Z",
+ "uppdaterad": "2026-12-11T20:23:26Z",
  "lag": [
   {
    "namn": "IFK Haninge",
@@ -32,24 +32,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-10",
-   "tid": "19:45",
-   "serie_id": "464-7930-0",
-   "serie": "Div 6 Södra B",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Huddinge BTK B",
-   "borta": "IFK Haninge BTK",
-   "hemma_klubb": "Huddinge Bordtennisklubb",
-   "borta_klubb": "IFK Haninge",
-   "plats": "Arrangörs hall",
-   "arrangor": "Huddinge Bordtennisklubb",
-   "arrangorer": [
-    "Huddinge Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7"
-  },
   {
    "datum": "2026-12-11",
    "tid": "19:00",
@@ -603,6 +585,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1594/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-10",
+   "tid": "19:45",
+   "serie_id": "464-7930-0",
+   "serie": "Div 6 Södra B",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Huddinge BTK B",
+   "borta": "IFK Haninge BTK",
+   "hemma_klubb": "Huddinge Bordtennisklubb",
+   "borta_klubb": "IFK Haninge",
+   "plats": "Arrangörs hall",
+   "arrangor": "Huddinge Bordtennisklubb",
+   "arrangorer": [
+    "Huddinge Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -837,11 +839,11 @@
      "placering": 1,
      "lag": "IFK Haninge BTK",
      "klubb": "IFK Haninge",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -914,10 +916,10 @@
      "placering": 8,
      "lag": "Huddinge BTK B",
      "klubb": "Huddinge Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

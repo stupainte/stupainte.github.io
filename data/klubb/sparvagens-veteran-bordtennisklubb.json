@@ -4,7 +4,7 @@
   "namn": "Spårvägens Veteran Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-10T19:07:43Z",
+ "uppdaterad": "2026-12-11T20:23:26Z",
  "lag": [
   {
    "namn": "Spårvägens V BTK A2",
@@ -56,43 +56,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-10",
-   "tid": "09:00",
-   "serie_id": "464-7789-0",
-   "serie": "Pensionär Serie D Södra",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Spårvägens V. BTK D",
-   "borta": "St.-Postens IK",
-   "hemma_klubb": "Spårvägens Veteran Bordtennisklubb",
-   "borta_klubb": "Stockholms-Postens IK",
-   "plats": "Arrangörs hall",
-   "arrangor": "Stockholms-Postens IK / Spårvägens Veteran Bordtennisklubb",
-   "arrangorer": [
-    "Stockholms-Postens IK",
-    "Spårvägens Veteran Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7"
-  },
-  {
-   "datum": "2026-12-11",
-   "tid": "11:00",
-   "serie_id": "464-7829-0",
-   "serie": "Pensionär Serie A",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Spånga P. A1",
-   "borta": "Spårvägens V. BTK A1",
-   "hemma_klubb": "Spånga Tennis o Bordtennisklubb",
-   "borta_klubb": "Spårvägens Veteran Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Spånga Tennis o Bordtennisklubb",
-   "arrangorer": [
-    "Spånga Tennis o Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1577/2/7/7"
-  },
   {
    "datum": "2026-12-15",
    "tid": "11:15",
@@ -1661,61 +1624,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1578/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-11",
+   "tid": "11:00",
+   "serie_id": "464-7829-0",
+   "serie": "Pensionär Serie A",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Spånga P. A1",
+   "borta": "Spårvägens V. BTK A1",
+   "hemma_klubb": "Spånga Tennis o Bordtennisklubb",
+   "borta_klubb": "Spårvägens Veteran Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Spånga Tennis o Bordtennisklubb",
+   "arrangorer": [
+    "Spånga Tennis o Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1577/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-10",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Pensionär Serie B",
-    "Pensionär Serie D Södra"
-   ],
-   "antal": 2,
-   "matcher": [
-    {
-     "datum": "2026-12-10",
-     "tid": "09:00",
-     "serie_id": "464-7784-0",
-     "serie": "Pensionär Serie B",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Spårvägens V. BTK B2",
-     "borta": "Spårvägens V. BTK B1",
-     "hemma_klubb": "Spårvägens Veteran Bordtennisklubb",
-     "borta_klubb": "Spårvägens Veteran Bordtennisklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "Spårvägens Veteran Bordtennisklubb",
-     "arrangorer": [
-      "Spårvägens Veteran Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1578/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-10",
-     "tid": "09:00",
-     "serie_id": "464-7789-0",
-     "serie": "Pensionär Serie D Södra",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Spårvägens V. BTK D",
-     "borta": "St.-Postens IK",
-     "hemma_klubb": "Spårvägens Veteran Bordtennisklubb",
-     "borta_klubb": "Stockholms-Postens IK",
-     "plats": "Arrangörs hall",
-     "arrangor": "Stockholms-Postens IK / Spårvägens Veteran Bordtennisklubb",
-     "arrangorer": [
-      "Stockholms-Postens IK",
-      "Spårvägens Veteran Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1581/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-13",
    "platser": [
@@ -2374,6 +2305,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Spårvägens V. BTK A1",
+     "klubb": "Spårvägens Veteran Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 6,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 12,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Ängby SK A1",
      "klubb": "Ängby Sportklubb",
      "spelade": 6,
@@ -2384,20 +2326,9 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
-     "lag": "Spårvägens V. BTK A1",
-     "klubb": "Spårvägens Veteran Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 5,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 10,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 3,
-     "lag": "Spånga P. A1",
-     "klubb": "Spånga Tennis o Bordtennisklubb",
+     "lag": "IFK Österåkers BTK A1",
+     "klubb": "IFK Österåkers Bordtennisklubb",
      "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
@@ -2407,12 +2338,12 @@
     },
     {
      "placering": 4,
-     "lag": "IFK Österåkers BTK A1",
-     "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 6,
+     "lag": "Spånga P. A1",
+     "klubb": "Spånga Tennis o Bordtennisklubb",
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 9,
      "setdiff": "0–0"
     },
@@ -2667,11 +2598,11 @@
      "placering": 1,
      "lag": "Hammarby IF BTF C",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 10,
+     "forlorade": 2,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -2711,11 +2642,11 @@
      "placering": 5,
      "lag": "Solna BTK A2",
      "klubb": "Solna Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
+     "forlorade": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {

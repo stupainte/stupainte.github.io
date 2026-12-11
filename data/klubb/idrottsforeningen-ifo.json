@@ -4,7 +4,7 @@
   "namn": "Idrottsföreningen Ifo"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-09T17:35:10Z",
+ "uppdaterad": "2026-12-11T20:23:26Z",
  "lag": [
   {
    "namn": "IF IFO B1",
@@ -56,25 +56,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-10",
-   "tid": "19:00",
-   "serie_id": "371-6457-0",
-   "serie": "Division 4 (2)",
-   "evenemang": " Göteborgs Distriktserie",
-   "omgang": "Round 5",
-   "hemma": "IF IFO B2",
-   "borta": "BTK Linné E",
-   "hemma_klubb": "Idrottsföreningen Ifo",
-   "borta_klubb": "Bordtennisklubben Linné",
-   "plats": "Vinstahallen",
-   "arrangor": "Göteborgs Bordtennisförbund / Idrottsföreningen Ifo",
-   "arrangorer": [
-    "Göteborgs Bordtennisförbund",
-    "Idrottsföreningen Ifo"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1059/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "10:00",
@@ -1625,6 +1606,27 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-10",
+   "tid": "19:00",
+   "serie_id": "371-6457-0",
+   "serie": "Division 4 (2)",
+   "evenemang": " Göteborgs Distriktserie",
+   "omgang": "Round 5",
+   "hemma": "IF IFO B2",
+   "borta": "BTK Linné E",
+   "hemma_klubb": "Idrottsföreningen Ifo",
+   "borta_klubb": "Bordtennisklubben Linné",
+   "plats": "Vinstahallen",
+   "arrangor": "Göteborgs Bordtennisförbund / Idrottsföreningen Ifo",
+   "arrangorer": [
+    "Göteborgs Bordtennisförbund",
+    "Idrottsföreningen Ifo"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1059/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-02-14",
    "tid": "11:00",
    "serie_id": "417-5771-0",
@@ -1646,37 +1648,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-10",
-   "platser": [
-    "Vinstahallen"
-   ],
-   "serier": [
-    "Division 4 (2)"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-10",
-     "tid": "19:00",
-     "serie_id": "371-6457-0",
-     "serie": "Division 4 (2)",
-     "evenemang": " Göteborgs Distriktserie",
-     "omgang": "Round 5",
-     "hemma": "IF IFO B2",
-     "borta": "BTK Linné E",
-     "hemma_klubb": "Idrottsföreningen Ifo",
-     "borta_klubb": "Bordtennisklubben Linné",
-     "plats": "Vinstahallen",
-     "arrangor": "Göteborgs Bordtennisförbund / Idrottsföreningen Ifo",
-     "arrangorer": [
-      "Göteborgs Bordtennisförbund",
-      "Idrottsföreningen Ifo"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1059/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-14",
    "platser": [
@@ -2375,8 +2346,8 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "IF IFO B1",
-     "klubb": "Idrottsföreningen Ifo",
+     "lag": "BTK Linné E",
+     "klubb": "Bordtennisklubben Linné",
      "spelade": 2,
      "vunna": 2,
      "oavgjorda": 0,
@@ -2386,8 +2357,8 @@
     },
     {
      "placering": 2,
-     "lag": "BTK Linné E",
-     "klubb": "Bordtennisklubben Linné",
+     "lag": "IF IFO B1",
+     "klubb": "Idrottsföreningen Ifo",
      "spelade": 2,
      "vunna": 2,
      "oavgjorda": 0,
