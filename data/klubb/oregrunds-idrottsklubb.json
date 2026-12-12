@@ -4,7 +4,7 @@
   "namn": "Öregrunds Idrottsklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-19T12:28:15Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Öregrunds IK A",
@@ -24,24 +24,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "10:00",
-   "serie_id": "435-6115-0",
-   "serie": "Division 5B",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Rimbo IF A",
-   "borta": "Öregrunds IK B",
-   "hemma_klubb": "Rimbo Idrottsförening",
-   "borta_klubb": "Öregrunds Idrottsklubb",
-   "plats": "Sven-Persson Hallen",
-   "arrangor": "Öregrunds Idrottsklubb",
-   "arrangorer": [
-    "Öregrunds Idrottsklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7"
-  },
   {
    "datum": "2027-01-17",
    "tid": "10:00",
@@ -394,6 +376,26 @@
   },
   {
    "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "435-6115-0",
+   "serie": "Division 5B",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Rimbo IF A",
+   "borta": "Öregrunds IK B",
+   "hemma_klubb": "Rimbo Idrottsförening",
+   "borta_klubb": "Öregrunds Idrottsklubb",
+   "plats": "Sven-Persson Hallen",
+   "arrangor": "Öregrunds Idrottsklubb",
+   "arrangorer": [
+    "Öregrunds Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
    "tid": "14:00",
    "serie_id": "435-6115-0",
    "serie": "Division 5B",
@@ -620,7 +622,9 @@
      "arrangorer": [
       "Öregrunds Idrottsklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -638,7 +642,9 @@
      "arrangorer": [
       "Öregrunds Idrottsklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-12",
@@ -805,10 +811,10 @@
      "placering": 4,
      "lag": "Rimbo IF A",
      "klubb": "Rimbo Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 7,
      "setdiff": "264–0"
     },
@@ -816,11 +822,11 @@
      "placering": 5,
      "lag": "Öregrunds IK B",
      "klubb": "Öregrunds Idrottsklubb",
-     "spelade": 6,
-     "vunna": 3,
+     "spelade": 7,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "264–0"
     },
     {

@@ -4,7 +4,7 @@
   "namn": "Hässleholms Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-11T20:23:26Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Hässleholms BTK A",
@@ -96,24 +96,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-11",
-   "tid": "19:00",
-   "serie_id": "513-7449-0",
-   "serie": "Division 5 Nordöstra",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 6",
-   "hemma": "KFUM Kristianstad BTF D",
-   "borta": "Hässleholms BTK B1",
-   "hemma_klubb": "KFUM Kristianstad Bordtennisförening",
-   "borta_klubb": "Hässleholms Bordtennisklubb",
-   "plats": "Bordtennishallen i Kristianstad Arena",
-   "arrangor": "KFUM Kristianstad Bordtennisförening",
-   "arrangorer": [
-    "KFUM Kristianstad Bordtennisförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1483/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "10:00",
@@ -2336,6 +2318,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1477/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-11",
+   "tid": "19:00",
+   "serie_id": "513-7449-0",
+   "serie": "Division 5 Nordöstra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 6",
+   "hemma": "KFUM Kristianstad BTF D",
+   "borta": "Hässleholms BTK B1",
+   "hemma_klubb": "KFUM Kristianstad Bordtennisförening",
+   "borta_klubb": "Hässleholms Bordtennisklubb",
+   "plats": "Bordtennishallen i Kristianstad Arena",
+   "arrangor": "KFUM Kristianstad Bordtennisförening",
+   "arrangorer": [
+    "KFUM Kristianstad Bordtennisförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1483/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -3616,8 +3618,8 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Hässleholms BTK A",
-     "klubb": "Hässleholms Bordtennisklubb",
+     "lag": "KFUM Kristianstad BTF B",
+     "klubb": "KFUM Kristianstad Bordtennisförening",
      "spelade": 5,
      "vunna": 4,
      "oavgjorda": 0,
@@ -3627,8 +3629,8 @@
     },
     {
      "placering": 2,
-     "lag": "KFUM Kristianstad BTF B",
-     "klubb": "KFUM Kristianstad Bordtennisförening",
+     "lag": "Hässleholms BTK A",
+     "klubb": "Hässleholms Bordtennisklubb",
      "spelade": 5,
      "vunna": 4,
      "oavgjorda": 0,
@@ -3768,11 +3770,11 @@
      "placering": 1,
      "lag": "Hässleholms BTK B1",
      "klubb": "Hässleholms Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 5,
+     "spelade": 6,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
@@ -3790,10 +3792,10 @@
      "placering": 3,
      "lag": "KFUM Kristianstad BTF D",
      "klubb": "KFUM Kristianstad Bordtennisförening",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 7,
      "setdiff": "0–0"
     },

@@ -4,7 +4,7 @@
   "namn": "Köpings Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-10T19:07:43Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Köping",
@@ -114,24 +114,6 @@
    "hemma": "Hallstahammars BTK B",
    "borta": "Köpings BTK Valla",
    "hemma_klubb": "Hallstahammars Bordtennisklubb",
-   "borta_klubb": "Köpings Bordtennisklubb",
-   "plats": "Coremhallen",
-   "arrangor": "Västerås Bordtennisklubb",
-   "arrangorer": [
-    "Västerås Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/482/1059/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "10:00",
-   "serie_id": "482-6738-0",
-   "serie": "Division 4",
-   "evenemang": "Västmanlands Distriktsserier 2026-2027",
-   "omgang": "Round 6",
-   "hemma": "Västerås BTK C3",
-   "borta": "Köpings BTK GL",
-   "hemma_klubb": "Västerås Bordtennisklubb",
    "borta_klubb": "Köpings Bordtennisklubb",
    "plats": "Coremhallen",
    "arrangor": "Västerås Bordtennisklubb",
@@ -1859,6 +1841,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/482/1317/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "482-6738-0",
+   "serie": "Division 4",
+   "evenemang": "Västmanlands Distriktsserier 2026-2027",
+   "omgang": "Round 6",
+   "hemma": "Västerås BTK C3",
+   "borta": "Köpings BTK GL",
+   "hemma_klubb": "Västerås Bordtennisklubb",
+   "borta_klubb": "Köpings Bordtennisklubb",
+   "plats": "Coremhallen",
+   "arrangor": "Västerås Bordtennisklubb",
+   "arrangorer": [
+    "Västerås Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/482/1059/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -2038,11 +2040,11 @@
      "placering": 1,
      "lag": "Västerås BTK C2",
      "klubb": "Västerås Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 4,
+     "spelade": 5,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -2069,17 +2071,6 @@
     },
     {
      "placering": 4,
-     "lag": "Köpings BTK GL",
-     "klubb": "Köpings Bordtennisklubb",
-     "spelade": 1,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
      "lag": "Köpings BTK Valla",
      "klubb": "Köpings Bordtennisklubb",
      "spelade": 2,
@@ -2090,20 +2081,31 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 6,
-     "lag": "Arboga BTK",
-     "klubb": "Arboga Bordtennisklubb",
+     "placering": 5,
+     "lag": "Köpings BTK GL",
+     "klubb": "Köpings Bordtennisklubb",
      "spelade": 2,
-     "vunna": 0,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Västerås BTK C3",
+     "klubb": "Västerås Bordtennisklubb",
+     "spelade": 4,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Västerås BTK C3",
-     "klubb": "Västerås Bordtennisklubb",
+     "lag": "Arboga BTK",
+     "klubb": "Arboga Bordtennisklubb",
      "spelade": 3,
      "vunna": 0,
      "oavgjorda": 0,

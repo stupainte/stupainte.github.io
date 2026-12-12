@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Scania"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-11T20:23:26Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "BTK Scania",
@@ -88,42 +88,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "10:00",
-   "serie_id": "513-7581-0",
-   "serie": "Division 3 Damer",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 5",
-   "hemma": "Sjöbo BTK Dam B",
-   "borta": "R&S United",
-   "hemma_klubb": "Sjöbo Bordtennisklubb",
-   "borta_klubb": "Bordtennisklubben Scania",
-   "plats": "Sjöbo",
-   "arrangor": "Sjöbo Bordtennisklubb",
-   "arrangorer": [
-    "Sjöbo Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1073/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "12:30",
-   "serie_id": "513-7444-0",
-   "serie": "Division 7",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 6",
-   "hemma": "BTK Scania E",
-   "borta": "Bjärreds BTK D",
-   "hemma_klubb": "Bordtennisklubben Scania",
-   "borta_klubb": "Bjärreds Bordtennisklubb",
-   "plats": "Böketoftavägen 5, 268 77 Kågeröd",
-   "arrangor": "Kågeröds Bordtennisklubb",
-   "arrangorer": [
-    "Kågeröds Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1062/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "10:00",
@@ -1989,6 +1953,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1479/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "513-7581-0",
+   "serie": "Division 3 Damer",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 5",
+   "hemma": "Sjöbo BTK Dam B",
+   "borta": "R&S United",
+   "hemma_klubb": "Sjöbo Bordtennisklubb",
+   "borta_klubb": "Bordtennisklubben Scania",
+   "plats": "Sjöbo",
+   "arrangor": "Sjöbo Bordtennisklubb",
+   "arrangorer": [
+    "Sjöbo Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1073/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "12:30",
+   "serie_id": "513-7444-0",
+   "serie": "Division 7",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 6",
+   "hemma": "BTK Scania E",
+   "borta": "Bjärreds BTK D",
+   "hemma_klubb": "Bordtennisklubben Scania",
+   "borta_klubb": "Bjärreds Bordtennisklubb",
+   "plats": "Böketoftavägen 5, 268 77 Kågeröd",
+   "arrangor": "Kågeröds Bordtennisklubb",
+   "arrangorer": [
+    "Kågeröds Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1062/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -2919,22 +2923,22 @@
      "placering": 1,
      "lag": "Åstorps BTK Dam",
      "klubb": "Åstorps Bordtennisklubb",
-     "spelade": 3,
-     "vunna": 3,
+     "spelade": 4,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "R&S United",
      "klubb": "Bordtennisklubben Scania",
-     "spelade": 3,
-     "vunna": 2,
+     "spelade": 4,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -2952,10 +2956,10 @@
      "placering": 4,
      "lag": "IFK Lund Dam C",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 3,
+     "spelade": 4,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -2963,10 +2967,10 @@
      "placering": 5,
      "lag": "Sjöbo BTK Dam B",
      "klubb": "Sjöbo Bordtennisklubb",
-     "spelade": 3,
+     "spelade": 4,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -3261,67 +3265,67 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Bjärreds BTK D",
-     "klubb": "Bjärreds Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 4,
+     "lag": "Kågeröds BTK Youth",
+     "klubb": "Kågeröds Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Kågeröds BTK Youth",
-     "klubb": "Kågeröds Bordtennisklubb",
-     "spelade": 3,
-     "vunna": 3,
+     "lag": "Bjärreds BTK D",
+     "klubb": "Bjärreds Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 6,
+     "forlorade": 1,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Malmö IF I",
      "klubb": "Malmö Idrottsförening",
-     "spelade": 3,
-     "vunna": 2,
+     "spelade": 5,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 4,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "BTK Scania E",
-     "klubb": "Bordtennisklubben Scania",
-     "spelade": 4,
-     "vunna": 1,
+     "lag": "Kvarnby AK E",
+     "klubb": "Kvarnby Atletklubb",
+     "spelade": 5,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 3,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Kvarnby AK E",
-     "klubb": "Kvarnby Atletklubb",
-     "spelade": 3,
+     "lag": "BTK Scania E",
+     "klubb": "Bordtennisklubben Scania",
+     "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 2,
+     "forlorade": 4,
+     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
      "lag": "Bjärnums BTK B",
      "klubb": "Bjärnums Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 1,
      "setdiff": "0–0"
     },
@@ -3329,10 +3333,10 @@
      "placering": 7,
      "lag": "Kullahalvöns BTK Blå",
      "klubb": "Kullahalvöns Bordtennisklubb",
-     "spelade": 3,
+     "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 5,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

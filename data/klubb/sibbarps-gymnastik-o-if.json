@@ -4,7 +4,7 @@
   "namn": "Sibbarps Gymnastik O IF"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Sibbarps GoIF",
@@ -64,24 +64,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "09:00",
-   "serie_id": "411-10540-0",
-   "serie": "400-599 Grp 2 Norra Halland (1)",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 3",
-   "hemma": "Sibbarps GoIF",
-   "borta": "Varbergs BTK Röd",
-   "hemma_klubb": "Sibbarps Gymnastik O IF",
-   "borta_klubb": "Varbergs Bordtennisklubb",
-   "plats": "Åsa Idrottshall",
-   "arrangor": "Åsa Idrottsförening",
-   "arrangorer": [
-    "Åsa Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1968/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "11:00",
@@ -1205,6 +1187,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "09:00",
+   "serie_id": "411-10540-0",
+   "serie": "400-599 Grp 2 Norra Halland (1)",
+   "evenemang": "Hallands Bordtennisförbund 2026-27",
+   "omgang": "Round 3",
+   "hemma": "Sibbarps GoIF",
+   "borta": "Varbergs BTK Röd",
+   "hemma_klubb": "Sibbarps Gymnastik O IF",
+   "borta_klubb": "Varbergs Bordtennisklubb",
+   "plats": "Åsa Idrottshall",
+   "arrangor": "Åsa Idrottsförening",
+   "arrangorer": [
+    "Åsa Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1968/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -1487,11 +1489,11 @@
      "placering": 1,
      "lag": "Varbergs BTK Röd",
      "klubb": "Varbergs Bordtennisklubb",
-     "spelade": 2,
-     "vunna": 2,
+     "spelade": 3,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -1520,10 +1522,10 @@
      "placering": 4,
      "lag": "Sibbarps GoIF",
      "klubb": "Sibbarps Gymnastik O IF",
-     "spelade": 2,
+     "spelade": 3,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -1615,26 +1617,37 @@
      "placering": 3,
      "lag": "BTK Ratic B",
      "klubb": "Bordtennisklubben Ratic",
-     "spelade": 4,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 3,
-     "setdiff": "0–198"
-    },
-    {
-     "placering": 4,
-     "lag": "Laholms BTK Serve B",
-     "klubb": "Laholms Bordtennisklubb Serve",
      "spelade": 5,
      "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 5,
+     "setdiff": "0–198"
+    },
+    {
+     "placering": 4,
+     "lag": "Åsa IF B",
+     "klubb": "Åsa Idrottsförening",
+     "spelade": 5,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
+     "lag": "Laholms BTK Serve B",
+     "klubb": "Laholms Bordtennisklubb Serve",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
      "lag": "Sibbarps GoIF A",
      "klubb": "Sibbarps Gymnastik O IF",
      "spelade": 4,
@@ -1645,7 +1658,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 6,
+     "placering": 7,
      "lag": "Särö Kullavik IF B",
      "klubb": "Särö Kullavik Idrottsförening",
      "spelade": 4,
@@ -1656,24 +1669,13 @@
      "setdiff": "198–0"
     },
     {
-     "placering": 7,
-     "lag": "Åsa IF B",
-     "klubb": "Åsa Idrottsförening",
-     "spelade": 4,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 1,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 8,
      "lag": "Kungsbacka BTK C",
      "klubb": "Kungsbacka Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

@@ -4,7 +4,7 @@
   "namn": "Björkborns Gymnastik O IF"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Björkborn",
@@ -23,27 +23,7 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
   }
  ],
- "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "13:30",
-   "serie_id": "501-7039-0",
-   "serie": "Division 4",
-   "evenemang": "Värmlands BTF",
-   "omgang": "Round 8",
-   "hemma": "Arvika",
-   "borta": "Björkborn",
-   "hemma_klubb": "Arvika Bordtennisklubb",
-   "borta_klubb": "Björkborns Gymnastik O IF",
-   "plats": "Hall 1",
-   "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
-   "arrangorer": [
-    "Arvika Bordtennisklubb",
-    "Björkborns Gymnastik O IF"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
-  }
- ],
+ "kommande": [],
  "resultat": [
   {
    "datum": "",
@@ -193,6 +173,27 @@
    "serie_id": "501-7039-0",
    "serie": "Division 4",
    "evenemang": "Värmlands BTF",
+   "omgang": "Round 3",
+   "hemma": "Björkborn",
+   "borta": "Arvika",
+   "hemma_klubb": "Björkborns Gymnastik O IF",
+   "borta_klubb": "Arvika Bordtennisklubb",
+   "plats": null,
+   "arrangor": "Björkborns Gymnastik O IF / Värmskogs Sportklubb",
+   "arrangorer": [
+    "Björkborns Gymnastik O IF",
+    "Värmskogs Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
    "omgang": "Round 4",
    "hemma": "Björkborn",
    "borta": "Värmskog",
@@ -288,6 +289,27 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1060/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "13:30",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Arvika",
+   "borta": "Björkborn",
+   "hemma_klubb": "Arvika Bordtennisklubb",
+   "borta_klubb": "Björkborns Gymnastik O IF",
+   "plats": "Hall 1",
+   "arrangor": "Arvika Bordtennisklubb / Björkborns Gymnastik O IF",
+   "arrangorer": [
+    "Arvika Bordtennisklubb",
+    "Björkborns Gymnastik O IF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -357,7 +379,9 @@
       "Arvika Bordtennisklubb",
       "Björkborns Gymnastik O IF"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   }
@@ -374,11 +398,11 @@
      "placering": 1,
      "lag": "Björkborn",
      "klubb": "Björkborns Gymnastik O IF",
-     "spelade": 4,
-     "vunna": 4,
+     "spelade": 5,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -394,17 +418,6 @@
     },
     {
      "placering": 3,
-     "lag": "Arvika",
-     "klubb": "Arvika Bordtennisklubb",
-     "spelade": 3,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
      "lag": "Värmskog",
      "klubb": "Värmskogs Sportklubb",
      "spelade": 5,
@@ -412,6 +425,17 @@
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Arvika",
+     "klubb": "Arvika Bordtennisklubb",
+     "spelade": 4,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -438,17 +462,6 @@
     },
     {
      "placering": 7,
-     "lag": "Kil",
-     "klubb": "Kils Bordtennisklubb",
-     "spelade": 2,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 0,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 8,
      "lag": "Molkom",
      "klubb": "Molkoms Racketklubb",
      "spelade": 3,
@@ -456,6 +469,17 @@
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 8,
+     "lag": "Kil",
+     "klubb": "Kils Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 0,
      "setdiff": "0–0"
     }
    ]

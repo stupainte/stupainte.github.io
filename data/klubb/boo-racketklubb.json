@@ -4,7 +4,7 @@
   "namn": "Boo Racketklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-11T20:23:26Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Boo RK",
@@ -168,78 +168,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "10:00",
-   "serie_id": "417-5755-0",
-   "serie": "Div 2 ÖSN",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 7",
-   "hemma": "Hammarby IF BTF: B",
-   "borta": "Boo Racketklubb",
-   "hemma_klubb": "Hammarby IF Bordtennisförening",
-   "borta_klubb": "Boo Racketklubb",
-   "plats": "A-hallen",
-   "arrangor": "Ängby Sportklubb",
-   "arrangorer": [
-    "Ängby Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1155/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "11:00",
-   "serie_id": "417-5763-0",
-   "serie": "Div 3 NSSÖ",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 7",
-   "hemma": "IK Sirius BTK: C",
-   "borta": "Boo Racketklubb: B2",
-   "hemma_klubb": "IK Sirius Bordtennisklubb",
-   "borta_klubb": "Boo Racketklubb",
-   "plats": "A-hallen",
-   "arrangor": "Boo Racketklubb",
-   "arrangorer": [
-    "Boo Racketklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "14:00",
-   "serie_id": "417-5755-0",
-   "serie": "Div 2 ÖSN",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "IFK Österåkers BTK: B1",
-   "borta": "Boo Racketklubb",
-   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
-   "borta_klubb": "Boo Racketklubb",
-   "plats": "A-hallen",
-   "arrangor": "Ängby Sportklubb",
-   "arrangorer": [
-    "Ängby Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1155/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "15:00",
-   "serie_id": "417-5763-0",
-   "serie": "Div 3 NSSÖ",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "Boo Racketklubb: B2",
-   "borta": "Järfälla BTF",
-   "hemma_klubb": "Boo Racketklubb",
-   "borta_klubb": "Järfälla Bordtennisförening",
-   "plats": "A-hallen",
-   "arrangor": "Boo Racketklubb",
-   "arrangorer": [
-    "Boo Racketklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "11:00",
@@ -3855,6 +3783,86 @@
    "borta_poang": 1
   },
   {
+   "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "417-5755-0",
+   "serie": "Div 2 ÖSN",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 7",
+   "hemma": "Hammarby IF BTF: B",
+   "borta": "Boo Racketklubb",
+   "hemma_klubb": "Hammarby IF Bordtennisförening",
+   "borta_klubb": "Boo Racketklubb",
+   "plats": "A-hallen",
+   "arrangor": "Ängby Sportklubb",
+   "arrangorer": [
+    "Ängby Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1155/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "11:00",
+   "serie_id": "417-5763-0",
+   "serie": "Div 3 NSSÖ",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 7",
+   "hemma": "IK Sirius BTK: C",
+   "borta": "Boo Racketklubb: B2",
+   "hemma_klubb": "IK Sirius Bordtennisklubb",
+   "borta_klubb": "Boo Racketklubb",
+   "plats": "A-hallen",
+   "arrangor": "Boo Racketklubb",
+   "arrangorer": [
+    "Boo Racketklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "14:00",
+   "serie_id": "417-5755-0",
+   "serie": "Div 2 ÖSN",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "IFK Österåkers BTK: B1",
+   "borta": "Boo Racketklubb",
+   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
+   "borta_klubb": "Boo Racketklubb",
+   "plats": "A-hallen",
+   "arrangor": "Ängby Sportklubb",
+   "arrangorer": [
+    "Ängby Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1155/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "15:00",
+   "serie_id": "417-5763-0",
+   "serie": "Div 3 NSSÖ",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "Boo Racketklubb: B2",
+   "borta": "Järfälla BTF",
+   "hemma_klubb": "Boo Racketklubb",
+   "borta_klubb": "Järfälla Bordtennisförening",
+   "plats": "A-hallen",
+   "arrangor": "Boo Racketklubb",
+   "arrangorer": [
+    "Boo Racketklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-01-17",
    "tid": "18:00",
    "serie_id": "464-8289-0",
@@ -3902,7 +3910,9 @@
      "arrangorer": [
       "Boo Racketklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-12",
@@ -3920,7 +3930,9 @@
      "arrangorer": [
       "Boo Racketklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -3938,7 +3950,9 @@
      "arrangorer": [
       "Boo Racketklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+     "hemma_poang": 1,
+     "borta_poang": 1
     },
     {
      "datum": "2026-12-12",
@@ -3956,7 +3970,9 @@
      "arrangorer": [
       "Boo Racketklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -3974,7 +3990,9 @@
      "arrangorer": [
       "Boo Racketklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-12",
@@ -3992,7 +4010,9 @@
      "arrangorer": [
       "Boo Racketklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -4010,7 +4030,9 @@
      "arrangorer": [
       "Boo Racketklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -4028,7 +4050,9 @@
      "arrangorer": [
       "Boo Racketklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1162/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   },
@@ -5268,78 +5292,78 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "IFK Lidingö BTK",
-     "klubb": "IFK Lidingö Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "lag": "Rotebro BTK",
+     "klubb": "Rotebro Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 10,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Rotebro BTK",
-     "klubb": "Rotebro Bordtennisklubb",
-     "spelade": 6,
+     "lag": "Boo Racketklubb",
+     "klubb": "Boo Racketklubb",
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
+     "forlorade": 3,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Ängby SK: C",
      "klubb": "Ängby Sportklubb",
-     "spelade": 6,
-     "vunna": 3,
+     "spelade": 7,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "Boo Racketklubb",
-     "klubb": "Boo Racketklubb",
-     "spelade": 6,
-     "vunna": 3,
+     "lag": "IFK Lidingö BTK",
+     "klubb": "IFK Lidingö Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Hammarby IF BTF: B",
-     "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 6,
+     "lag": "Back BTK",
+     "klubb": "Back Bordtennisklubb",
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
-     "lag": "Back BTK",
-     "klubb": "Back Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 1,
+     "lag": "Hammarby IF BTF: B",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 7,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
      "lag": "Spårvägens BTK: C1",
      "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -5347,10 +5371,10 @@
      "placering": 8,
      "lag": "IFK Österåkers BTK: B1",
      "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -5367,88 +5391,88 @@
      "placering": 1,
      "lag": "Järfälla BTF",
      "klubb": "Järfälla Bordtennisförening",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Sunnersta AIF: A2",
      "klubb": "Sunnersta Allmänna IF",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 10,
+     "forlorade": 2,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Boo Racketklubb: B2",
-     "klubb": "Boo Racketklubb",
-     "spelade": 6,
-     "vunna": 3,
+     "lag": "KFUM Stocksund: B",
+     "klubb": "KFUM Stocksund IA",
+     "spelade": 7,
+     "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 5,
      "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "KFUM Stocksund: B",
-     "klubb": "KFUM Stocksund IA",
-     "spelade": 6,
-     "vunna": 2,
+     "lag": "Boo Racketklubb: B2",
+     "klubb": "Boo Racketklubb",
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 6,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
      "lag": "IK Sirius BTK: C",
      "klubb": "IK Sirius Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
      "lag": "Upplands-Ekeby IF: A1",
      "klubb": "Upplands-Ekeby Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Vassunda IF",
-     "klubb": "Vassunda Idrottsförening",
-     "spelade": 6,
+     "lag": "Bro IK: B",
+     "klubb": "Bro Idrottsklubb",
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
      "placering": 8,
-     "lag": "Bro IK: B",
-     "klubb": "Bro Idrottsklubb",
-     "spelade": 6,
-     "vunna": 0,
+     "lag": "Vassunda IF",
+     "klubb": "Vassunda Idrottsförening",
+     "spelade": 7,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 6,
-     "matchpoang": 1,
+     "matchpoang": 3,
      "setdiff": "0–0"
     }
    ]
@@ -5861,24 +5885,24 @@
     },
     {
      "placering": 2,
-     "lag": "Solna BTK C",
-     "klubb": "Solna Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "lag": "Hammarby IF BTF E3",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 10,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Hammarby IF BTF E3",
-     "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 6,
+     "lag": "Solna BTK C",
+     "klubb": "Solna Bordtennisklubb",
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
+     "forlorade": 3,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -6721,8 +6745,8 @@
     },
     {
      "placering": 3,
-     "lag": "IFK Täby BTK C2",
-     "klubb": "IFK Täby Bordtennisklubb",
+     "lag": "Tullinge TP BTK B2",
+     "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
      "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
@@ -6732,13 +6756,13 @@
     },
     {
      "placering": 4,
-     "lag": "Tullinge TP BTK B2",
-     "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "lag": "IFK Täby BTK C2",
+     "klubb": "IFK Täby Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -6767,10 +6791,10 @@
      "placering": 7,
      "lag": "Tullinge TP BTK B1",
      "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     },

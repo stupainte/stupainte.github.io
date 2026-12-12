@@ -4,7 +4,7 @@
   "namn": "Falkenbergs Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Falkenbergs BTK",
@@ -72,24 +72,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "16:00",
-   "serie_id": "417-5759-0",
-   "serie": "Superettan (herr)",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "Västers BTK",
-   "borta": "Falkenbergs BTK",
-   "hemma_klubb": "Västers Bordtennisklubb",
-   "borta_klubb": "Falkenbergs Bordtennisklubb",
-   "plats": "Ängby SK",
-   "arrangor": "Ängby Sportklubb",
-   "arrangorer": [
-    "Ängby Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1116/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "09:30",
@@ -1648,6 +1630,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "16:00",
+   "serie_id": "417-5759-0",
+   "serie": "Superettan (herr)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "Västers BTK",
+   "borta": "Falkenbergs BTK",
+   "hemma_klubb": "Västers Bordtennisklubb",
+   "borta_klubb": "Falkenbergs Bordtennisklubb",
+   "plats": "Ängby SK",
+   "arrangor": "Ängby Sportklubb",
+   "arrangorer": [
+    "Ängby Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1116/2/7/7",
+   "hemma_poang": 3,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -2659,68 +2661,68 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Falkenbergs BTK",
-     "klubb": "Falkenbergs Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 5,
+     "lag": "Västers BTK",
+     "klubb": "Västers Bordtennisklubb",
+     "spelade": 8,
+     "vunna": 6,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 15,
+     "forlorade": 2,
+     "matchpoang": 16,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "BTK Kävlinge",
      "klubb": "Bordtennisklubben Kävlinge",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 15,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Falkenbergs BTK",
+     "klubb": "Falkenbergs Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 15,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Lyckeby BTK",
+     "klubb": "Lyckeby Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 14,
      "setdiff": "0–0"
     },
     {
-     "placering": 3,
-     "lag": "Lyckeby BTK",
-     "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 6,
+     "placering": 5,
+     "lag": "Nerikes Kils SK",
+     "klubb": "Nerikes Kils Sportklubb",
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
-     "lag": "Västers BTK",
-     "klubb": "Västers Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 10,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
+     "placering": 6,
      "lag": "Munkedals BTK",
      "klubb": "Munkedals Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 8,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "Nerikes Kils SK",
-     "klubb": "Nerikes Kils Sportklubb",
-     "spelade": 6,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 8,
+     "forlorade": 4,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
@@ -2738,10 +2740,10 @@
      "placering": 8,
      "lag": "Ängby SK",
      "klubb": "Ängby Sportklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 5,
      "setdiff": "0–0"
     },
@@ -2749,10 +2751,10 @@
      "placering": 9,
      "lag": "Norrtulls SK",
      "klubb": "Norrtulls Sportklubb",
-     "spelade": 6,
+     "spelade": 8,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 7,
      "matchpoang": 3,
      "setdiff": "0–0"
     }

@@ -4,7 +4,7 @@
   "namn": "Hudiksvalls IF Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-07T14:29:13Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Hudiksvalls IF BTK A",
@@ -32,60 +32,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "10:00",
-   "serie_id": "376-6935-0",
-   "serie": "Div 4 Södra",
-   "evenemang": "Norrlands BTF",
-   "omgang": "Round 6",
-   "hemma": "Hudiksvalls IF BTK A",
-   "borta": "Ortvikens PK B",
-   "hemma_klubb": "Hudiksvalls IF Bordtennisklubb",
-   "borta_klubb": "Ortvikens Pingisklubb",
-   "plats": "Hudiksvall",
-   "arrangor": "Hudiksvalls IF Bordtennisklubb",
-   "arrangorer": [
-    "Hudiksvalls IF Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "13:00",
-   "serie_id": "376-6935-0",
-   "serie": "Div 4 Södra",
-   "evenemang": "Norrlands BTF",
-   "omgang": "Round 7",
-   "hemma": "Hudiksvalls IF BTK A",
-   "borta": "Norrfjärns IF A",
-   "hemma_klubb": "Hudiksvalls IF Bordtennisklubb",
-   "borta_klubb": "Norrfjärns Idrottsförening",
-   "plats": "Hudiksvall",
-   "arrangor": "Hudiksvalls IF Bordtennisklubb",
-   "arrangorer": [
-    "Hudiksvalls IF Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "16:00",
-   "serie_id": "376-6935-0",
-   "serie": "Div 4 Södra",
-   "evenemang": "Norrlands BTF",
-   "omgang": "Round 8",
-   "hemma": "Alfta BTK B",
-   "borta": "Hudiksvalls IF BTK A",
-   "hemma_klubb": "Alfta Bordtennisklubb",
-   "borta_klubb": "Hudiksvalls IF Bordtennisklubb",
-   "plats": "Hudiksvall",
-   "arrangor": "Hudiksvalls IF Bordtennisklubb",
-   "arrangorer": [
-    "Hudiksvalls IF Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "10:00",
@@ -677,6 +623,66 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "376-6935-0",
+   "serie": "Div 4 Södra",
+   "evenemang": "Norrlands BTF",
+   "omgang": "Round 6",
+   "hemma": "Hudiksvalls IF BTK A",
+   "borta": "Ortvikens PK B",
+   "hemma_klubb": "Hudiksvalls IF Bordtennisklubb",
+   "borta_klubb": "Ortvikens Pingisklubb",
+   "plats": "Hudiksvall",
+   "arrangor": "Hudiksvalls IF Bordtennisklubb",
+   "arrangorer": [
+    "Hudiksvalls IF Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "13:00",
+   "serie_id": "376-6935-0",
+   "serie": "Div 4 Södra",
+   "evenemang": "Norrlands BTF",
+   "omgang": "Round 7",
+   "hemma": "Hudiksvalls IF BTK A",
+   "borta": "Norrfjärns IF A",
+   "hemma_klubb": "Hudiksvalls IF Bordtennisklubb",
+   "borta_klubb": "Norrfjärns Idrottsförening",
+   "plats": "Hudiksvall",
+   "arrangor": "Hudiksvalls IF Bordtennisklubb",
+   "arrangorer": [
+    "Hudiksvalls IF Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "16:00",
+   "serie_id": "376-6935-0",
+   "serie": "Div 4 Södra",
+   "evenemang": "Norrlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Alfta BTK B",
+   "borta": "Hudiksvalls IF BTK A",
+   "hemma_klubb": "Alfta Bordtennisklubb",
+   "borta_klubb": "Hudiksvalls IF Bordtennisklubb",
+   "plats": "Hudiksvall",
+   "arrangor": "Hudiksvalls IF Bordtennisklubb",
+   "arrangorer": [
+    "Hudiksvalls IF Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2026-12-14",
    "tid": "18:00",
    "serie_id": "376-7265-0",
@@ -744,7 +750,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-12",
@@ -762,7 +770,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -780,7 +790,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -798,7 +810,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -816,7 +830,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-12",
@@ -834,7 +850,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -852,7 +870,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-12",
@@ -870,7 +890,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-12",
@@ -888,7 +910,9 @@
      "arrangorer": [
       "Hudiksvalls IF Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/376/1349/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   },
@@ -1238,76 +1262,76 @@
      "placering": 1,
      "lag": "Ortvikens PK B",
      "klubb": "Ortvikens Pingisklubb",
-     "spelade": 4,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 7,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Hudiksvalls IF BTK A",
      "klubb": "Hudiksvalls IF Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 6,
+     "forlorade": 2,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Ortvikens PK C",
      "klubb": "Ortvikens Pingisklubb",
-     "spelade": 4,
-     "vunna": 2,
+     "spelade": 6,
+     "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 5,
+     "forlorade": 3,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "Färila BTK B",
-     "klubb": "Färila Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Marma IF",
+     "klubb": "Marma Idrottsförening",
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Marma IF",
-     "klubb": "Marma Idrottsförening",
-     "spelade": 4,
-     "vunna": 1,
+     "lag": "Färila BTK B",
+     "klubb": "Färila Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 3,
+     "forlorade": 4,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
      "lag": "Norrfjärns IF A",
      "klubb": "Norrfjärns Idrottsförening",
-     "spelade": 4,
-     "vunna": 1,
+     "spelade": 6,
+     "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 3,
+     "forlorade": 4,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
      "lag": "Alfta BTK B",
      "klubb": "Alfta Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 1,
      "setdiff": "0–0"
     }

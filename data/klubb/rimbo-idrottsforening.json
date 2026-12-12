@@ -4,7 +4,7 @@
   "namn": "Rimbo Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-19T12:28:15Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "Rimbo IF A",
@@ -24,78 +24,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "10:00",
-   "serie_id": "435-6115-0",
-   "serie": "Division 5B",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Rimbo IF A",
-   "borta": "Öregrunds IK B",
-   "hemma_klubb": "Rimbo Idrottsförening",
-   "borta_klubb": "Öregrunds Idrottsklubb",
-   "plats": "Sven-Persson Hallen",
-   "arrangor": "Öregrunds Idrottsklubb",
-   "arrangorer": [
-    "Öregrunds Idrottsklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "10:00",
-   "serie_id": "435-6123-0",
-   "serie": "Division 7C",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Rimbo IF B",
-   "borta": "IK Sirius BTK G3",
-   "hemma_klubb": "Rimbo Idrottsförening",
-   "borta_klubb": "IK Sirius Bordtennisklubb",
-   "plats": "Norrtälje",
-   "arrangor": "Norrtälje Bordtennisklubb",
-   "arrangorer": [
-    "Norrtälje Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1195/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "13:00",
-   "serie_id": "435-6123-0",
-   "serie": "Division 7C",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 8",
-   "hemma": "Rimbo IF B",
-   "borta": "Upplands-Ekeby IF C",
-   "hemma_klubb": "Rimbo Idrottsförening",
-   "borta_klubb": "Upplands-Ekeby Idrottsförening",
-   "plats": "Norrtälje",
-   "arrangor": "Norrtälje Bordtennisklubb",
-   "arrangorer": [
-    "Norrtälje Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1195/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "14:00",
-   "serie_id": "435-6115-0",
-   "serie": "Division 5B",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 8",
-   "hemma": "Rimbo IF A",
-   "borta": "Skuttunge SK",
-   "hemma_klubb": "Rimbo Idrottsförening",
-   "borta_klubb": "Skuttunge Sportklubb",
-   "plats": "Sven-Persson Hallen",
-   "arrangor": "Öregrunds Idrottsklubb",
-   "arrangorer": [
-    "Öregrunds Idrottsklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7"
-  },
   {
    "datum": "2027-01-16",
    "tid": "13:00",
@@ -519,6 +447,86 @@
    "borta_poang": 1
   },
   {
+   "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "435-6115-0",
+   "serie": "Division 5B",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Rimbo IF A",
+   "borta": "Öregrunds IK B",
+   "hemma_klubb": "Rimbo Idrottsförening",
+   "borta_klubb": "Öregrunds Idrottsklubb",
+   "plats": "Sven-Persson Hallen",
+   "arrangor": "Öregrunds Idrottsklubb",
+   "arrangorer": [
+    "Öregrunds Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "435-6123-0",
+   "serie": "Division 7C",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Rimbo IF B",
+   "borta": "IK Sirius BTK G3",
+   "hemma_klubb": "Rimbo Idrottsförening",
+   "borta_klubb": "IK Sirius Bordtennisklubb",
+   "plats": "Norrtälje",
+   "arrangor": "Norrtälje Bordtennisklubb",
+   "arrangorer": [
+    "Norrtälje Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1195/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "13:00",
+   "serie_id": "435-6123-0",
+   "serie": "Division 7C",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 8",
+   "hemma": "Rimbo IF B",
+   "borta": "Upplands-Ekeby IF C",
+   "hemma_klubb": "Rimbo Idrottsförening",
+   "borta_klubb": "Upplands-Ekeby Idrottsförening",
+   "plats": "Norrtälje",
+   "arrangor": "Norrtälje Bordtennisklubb",
+   "arrangorer": [
+    "Norrtälje Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1195/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "14:00",
+   "serie_id": "435-6115-0",
+   "serie": "Division 5B",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 8",
+   "hemma": "Rimbo IF A",
+   "borta": "Skuttunge SK",
+   "hemma_klubb": "Rimbo Idrottsförening",
+   "borta_klubb": "Skuttunge Sportklubb",
+   "plats": "Sven-Persson Hallen",
+   "arrangor": "Öregrunds Idrottsklubb",
+   "arrangorer": [
+    "Öregrunds Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1189/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-01-16",
    "tid": "10:00",
    "serie_id": "435-6123-0",
@@ -778,10 +786,10 @@
      "placering": 4,
      "lag": "Rimbo IF A",
      "klubb": "Rimbo Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 7,
      "setdiff": "264–0"
     },
@@ -789,11 +797,11 @@
      "placering": 5,
      "lag": "Öregrunds IK B",
      "klubb": "Öregrunds Idrottsklubb",
-     "spelade": 6,
-     "vunna": 3,
+     "spelade": 7,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "264–0"
     },
     {
@@ -842,37 +850,48 @@
      "placering": 1,
      "lag": "Rimbo IF B",
      "klubb": "Rimbo Idrottsförening",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "396–0"
     },
     {
      "placering": 2,
-     "lag": "IK Sirius BTK G3",
-     "klubb": "IK Sirius Bordtennisklubb",
-     "spelade": 6,
+     "lag": "Stratos Enköping BTK F2",
+     "klubb": "Stratos Enköping Bordtennisklubb",
+     "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
+     "matchpoang": 11,
+     "setdiff": "198–0"
+    },
+    {
+     "placering": 3,
+     "lag": "IK Sirius BTK G3",
+     "klubb": "IK Sirius Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
      "matchpoang": 11,
      "setdiff": "396–0"
     },
     {
-     "placering": 3,
-     "lag": "Stratos Enköping BTK F2",
-     "klubb": "Stratos Enköping Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "placering": 4,
+     "lag": "Norrtälje BTK F",
+     "klubb": "Norrtälje Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
+     "forlorade": 4,
+     "matchpoang": 7,
      "setdiff": "198–0"
     },
     {
-     "placering": 4,
+     "placering": 5,
      "lag": "Upplands-Ekeby IF C",
      "klubb": "Upplands-Ekeby Idrottsförening",
      "spelade": 7,
@@ -883,24 +902,13 @@
      "setdiff": "198–396"
     },
     {
-     "placering": 5,
-     "lag": "Norrtälje BTK F",
-     "klubb": "Norrtälje Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 5,
-     "setdiff": "198–0"
-    },
-    {
      "placering": 6,
      "lag": "Sigtuna IF BTK B3",
      "klubb": "Sigtuna IF Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "198–0"
     },
@@ -908,10 +916,10 @@
      "placering": 7,
      "lag": "Skyttorps IF C2",
      "klubb": "Skyttorps Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "198–0"
     },

@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Ratic"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-09T17:35:10Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "BTK Ratic",
@@ -96,43 +96,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "11:00",
-   "serie_id": "417-5761-0",
-   "serie": "Div 2 SSS",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 7",
-   "hemma": "BTK Ratic",
-   "borta": "IFK Lund Bordtennis: B1",
-   "hemma_klubb": "Bordtennisklubben Ratic",
-   "borta_klubb": "IFK Lund Bordtennis",
-   "plats": "A-hallen",
-   "arrangor": "Trelleborgs Bordtennisklubb",
-   "arrangorer": [
-    "Trelleborgs Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1160/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "11:00",
-   "serie_id": "411-6340-0",
-   "serie": "Division 4",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 6",
-   "hemma": "BTK Ratic B",
-   "borta": "Kungsbacka BTK C",
-   "hemma_klubb": "Bordtennisklubben Ratic",
-   "borta_klubb": "Kungsbacka Bordtennisklubb",
-   "plats": "Åsa Idrottshall",
-   "arrangor": "Bordtennisklubben Ratic / Åsa Idrottsförening",
-   "arrangorer": [
-    "Bordtennisklubben Ratic",
-    "Åsa Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1059/2/7/7"
-  },
   {
    "datum": "2026-12-12",
    "tid": "15:00",
@@ -1908,6 +1871,47 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-12",
+   "tid": "11:00",
+   "serie_id": "417-5761-0",
+   "serie": "Div 2 SSS",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 7",
+   "hemma": "BTK Ratic",
+   "borta": "IFK Lund Bordtennis: B1",
+   "hemma_klubb": "Bordtennisklubben Ratic",
+   "borta_klubb": "IFK Lund Bordtennis",
+   "plats": "A-hallen",
+   "arrangor": "Trelleborgs Bordtennisklubb",
+   "arrangorer": [
+    "Trelleborgs Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1160/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "11:00",
+   "serie_id": "411-6340-0",
+   "serie": "Division 4",
+   "evenemang": "Hallands Bordtennisförbund 2026-27",
+   "omgang": "Round 6",
+   "hemma": "BTK Ratic B",
+   "borta": "Kungsbacka BTK C",
+   "hemma_klubb": "Bordtennisklubben Ratic",
+   "borta_klubb": "Kungsbacka Bordtennisklubb",
+   "plats": "Åsa Idrottshall",
+   "arrangor": "Bordtennisklubben Ratic / Åsa Idrottsförening",
+   "arrangorer": [
+    "Bordtennisklubben Ratic",
+    "Åsa Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1059/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-12-13",
    "tid": "19:00",
    "serie_id": "411-7533-0",
@@ -1956,7 +1960,9 @@
       "Bordtennisklubben Ratic",
       "Åsa Idrottsförening"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1059/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1059/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-12",
@@ -2338,26 +2344,37 @@
      "placering": 3,
      "lag": "BTK Ratic B",
      "klubb": "Bordtennisklubben Ratic",
-     "spelade": 4,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 3,
-     "setdiff": "0–198"
-    },
-    {
-     "placering": 4,
-     "lag": "Laholms BTK Serve B",
-     "klubb": "Laholms Bordtennisklubb Serve",
      "spelade": 5,
      "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 5,
+     "setdiff": "0–198"
+    },
+    {
+     "placering": 4,
+     "lag": "Åsa IF B",
+     "klubb": "Åsa Idrottsförening",
+     "spelade": 5,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
+     "lag": "Laholms BTK Serve B",
+     "klubb": "Laholms Bordtennisklubb Serve",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
      "lag": "Sibbarps GoIF A",
      "klubb": "Sibbarps Gymnastik O IF",
      "spelade": 4,
@@ -2368,7 +2385,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 6,
+     "placering": 7,
      "lag": "Särö Kullavik IF B",
      "klubb": "Särö Kullavik Idrottsförening",
      "spelade": 4,
@@ -2379,24 +2396,13 @@
      "setdiff": "198–0"
     },
     {
-     "placering": 7,
-     "lag": "Åsa IF B",
-     "klubb": "Åsa Idrottsförening",
-     "spelade": 4,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 1,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 8,
      "lag": "Kungsbacka BTK C",
      "klubb": "Kungsbacka Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -2971,21 +2977,21 @@
      "placering": 1,
      "lag": "Malmö IF",
      "klubb": "Malmö Idrottsförening",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Varbergs BTK",
      "klubb": "Varbergs Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 11,
      "setdiff": "0–0"
     },
@@ -2993,15 +2999,26 @@
      "placering": 3,
      "lag": "IFK Lund Bordtennis: B1",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 6,
-     "vunna": 3,
+     "spelade": 7,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
+     "lag": "Åstorps BTK: B",
+     "klubb": "Åstorps Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 6,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Trelleborgs BTK: B",
      "klubb": "Trelleborgs Bordtennisklubb",
      "spelade": 6,
@@ -3012,25 +3029,14 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
+     "placering": 6,
      "lag": "IFK Lund Bordtennis: B2",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "Åstorps BTK: B",
-     "klubb": "Åstorps Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 1,
-     "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 4,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
@@ -3048,10 +3054,10 @@
      "placering": 8,
      "lag": "BTK Ratic",
      "klubb": "Bordtennisklubben Ratic",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

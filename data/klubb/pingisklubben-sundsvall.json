@@ -4,7 +4,7 @@
   "namn": "Pingisklubben Sundsvall"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-11-16T12:20:52Z",
+ "uppdaterad": "2026-12-12T19:10:15Z",
  "lag": [
   {
    "namn": "PK Sundsvall",
@@ -16,42 +16,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "11:00",
-   "serie_id": "417-5762-0",
-   "serie": "Div 3 NSNÖ",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 7",
-   "hemma": "PK Sundsvall",
-   "borta": "Umeå BTK: A2",
-   "hemma_klubb": "Pingisklubben Sundsvall",
-   "borta_klubb": "Umeå Bordtennisklubb",
-   "plats": "A-hallen",
-   "arrangor": "Umeå Bordtennisklubb",
-   "arrangorer": [
-    "Umeå Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1161/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "15:00",
-   "serie_id": "417-5762-0",
-   "serie": "Div 3 NSNÖ",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "PK Sundsvall",
-   "borta": "Östersunds GIF",
-   "hemma_klubb": "Pingisklubben Sundsvall",
-   "borta_klubb": "Östersunds GIF",
-   "plats": "A-hallen",
-   "arrangor": "Umeå Bordtennisklubb",
-   "arrangorer": [
-    "Umeå Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1161/2/7/7"
-  },
   {
    "datum": "2027-01-16",
    "tid": "11:00",
@@ -265,6 +229,46 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-12",
+   "tid": "11:00",
+   "serie_id": "417-5762-0",
+   "serie": "Div 3 NSNÖ",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 7",
+   "hemma": "PK Sundsvall",
+   "borta": "Umeå BTK: A2",
+   "hemma_klubb": "Pingisklubben Sundsvall",
+   "borta_klubb": "Umeå Bordtennisklubb",
+   "plats": "A-hallen",
+   "arrangor": "Umeå Bordtennisklubb",
+   "arrangorer": [
+    "Umeå Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1161/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "15:00",
+   "serie_id": "417-5762-0",
+   "serie": "Div 3 NSNÖ",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "PK Sundsvall",
+   "borta": "Östersunds GIF",
+   "hemma_klubb": "Pingisklubben Sundsvall",
+   "borta_klubb": "Östersunds GIF",
+   "plats": "A-hallen",
+   "arrangor": "Umeå Bordtennisklubb",
+   "arrangorer": [
+    "Umeå Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1161/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-01-17",
    "tid": "11:00",
    "serie_id": "417-5762-0",
@@ -298,15 +302,26 @@
      "placering": 1,
      "lag": "Umeå BTK: A1",
      "klubb": "Umeå Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 5,
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 11,
+     "matchpoang": 13,
      "setdiff": "264–0"
     },
     {
      "placering": 2,
+     "lag": "Ås IF: A2",
+     "klubb": "Ås Idrottsförening",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 10,
+     "setdiff": "264–0"
+    },
+    {
+     "placering": 3,
      "lag": "Alfta BTK",
      "klubb": "Alfta Bordtennisklubb",
      "spelade": 7,
@@ -317,24 +332,13 @@
      "setdiff": "264–0"
     },
     {
-     "placering": 3,
-     "lag": "Ås IF: A2",
-     "klubb": "Ås Idrottsförening",
-     "spelade": 6,
-     "vunna": 5,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 10,
-     "setdiff": "264–0"
-    },
-    {
      "placering": 4,
-     "lag": "Skellefteå AIK BTF: B",
-     "klubb": "Skellefteå AIK BTF",
-     "spelade": 6,
+     "lag": "PK Sundsvall",
+     "klubb": "Pingisklubben Sundsvall",
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 6,
      "setdiff": "264–0"
     },
@@ -342,32 +346,32 @@
      "placering": 5,
      "lag": "Östersunds GIF",
      "klubb": "Östersunds GIF",
-     "spelade": 6,
-     "vunna": 2,
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "264–0"
     },
     {
      "placering": 6,
-     "lag": "PK Sundsvall",
-     "klubb": "Pingisklubben Sundsvall",
-     "spelade": 6,
-     "vunna": 2,
+     "lag": "Skellefteå AIK BTF: B",
+     "klubb": "Skellefteå AIK BTF",
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "264–0"
     },
     {
      "placering": 7,
      "lag": "Umeå BTK: A2",
      "klubb": "Umeå Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "264–0"
     },
