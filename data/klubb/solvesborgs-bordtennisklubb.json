@@ -4,7 +4,7 @@
   "namn": "Sölvesborgs Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-13T18:42:59Z",
  "lag": [
   {
    "namn": "Sölvesborgs BTK",
@@ -49,42 +49,6 @@
     "Malmö Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1174/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
-   "serie_id": "372-6758-0",
-   "serie": "Div 6 Syd/MELLERSTA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Sölvesborgs BTK C",
-   "borta": "Carlshamns BTK C",
-   "hemma_klubb": "Sölvesborgs Bordtennisklubb",
-   "borta_klubb": "Carlshamns Bordtennisklubb",
-   "plats": "Sölvesborgs Idrottshall",
-   "arrangor": "Sölvesborgs Bordtennisklubb",
-   "arrangorer": [
-    "Sölvesborgs Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1182/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
-   "serie_id": "372-6759-0",
-   "serie": "Div 6 Syd/VÄSTRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Sölvesborgs BTK B",
-   "borta": "Kyrkhults BTK C",
-   "hemma_klubb": "Sölvesborgs Bordtennisklubb",
-   "borta_klubb": "Kyrkhults Bordtennisklubb",
-   "plats": "Sölvesborgs Idrottshall",
-   "arrangor": "Sölvesborgs Bordtennisklubb",
-   "arrangorer": [
-    "Sölvesborgs Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1183/2/7/7"
   },
   {
    "datum": "2026-12-13",
@@ -825,6 +789,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1183/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "13:00",
+   "serie_id": "372-6758-0",
+   "serie": "Div 6 Syd/MELLERSTA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Sölvesborgs BTK C",
+   "borta": "Carlshamns BTK C",
+   "hemma_klubb": "Sölvesborgs Bordtennisklubb",
+   "borta_klubb": "Carlshamns Bordtennisklubb",
+   "plats": "Sölvesborgs Idrottshall",
+   "arrangor": "Sölvesborgs Bordtennisklubb",
+   "arrangorer": [
+    "Sölvesborgs Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1182/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "13:00",
+   "serie_id": "372-6759-0",
+   "serie": "Div 6 Syd/VÄSTRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Sölvesborgs BTK B",
+   "borta": "Kyrkhults BTK C",
+   "hemma_klubb": "Sölvesborgs Bordtennisklubb",
+   "borta_klubb": "Kyrkhults Bordtennisklubb",
+   "plats": "Sölvesborgs Idrottshall",
+   "arrangor": "Sölvesborgs Bordtennisklubb",
+   "arrangorer": [
+    "Sölvesborgs Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1183/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -855,7 +859,9 @@
      "arrangorer": [
       "Sölvesborgs Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1182/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1182/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-13",
@@ -873,7 +879,9 @@
      "arrangorer": [
       "Sölvesborgs Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1183/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1183/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   },
@@ -1175,11 +1183,11 @@
      "placering": 1,
      "lag": "Lyckeby BTK G",
      "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "0–0"
     },
     {
@@ -1219,11 +1227,11 @@
      "placering": 5,
      "lag": "Carlshamns BTK C",
      "klubb": "Carlshamns Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -1241,10 +1249,10 @@
      "placering": 7,
      "lag": "Ihre BTK B",
      "klubb": "Ihre Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -1252,10 +1260,10 @@
      "placering": 8,
      "lag": "Sölvesborgs BTK C",
      "klubb": "Sölvesborgs Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -1305,11 +1313,11 @@
      "placering": 4,
      "lag": "Lyckeby BTK K",
      "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 3,
+     "spelade": 7,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
@@ -1327,21 +1335,21 @@
      "placering": 6,
      "lag": "Kyrkhults BTK C",
      "klubb": "Kyrkhults Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 1,
+     "spelade": 7,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 2,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
      "lag": "Damsnäs IF C",
      "klubb": "Damsnäs Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 1,
      "setdiff": "0–0"
     },
@@ -1349,10 +1357,10 @@
      "placering": 8,
      "lag": "Sölvesborgs BTK B",
      "klubb": "Sölvesborgs Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 1,
      "setdiff": "0–0"
     }

@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Final"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-13T18:42:59Z",
  "lag": [
   {
    "namn": "BTK Final",
@@ -829,6 +829,26 @@
    "borta_poang": 1
   },
   {
+   "datum": "2026-11-21",
+   "tid": "11:30",
+   "serie_id": "372-10406-0",
+   "serie": "Höst Ungd U3 Norr",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 2",
+   "hemma": "KFUM Jönköping 1",
+   "borta": "BTK Final",
+   "hemma_klubb": "KFUM Jönköping",
+   "borta_klubb": "Bordtennisklubben Final",
+   "plats": "BTK Final",
+   "arrangor": "Bordtennisklubben Final",
+   "arrangorer": [
+    "Bordtennisklubben Final"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1951/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 0
+  },
+  {
    "datum": "2026-11-22",
    "tid": "10:00",
    "serie_id": "372-10441-0",
@@ -986,39 +1006,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-12",
-   "platser": [
-    "Tranås"
-   ],
-   "serier": [
-    "Höst Ungd U3 Norr"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-12",
-     "tid": "13:00",
-     "serie_id": "372-10406-0",
-     "serie": "Höst Ungd U3 Norr",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 1",
-     "hemma": "Tranås BTK 1",
-     "borta": "KFUM Jönköping 1",
-     "hemma_klubb": "Tranås Bordtennisklubb",
-     "borta_klubb": "KFUM Jönköping",
-     "plats": "Tranås",
-     "arrangor": "Bordtennisklubben Final / Tranås Bordtennisklubb",
-     "arrangorer": [
-      "Bordtennisklubben Final",
-      "Tranås Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1951/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    }
-   ]
-  },
   {
    "datum": "2026-12-13",
    "platser": [
@@ -1398,6 +1385,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Tranås BTK A",
+     "klubb": "Tranås Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 11,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Huskvarna Södra IS B",
      "klubb": "Huskvarna Södra Idrottssällskap",
      "spelade": 6,
@@ -1408,20 +1406,9 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
+     "placering": 3,
      "lag": "Sävsjö BTK A",
      "klubb": "Sävsjö Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Tranås BTK A",
-     "klubb": "Tranås Bordtennisklubb",
      "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
@@ -1466,10 +1453,10 @@
      "placering": 7,
      "lag": "Bruzaholms SK A",
      "klubb": "Bruzaholms Sportklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -1497,32 +1484,32 @@
      "placering": 1,
      "lag": "BTK Clipper A",
      "klubb": "Bordtennisklubben Clipper",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Sävsjö BTK B",
      "klubb": "Sävsjö Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "KFUM Jönköping IAS E",
      "klubb": "KFUM Jönköping",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
@@ -1552,10 +1539,10 @@
      "placering": 6,
      "lag": "Ölmstad IF A",
      "klubb": "Ölmstad Idrottsällskap",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -1594,23 +1581,23 @@
      "placering": 2,
      "lag": "BTK Final",
      "klubb": "Bordtennisklubben Final",
-     "spelade": 3,
-     "vunna": 1,
+     "spelade": 4,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 4,
-     "setdiff": "0–0"
+     "setdiff": "198–0"
     },
     {
      "placering": 3,
      "lag": "KFUM Jönköping 1",
      "klubb": "KFUM Jönköping",
-     "spelade": 3,
+     "spelade": 4,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 4,
-     "setdiff": "0–0"
+     "setdiff": "0–198"
     },
     {
      "placering": 4,

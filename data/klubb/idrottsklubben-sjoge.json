@@ -4,7 +4,7 @@
   "namn": "Idrottsklubben Sjöge"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-13T18:42:59Z",
  "lag": [
   {
    "namn": "IK Sjöge",
@@ -64,25 +64,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "10:00",
-   "serie_id": "467-6947-0",
-   "serie": "Division 6",
-   "evenemang": "Östergötlands BTF 2026/2027",
-   "omgang": "Round 7",
-   "hemma": "IF Norcopensarna: E2",
-   "borta": "IK Sjöge",
-   "hemma_klubb": "Idrottsföreningen Norcopensarna",
-   "borta_klubb": "Idrottsklubben Sjöge",
-   "plats": "Sjögemagasinet",
-   "arrangor": "Idrottsklubben Sjöge / Idrottsföreningen Norcopensarna",
-   "arrangorer": [
-    "Idrottsklubben Sjöge",
-    "Idrottsföreningen Norcopensarna"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1061/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "10:00",
@@ -1000,6 +981,27 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1955/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "10:00",
+   "serie_id": "467-6947-0",
+   "serie": "Division 6",
+   "evenemang": "Östergötlands BTF 2026/2027",
+   "omgang": "Round 7",
+   "hemma": "IF Norcopensarna: E2",
+   "borta": "IK Sjöge",
+   "hemma_klubb": "Idrottsföreningen Norcopensarna",
+   "borta_klubb": "Idrottsklubben Sjöge",
+   "plats": "Sjögemagasinet",
+   "arrangor": "Idrottsklubben Sjöge / Idrottsföreningen Norcopensarna",
+   "arrangorer": [
+    "Idrottsklubben Sjöge",
+    "Idrottsföreningen Norcopensarna"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1061/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -1030,7 +1032,9 @@
       "Idrottsklubben Sjöge",
       "Idrottsföreningen Norcopensarna"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1061/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1061/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   },
@@ -1130,6 +1134,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "IK Sjöge",
+     "klubb": "Idrottsklubben Sjöge",
+     "spelade": 7,
+     "vunna": 6,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 13,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Linköpings PK: F",
      "klubb": "Linköpings Pingisklubb",
      "spelade": 7,
@@ -1137,17 +1152,6 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 12,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "IK Sjöge",
-     "klubb": "Idrottsklubben Sjöge",
-     "spelade": 6,
-     "vunna": 5,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -1209,10 +1213,10 @@
      "placering": 8,
      "lag": "IF Norcopensarna: E2",
      "klubb": "Idrottsföreningen Norcopensarna",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

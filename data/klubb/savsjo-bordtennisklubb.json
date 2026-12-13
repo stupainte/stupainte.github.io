@@ -4,7 +4,7 @@
   "namn": "Sävsjö Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-09T17:35:10Z",
+ "uppdaterad": "2026-12-13T18:42:59Z",
  "lag": [
   {
    "namn": "Sävsjö BTK A",
@@ -41,24 +41,6 @@
     "Sävsjö Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
-   "serie_id": "372-6739-0",
-   "serie": "DIV 5 NORRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Sävsjö BTK B",
-   "borta": "Ölmstad IF A",
-   "hemma_klubb": "Sävsjö Bordtennisklubb",
-   "borta_klubb": "Ölmstad Idrottsällskap",
-   "plats": "Sandsjöfors Sporthall",
-   "arrangor": "Sävsjö Bordtennisklubb",
-   "arrangorer": [
-    "Sävsjö Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1178/2/7/7"
   },
   {
    "datum": "2027-01-17",
@@ -515,6 +497,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "13:00",
+   "serie_id": "372-6739-0",
+   "serie": "DIV 5 NORRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Sävsjö BTK B",
+   "borta": "Ölmstad IF A",
+   "hemma_klubb": "Sävsjö Bordtennisklubb",
+   "borta_klubb": "Ölmstad Idrottsällskap",
+   "plats": "Sandsjöfors Sporthall",
+   "arrangor": "Sävsjö Bordtennisklubb",
+   "arrangorer": [
+    "Sävsjö Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1178/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -563,7 +565,9 @@
      "arrangorer": [
       "Sävsjö Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1178/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1178/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     }
    ]
   },
@@ -777,6 +781,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Tranås BTK A",
+     "klubb": "Tranås Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 11,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Huskvarna Södra IS B",
      "klubb": "Huskvarna Södra Idrottssällskap",
      "spelade": 6,
@@ -787,20 +802,9 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
+     "placering": 3,
      "lag": "Sävsjö BTK A",
      "klubb": "Sävsjö Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Tranås BTK A",
-     "klubb": "Tranås Bordtennisklubb",
      "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
@@ -845,10 +849,10 @@
      "placering": 7,
      "lag": "Bruzaholms SK A",
      "klubb": "Bruzaholms Sportklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
@@ -876,32 +880,32 @@
      "placering": 1,
      "lag": "BTK Clipper A",
      "klubb": "Bordtennisklubben Clipper",
-     "spelade": 5,
-     "vunna": 4,
+     "spelade": 6,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Sävsjö BTK B",
      "klubb": "Sävsjö Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "KFUM Jönköping IAS E",
      "klubb": "KFUM Jönköping",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
@@ -931,10 +935,10 @@
      "placering": 6,
      "lag": "Ölmstad IF A",
      "klubb": "Ölmstad Idrottsällskap",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 3,
      "setdiff": "0–0"
     },

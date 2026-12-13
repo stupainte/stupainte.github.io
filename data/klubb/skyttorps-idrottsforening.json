@@ -4,7 +4,7 @@
   "namn": "Skyttorps Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-13T18:42:59Z",
  "lag": [
   {
    "namn": "Skyttorps IF A",
@@ -41,42 +41,6 @@
  ],
  "kommande": [
   {
-   "datum": "2026-12-12",
-   "tid": "10:00",
-   "serie_id": "435-6120-0",
-   "serie": "Division 6A",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Skyttorps IF B",
-   "borta": "Tärnsjö BTK B",
-   "hemma_klubb": "Skyttorps Idrottsförening",
-   "borta_klubb": "Tärnsjö Bordtennisklubb",
-   "plats": "Tärnsjö",
-   "arrangor": "Tärnsjö Bordtennisklubb",
-   "arrangorer": [
-    "Tärnsjö Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1190/2/7/7"
-  },
-  {
-   "datum": "2026-12-12",
-   "tid": "13:00",
-   "serie_id": "435-6120-0",
-   "serie": "Division 6A",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 8",
-   "hemma": "Skyttorps IF B",
-   "borta": "Stratos Enköping BTK E",
-   "hemma_klubb": "Skyttorps Idrottsförening",
-   "borta_klubb": "Stratos Enköping Bordtennisklubb",
-   "plats": "Tärnsjö",
-   "arrangor": "Tärnsjö Bordtennisklubb",
-   "arrangorer": [
-    "Tärnsjö Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1190/2/7/7"
-  },
-  {
    "datum": "2026-12-13",
    "tid": "10:00",
    "serie_id": "435-6122-0",
@@ -93,24 +57,6 @@
     "Heby Allmänna Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1193/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "10:00",
-   "serie_id": "435-6137-0",
-   "serie": "Division 4A",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "IK Sirius BTK D1",
-   "borta": "Skyttorps IF A",
-   "hemma_klubb": "IK Sirius Bordtennisklubb",
-   "borta_klubb": "Skyttorps Idrottsförening",
-   "plats": "Örbyhus",
-   "arrangor": "Örbyhus Idrottsförening",
-   "arrangorer": [
-    "Örbyhus Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1186/2/7/7"
   },
   {
    "datum": "2026-12-13",
@@ -1067,6 +1013,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-13",
+   "tid": "10:00",
+   "serie_id": "435-6137-0",
+   "serie": "Division 4A",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "IK Sirius BTK D1",
+   "borta": "Skyttorps IF A",
+   "hemma_klubb": "IK Sirius Bordtennisklubb",
+   "borta_klubb": "Skyttorps Idrottsförening",
+   "plats": "Örbyhus",
+   "arrangor": "Örbyhus Idrottsförening",
+   "arrangorer": [
+    "Örbyhus Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1186/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-02-13",
    "tid": "13:00",
    "serie_id": "435-6123-0",
@@ -1377,11 +1343,11 @@
      "placering": 1,
      "lag": "IK Sirius BTK D1",
      "klubb": "IK Sirius Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 5,
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "264–0"
     },
     {
@@ -1397,17 +1363,6 @@
     },
     {
      "placering": 3,
-     "lag": "Skyttorps IF A",
-     "klubb": "Skyttorps Idrottsförening",
-     "spelade": 6,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 8,
-     "setdiff": "264–0"
-    },
-    {
-     "placering": 4,
      "lag": "Sandvikens BTK A",
      "klubb": "Sandvikens Bordtennisklubb",
      "spelade": 7,
@@ -1418,24 +1373,35 @@
      "setdiff": "264–0"
     },
     {
-     "placering": 5,
+     "placering": 4,
      "lag": "Upplands-Ekeby IF B",
      "klubb": "Upplands-Ekeby Idrottsförening",
-     "spelade": 6,
-     "vunna": 2,
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 6,
+     "matchpoang": 8,
+     "setdiff": "264–0"
+    },
+    {
+     "placering": 5,
+     "lag": "Skyttorps IF A",
+     "klubb": "Skyttorps Idrottsförening",
+     "spelade": 7,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 8,
      "setdiff": "264–0"
     },
     {
      "placering": 6,
      "lag": "Gefle PK C",
      "klubb": "Gefle Pingisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 5,
      "setdiff": "264–0"
     },

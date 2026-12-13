@@ -4,7 +4,7 @@
   "namn": "Munkedals Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-13T18:42:59Z",
  "lag": [
   {
    "namn": "Munkedals BTK",
@@ -56,24 +56,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-12",
-   "tid": "16:00",
-   "serie_id": "417-5759-0",
-   "serie": "Superettan (herr)",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "Munkedals BTK",
-   "borta": "Söderhamns UIF: B",
-   "hemma_klubb": "Munkedals Bordtennisklubb",
-   "borta_klubb": "Söderhamns Ungdomsgårds IF",
-   "plats": "BTK Kävlinge",
-   "arrangor": "Bordtennisklubben Kävlinge",
-   "arrangorer": [
-    "Bordtennisklubben Kävlinge"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1116/2/7/7"
-  },
   {
    "datum": "2026-12-13",
    "tid": "10:00",
@@ -1104,7 +1086,7 @@
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1116/2/7/7",
    "hemma_poang": 1,
-   "borta_poang": 1
+   "borta_poang": 2
   },
   {
    "datum": "2026-12-12",
@@ -1165,6 +1147,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1157/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "16:00",
+   "serie_id": "417-5759-0",
+   "serie": "Superettan (herr)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "Munkedals BTK",
+   "borta": "Söderhamns UIF: B",
+   "hemma_klubb": "Munkedals Bordtennisklubb",
+   "borta_klubb": "Söderhamns Ungdomsgårds IF",
+   "plats": "BTK Kävlinge",
+   "arrangor": "Bordtennisklubben Kävlinge",
+   "arrangorer": [
+    "Bordtennisklubben Kävlinge"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1116/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 3
   }
  ],
  "arrangerar": [
@@ -1354,6 +1356,39 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "BTK Kävlinge",
+     "klubb": "Bordtennisklubben Kävlinge",
+     "spelade": 8,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 18,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "Falkenbergs BTK",
+     "klubb": "Falkenbergs Bordtennisklubb",
+     "spelade": 8,
+     "vunna": 6,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 18,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Lyckeby BTK",
+     "klubb": "Lyckeby Bordtennisklubb",
+     "spelade": 8,
+     "vunna": 6,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 17,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Västers BTK",
      "klubb": "Västers Bordtennisklubb",
      "spelade": 8,
@@ -1364,79 +1399,46 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
-     "lag": "BTK Kävlinge",
-     "klubb": "Bordtennisklubben Kävlinge",
-     "spelade": 7,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 15,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Falkenbergs BTK",
-     "klubb": "Falkenbergs Bordtennisklubb",
-     "spelade": 7,
-     "vunna": 5,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 15,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Lyckeby BTK",
-     "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 7,
-     "vunna": 5,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 14,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 5,
      "lag": "Nerikes Kils SK",
      "klubb": "Nerikes Kils Sportklubb",
-     "spelade": 7,
+     "spelade": 8,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
-     "lag": "Munkedals BTK",
-     "klubb": "Munkedals Bordtennisklubb",
-     "spelade": 7,
+     "lag": "Söderhamns UIF: B",
+     "klubb": "Söderhamns Ungdomsgårds IF",
+     "spelade": 8,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 9,
+     "forlorade": 5,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Söderhamns UIF: B",
-     "klubb": "Söderhamns Ungdomsgårds IF",
-     "spelade": 6,
-     "vunna": 2,
+     "lag": "Munkedals BTK",
+     "klubb": "Munkedals Bordtennisklubb",
+     "spelade": 8,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 7,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 8,
      "lag": "Ängby SK",
      "klubb": "Ängby Sportklubb",
-     "spelade": 7,
+     "spelade": 8,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 5,
      "setdiff": "0–0"
     },

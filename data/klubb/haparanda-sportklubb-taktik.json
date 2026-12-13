@@ -4,7 +4,7 @@
   "namn": "Haparanda Sportklubb Taktik"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-13T18:42:59Z",
  "lag": [
   {
    "namn": "Haparanda SKT",
@@ -16,24 +16,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "11:00",
-   "serie_id": "417-5815-0",
-   "serie": "Div 1 N Herr",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 10",
-   "hemma": "Haparanda SKT",
-   "borta": "IK Sirius BTK",
-   "hemma_klubb": "Haparanda Sportklubb Taktik",
-   "borta_klubb": "IK Sirius Bordtennisklubb",
-   "plats": "A-hallen",
-   "arrangor": "IK Sirius Bordtennisklubb",
-   "arrangorer": [
-    "IK Sirius Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1145/2/7/7"
-  },
   {
    "datum": "2027-02-13",
    "tid": "11:00",
@@ -265,6 +247,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-13",
+   "tid": "11:00",
+   "serie_id": "417-5815-0",
+   "serie": "Div 1 N Herr",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 10",
+   "hemma": "Haparanda SKT",
+   "borta": "IK Sirius BTK",
+   "hemma_klubb": "Haparanda Sportklubb Taktik",
+   "borta_klubb": "IK Sirius Bordtennisklubb",
+   "plats": "A-hallen",
+   "arrangor": "IK Sirius Bordtennisklubb",
+   "arrangorer": [
+    "IK Sirius Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1145/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-03-13",
    "tid": "15:00",
    "serie_id": "417-5815-0",
@@ -309,26 +311,15 @@
      "placering": 2,
      "lag": "IK Sirius BTK",
      "klubb": "IK Sirius Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "264–0"
     },
     {
      "placering": 3,
-     "lag": "Haparanda SKT",
-     "klubb": "Haparanda Sportklubb Taktik",
-     "spelade": 4,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 5,
-     "setdiff": "264–0"
-    },
-    {
-     "placering": 4,
      "lag": "Söderhamns UIF: C",
      "klubb": "Söderhamns Ungdomsgårds IF",
      "spelade": 4,
@@ -336,6 +327,17 @@
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 6,
+     "setdiff": "264–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Haparanda SKT",
+     "klubb": "Haparanda Sportklubb Taktik",
+     "spelade": 5,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 5,
      "setdiff": "264–0"
     },
     {

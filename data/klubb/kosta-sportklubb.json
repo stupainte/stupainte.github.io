@@ -4,7 +4,7 @@
   "namn": "Kosta Sportklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-13T18:42:59Z",
  "lag": [
   {
    "namn": "Kosta SK",
@@ -17,7 +17,15 @@
   {
    "namn": "Kosta SK",
    "serie": {
-    "namn": "Pingisligan (dam)"
+    "namn": "Pingisligan (dam) (2)"
+   },
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com"
+  },
+  {
+   "namn": "Kosta SK",
+   "serie": {
+    "namn": "Pingisligan (dam) (1)"
    },
    "evenemang": "Nationellt seriespel 2026-2027",
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
@@ -64,42 +72,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "11:00",
-   "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 11",
-   "hemma": "Kosta SK",
-   "borta": "Köpings BTK Dam",
-   "hemma_klubb": "Kosta Sportklubb",
-   "borta_klubb": "Köpings BTK Dam",
-   "plats": "A-hallen",
-   "arrangor": "Halmstad Bordtennisklubb",
-   "arrangorer": [
-    "Halmstad Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
-   "serie_id": "372-6735-0",
-   "serie": "Div 6 Syd/ÖSTRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Kosta SK D",
-   "borta": "Lyckeby BTK F",
-   "hemma_klubb": "Kosta Sportklubb",
-   "borta_klubb": "Lyckeby Bordtennisklubb",
-   "plats": "Kosta BT.hall",
-   "arrangor": "Kosta Sportklubb",
-   "arrangorer": [
-    "Kosta Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1181/2/7/7"
-  },
   {
    "datum": "2026-12-15",
    "tid": "18:00",
@@ -661,6 +633,78 @@
  ],
  "resultat": [
   {
+   "datum": "",
+   "tid": "",
+   "serie_id": "417-11552-0",
+   "serie": "Pingisligan (dam) (2)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 1",
+   "hemma": "Kosta SK",
+   "borta": "Halmstad BTK",
+   "hemma_klubb": "Kosta Sportklubb",
+   "borta_klubb": "Halmstad Bordtennisklubb",
+   "plats": null,
+   "arrangor": null,
+   "arrangorer": [],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "417-11552-0",
+   "serie": "Pingisligan (dam) (2)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 1",
+   "hemma": "Eslövs AI BTK: A1",
+   "borta": "Kosta SK",
+   "hemma_klubb": "Eslövs AI Bordtennisklubb",
+   "borta_klubb": "Kosta Sportklubb",
+   "plats": null,
+   "arrangor": null,
+   "arrangorer": [],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "417-11552-0",
+   "serie": "Pingisligan (dam) (2)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 5",
+   "hemma": "Kosta SK",
+   "borta": "Köpings BTK Dam",
+   "hemma_klubb": "Kosta Sportklubb",
+   "borta_klubb": "Köpings BTK Dam",
+   "plats": null,
+   "arrangor": null,
+   "arrangorer": [],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "417-11552-0",
+   "serie": "Pingisligan (dam) (2)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 6",
+   "hemma": "Spårvägens BTK",
+   "borta": "Kosta SK",
+   "hemma_klubb": "Spårvägens Bordtennisklubb",
+   "borta_klubb": "Kosta Sportklubb",
+   "plats": null,
+   "arrangor": null,
+   "arrangorer": [],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2026-04-06",
    "tid": "18:30",
    "serie_id": "302-3872-0",
@@ -804,7 +848,7 @@
    "datum": "2026-09-19",
    "tid": "15:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 1",
    "hemma": "Kosta SK",
@@ -864,7 +908,7 @@
    "datum": "2026-09-20",
    "tid": "11:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 2",
    "hemma": "Kosta SK",
@@ -1124,7 +1168,7 @@
    "datum": "2026-10-20",
    "tid": "18:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 3",
    "hemma": "Kosta SK",
@@ -1144,7 +1188,7 @@
    "datum": "2026-10-24",
    "tid": "11:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 4",
    "hemma": "Eslövs AI BTK: A2",
@@ -1164,7 +1208,7 @@
    "datum": "2026-10-24",
    "tid": "15:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 5",
    "hemma": "Eslövs AI BTK: A1",
@@ -1244,7 +1288,7 @@
    "datum": "2026-11-14",
    "tid": "11:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 6",
    "hemma": "Kosta SK",
@@ -1284,7 +1328,7 @@
    "datum": "2026-11-14",
    "tid": "15:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 7",
    "hemma": "Västers BTK",
@@ -1484,7 +1528,7 @@
    "datum": "2026-12-12",
    "tid": "11:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 9",
    "hemma": "Spårvägens BTK",
@@ -1544,7 +1588,7 @@
    "datum": "2026-12-12",
    "tid": "15:00",
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "omgang": "Round 10",
    "hemma": "Ängby SK",
@@ -1557,6 +1601,46 @@
     "Halmstad Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "11:00",
+   "serie_id": "417-5724-0",
+   "serie": "Pingisligan (dam) (1)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 11",
+   "hemma": "Kosta SK",
+   "borta": "Köpings BTK Dam",
+   "hemma_klubb": "Kosta Sportklubb",
+   "borta_klubb": "Köpings BTK Dam",
+   "plats": "A-hallen",
+   "arrangor": "Halmstad Bordtennisklubb",
+   "arrangorer": [
+    "Halmstad Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "13:00",
+   "serie_id": "372-6735-0",
+   "serie": "Div 6 Syd/ÖSTRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Kosta SK D",
+   "borta": "Lyckeby BTK F",
+   "hemma_klubb": "Kosta Sportklubb",
+   "borta_klubb": "Lyckeby Bordtennisklubb",
+   "plats": "Kosta BT.hall",
+   "arrangor": "Kosta Sportklubb",
+   "arrangorer": [
+    "Kosta Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1181/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
   },
@@ -1603,178 +1687,6 @@
  ],
  "arrangerar": [
   {
-   "datum": "2026-12-12",
-   "platser": [
-    "A-hallen"
-   ],
-   "serier": [
-    "Div 2 SSN"
-   ],
-   "antal": 8,
-   "matcher": [
-    {
-     "datum": "2026-12-12",
-     "tid": "11:00",
-     "serie_id": "417-5760-0",
-     "serie": "Div 2 SSN",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 7",
-     "hemma": "Kosta SK: B",
-     "borta": "Carlshamns BTK",
-     "hemma_klubb": "Kosta Sportklubb",
-     "borta_klubb": "Carlshamns Bordtennisklubb",
-     "plats": "A-hallen",
-     "arrangor": "Kosta Sportklubb",
-     "arrangorer": [
-      "Kosta Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1159/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-12",
-     "tid": "11:00",
-     "serie_id": "417-5760-0",
-     "serie": "Div 2 SSN",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 7",
-     "hemma": "KFUM Jönköping IA",
-     "borta": "Jämjö BTK",
-     "hemma_klubb": "KFUM Jönköping",
-     "borta_klubb": "Jämjö Bordtennisklubb",
-     "plats": "A-hallen",
-     "arrangor": "Kosta Sportklubb",
-     "arrangorer": [
-      "Kosta Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1159/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-12",
-     "tid": "11:00",
-     "serie_id": "417-5760-0",
-     "serie": "Div 2 SSN",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 7",
-     "hemma": "Lyckeby BTK: B",
-     "borta": "Huskvarna Södra IS",
-     "hemma_klubb": "Lyckeby Bordtennisklubb",
-     "borta_klubb": "Huskvarna Södra Idrottssällskap",
-     "plats": "A-hallen",
-     "arrangor": "Kosta Sportklubb",
-     "arrangorer": [
-      "Kosta Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1159/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-12",
-     "tid": "11:00",
-     "serie_id": "417-5760-0",
-     "serie": "Div 2 SSN",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 7",
-     "hemma": "Lessebo BTK",
-     "borta": "SK Frigg",
-     "hemma_klubb": "Lessebo Bordtennisklubb",
-     "borta_klubb": "Sportklubben Frigg",
-     "plats": "A-hallen",
-     "arrangor": "Kosta Sportklubb",
-     "arrangorer": [
-      "Kosta Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1159/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-12",
-     "tid": "15:00",
-     "serie_id": "417-5760-0",
-     "serie": "Div 2 SSN",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 8",
-     "hemma": "KFUM Jönköping IA",
-     "borta": "Kosta SK: B",
-     "hemma_klubb": "KFUM Jönköping",
-     "borta_klubb": "Kosta Sportklubb",
-     "plats": "A-hallen",
-     "arrangor": "Kosta Sportklubb",
-     "arrangorer": [
-      "Kosta Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1159/2/7/7",
-     "hemma_poang": 1,
-     "borta_poang": 1
-    },
-    {
-     "datum": "2026-12-12",
-     "tid": "15:00",
-     "serie_id": "417-5760-0",
-     "serie": "Div 2 SSN",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 8",
-     "hemma": "Carlshamns BTK",
-     "borta": "Jämjö BTK",
-     "hemma_klubb": "Carlshamns Bordtennisklubb",
-     "borta_klubb": "Jämjö Bordtennisklubb",
-     "plats": "A-hallen",
-     "arrangor": "Kosta Sportklubb",
-     "arrangorer": [
-      "Kosta Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1159/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-12",
-     "tid": "15:00",
-     "serie_id": "417-5760-0",
-     "serie": "Div 2 SSN",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 8",
-     "hemma": "Lessebo BTK",
-     "borta": "Huskvarna Södra IS",
-     "hemma_klubb": "Lessebo Bordtennisklubb",
-     "borta_klubb": "Huskvarna Södra Idrottssällskap",
-     "plats": "A-hallen",
-     "arrangor": "Kosta Sportklubb",
-     "arrangorer": [
-      "Kosta Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1159/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-12",
-     "tid": "15:00",
-     "serie_id": "417-5760-0",
-     "serie": "Div 2 SSN",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 8",
-     "hemma": "Lyckeby BTK: B",
-     "borta": "SK Frigg",
-     "hemma_klubb": "Lyckeby Bordtennisklubb",
-     "borta_klubb": "Sportklubben Frigg",
-     "plats": "A-hallen",
-     "arrangor": "Kosta Sportklubb",
-     "arrangorer": [
-      "Kosta Sportklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1159/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    }
-   ]
-  },
-  {
    "datum": "2026-12-13",
    "platser": [
     "Kosta BT.hall"
@@ -1800,7 +1712,9 @@
      "arrangorer": [
       "Kosta Sportklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1181/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1181/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   },
@@ -2646,7 +2560,7 @@
   },
   {
    "serie_id": "417-5724-0",
-   "serie": "Pingisligan (dam)",
+   "serie": "Pingisligan (dam) (1)",
    "evenemang": "Nationellt seriespel 2026-2027",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
    "startad": true,
@@ -2655,43 +2569,43 @@
      "placering": 1,
      "lag": "Eslövs AI BTK: A1",
      "klubb": "Eslövs AI Bordtennisklubb",
-     "spelade": 9,
-     "vunna": 9,
+     "spelade": 10,
+     "vunna": 10,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 18,
+     "matchpoang": 20,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Kosta SK",
      "klubb": "Kosta Sportklubb",
-     "spelade": 9,
+     "spelade": 10,
      "vunna": 7,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 15,
+     "forlorade": 3,
+     "matchpoang": 16,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Köpings BTK Dam",
      "klubb": "Köpings BTK Dam",
-     "spelade": 9,
+     "spelade": 10,
      "vunna": 7,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 14,
+     "forlorade": 3,
+     "matchpoang": 15,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
      "lag": "Spårvägens BTK",
      "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 9,
+     "spelade": 10,
      "vunna": 7,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 14,
      "setdiff": "0–0"
     },
@@ -2699,48 +2613,59 @@
      "placering": 5,
      "lag": "Halmstad BTK",
      "klubb": "Halmstad Bordtennisklubb",
-     "spelade": 9,
+     "spelade": 10,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 11,
+     "forlorade": 5,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
      "lag": "Västers BTK",
      "klubb": "Västers Bordtennisklubb",
-     "spelade": 9,
+     "spelade": 10,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
-     "lag": "Ängby SK",
-     "klubb": "Ängby Sportklubb",
-     "spelade": 9,
-     "vunna": 2,
+     "lag": "Våxtorps BOIS",
+     "klubb": "Våxtorps Boll O IS",
+     "spelade": 10,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 7,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 8,
-     "lag": "Våxtorps BOIS",
-     "klubb": "Våxtorps Boll O IS",
-     "spelade": 9,
+     "lag": "Ängby SK",
+     "klubb": "Ängby Sportklubb",
+     "spelade": 10,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 7,
-     "matchpoang": 6,
+     "forlorade": 8,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 9,
+     "lag": "Sjömarkens BTK",
+     "klubb": "Sjömarkens Bordtennisklubb",
+     "spelade": 10,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 8,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 10,
      "lag": "Eslövs AI BTK: A2",
      "klubb": "Eslövs AI Bordtennisklubb",
      "spelade": 10,
@@ -2751,25 +2676,89 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 10,
-     "lag": "Sjömarkens BTK",
-     "klubb": "Sjömarkens Bordtennisklubb",
-     "spelade": 9,
+     "placering": 11,
+     "lag": "Tibble-Kungsängen BTK",
+     "klubb": "Tibble-Kungsängen Bordtennisklubb",
+     "spelade": 10,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 10,
+     "matchpoang": 1,
+     "setdiff": "0–0"
+    }
+   ]
+  },
+  {
+   "serie_id": "417-11552-0",
+   "serie": "Pingisligan (dam) (2)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
+   "startad": true,
+   "rader": [
+    {
+     "placering": 1,
+     "lag": "Eslövs AI BTK: A1",
+     "klubb": "Eslövs AI Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 10,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "Kosta SK",
+     "klubb": "Kosta Sportklubb",
+     "spelade": 4,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 8,
+     "forlorade": 3,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Spårvägens BTK",
+     "klubb": "Spårvägens Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Köpings BTK Dam",
+     "klubb": "Köpings BTK Dam",
+     "spelade": 4,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 3,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
-     "placering": 11,
-     "lag": "Tibble-Kungsängen BTK",
-     "klubb": "Tibble-Kungsängen Bordtennisklubb",
-     "spelade": 9,
+     "placering": 5,
+     "lag": "Halmstad BTK",
+     "klubb": "Halmstad Bordtennisklubb",
+     "spelade": 4,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 3,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Västers BTK",
+     "klubb": "Västers Bordtennisklubb",
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 9,
-     "matchpoang": 1,
+     "forlorade": 2,
+     "matchpoang": 0,
      "setdiff": "0–0"
     }
    ]
@@ -2924,11 +2913,11 @@
      "placering": 1,
      "lag": "Lessebo BTK B",
      "klubb": "Lessebo Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "0–0"
     },
     {
@@ -2979,10 +2968,10 @@
      "placering": 6,
      "lag": "Dänningelanda BTK D",
      "klubb": "Dänningelanda Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -3021,11 +3010,11 @@
      "placering": 1,
      "lag": "Lyckeby BTK F",
      "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "528–0"
     },
     {
@@ -3043,10 +3032,10 @@
      "placering": 3,
      "lag": "Nävragöls BK B",
      "klubb": "Nävragöls Bollklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 8,
      "setdiff": "528–0"
     },
@@ -3054,10 +3043,10 @@
      "placering": 4,
      "lag": "Kosta SK D",
      "klubb": "Kosta Sportklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 8,
      "setdiff": "528–0"
     },
@@ -3076,11 +3065,11 @@
      "placering": 6,
      "lag": "Lyckeby BTK I",
      "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "528–0"
     },
     {
