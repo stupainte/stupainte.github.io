@@ -4,7 +4,7 @@
   "namn": "Nynäshamns Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "NBTK Juniorer",
@@ -72,42 +72,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "16:30",
-   "serie_id": "464-7937-0",
-   "serie": "Div 7 Södra A",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Nynäshamns BTK B2",
-   "borta": "Huddinge BTK C2",
-   "hemma_klubb": "Nynäshamns Bordtennisklubb",
-   "borta_klubb": "Huddinge Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Nynäshamns Bordtennisklubb",
-   "arrangorer": [
-    "Nynäshamns Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "18:00",
-   "serie_id": "464-7930-0",
-   "serie": "Div 6 Södra B",
-   "evenemang": "Stockholms BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Boo RK E1",
-   "borta": "Nynäshamns BTK",
-   "hemma_klubb": "Boo Racketklubb",
-   "borta_klubb": "Nynäshamns Bordtennisklubb",
-   "plats": "Arrangörs hall",
-   "arrangor": "Boo Racketklubb",
-   "arrangorer": [
-    "Boo Racketklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7"
-  },
   {
    "datum": "2027-01-15",
    "tid": "19:00",
@@ -1317,39 +1281,49 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "16:30",
+   "serie_id": "464-7937-0",
+   "serie": "Div 7 Södra A",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Nynäshamns BTK B2",
+   "borta": "Huddinge BTK C2",
+   "hemma_klubb": "Nynäshamns Bordtennisklubb",
+   "borta_klubb": "Huddinge Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Nynäshamns Bordtennisklubb",
+   "arrangorer": [
+    "Nynäshamns Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "18:00",
+   "serie_id": "464-7930-0",
+   "serie": "Div 6 Södra B",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Boo RK E1",
+   "borta": "Nynäshamns BTK",
+   "hemma_klubb": "Boo Racketklubb",
+   "borta_klubb": "Nynäshamns Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Boo Racketklubb",
+   "arrangorer": [
+    "Boo Racketklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1588/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-13",
-   "platser": [
-    "Arrangörs hall"
-   ],
-   "serier": [
-    "Div 7 Södra A"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-13",
-     "tid": "16:30",
-     "serie_id": "464-7937-0",
-     "serie": "Div 7 Södra A",
-     "evenemang": "Stockholms BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Nynäshamns BTK B2",
-     "borta": "Huddinge BTK C2",
-     "hemma_klubb": "Nynäshamns Bordtennisklubb",
-     "borta_klubb": "Huddinge Bordtennisklubb",
-     "plats": "Arrangörs hall",
-     "arrangor": "Nynäshamns Bordtennisklubb",
-     "arrangorer": [
-      "Nynäshamns Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1593/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-17",
    "platser": [
@@ -1663,10 +1637,10 @@
      "placering": 4,
      "lag": "Nynäshamns BTK",
      "klubb": "Nynäshamns Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 8,
      "setdiff": "0–0"
     },
@@ -1683,6 +1657,17 @@
     },
     {
      "placering": 6,
+     "lag": "Boo RK E1",
+     "klubb": "Boo Racketklubb",
+     "spelade": 7,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
      "lag": "Spårvägens BTK H1",
      "klubb": "Spårvägens Bordtennisklubb",
      "spelade": 7,
@@ -1690,17 +1675,6 @@
      "oavgjorda": 0,
      "forlorade": 6,
      "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
-     "lag": "Boo RK E1",
-     "klubb": "Boo Racketklubb",
-     "spelade": 6,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -1738,44 +1712,44 @@
      "placering": 2,
      "lag": "Ingarö IF C1",
      "klubb": "Ingarö Idrottsförening",
-     "spelade": 5,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 9,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Jarlabergs BTK B2",
-     "klubb": "Jarlabergs Bordtennisklubb",
      "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 8,
+     "matchpoang": 10,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Huddinge BTK C2",
+     "klubb": "Huddinge Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "Huddinge BTK C2",
-     "klubb": "Huddinge Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
+     "lag": "Jarlabergs BTK B2",
+     "klubb": "Jarlabergs Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 7,
+     "forlorade": 3,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
      "lag": "Boo RK F",
      "klubb": "Boo Racketklubb",
-     "spelade": 6,
-     "vunna": 2,
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 6,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
@@ -1793,10 +1767,10 @@
      "placering": 7,
      "lag": "Djurgårdens IF BTF C4",
      "klubb": "Djurgårdens IF BTF",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "264–0"
     },
@@ -1804,10 +1778,10 @@
      "placering": 8,
      "lag": "Nynäshamns BTK B2",
      "klubb": "Nynäshamns Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 0,
      "setdiff": "0–264"
     }

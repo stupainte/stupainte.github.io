@@ -4,7 +4,7 @@
   "namn": "Börje Sportklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "Börje SK A",
@@ -24,42 +24,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "10:00",
-   "serie_id": "435-6090-0",
-   "serie": "Division 4B",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Uppsala Life IF A",
-   "borta": "Börje SK A",
-   "hemma_klubb": "Uppsala Life Idrottsförening",
-   "borta_klubb": "Börje Sportklubb",
-   "plats": "Tärnsjö",
-   "arrangor": "Tärnsjö Bordtennisklubb",
-   "arrangorer": [
-    "Tärnsjö Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1187/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "14:00",
-   "serie_id": "435-6090-0",
-   "serie": "Division 4B",
-   "evenemang": "Nordöstra Svealands BTF 26/27",
-   "omgang": "Round 8",
-   "hemma": "Sunnersta AIF B",
-   "borta": "Börje SK A",
-   "hemma_klubb": "Sunnersta Allmänna IF",
-   "borta_klubb": "Börje Sportklubb",
-   "plats": "Tärnsjö",
-   "arrangor": "Tärnsjö Bordtennisklubb",
-   "arrangorer": [
-    "Tärnsjö Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1187/2/7/7"
-  },
   {
    "datum": "2027-01-17",
    "tid": "10:00",
@@ -517,6 +481,86 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1190/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "10:00",
+   "serie_id": "435-6120-0",
+   "serie": "Division 6A",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Stratos Enköping BTK E",
+   "borta": "Börje SK B",
+   "hemma_klubb": "Stratos Enköping Bordtennisklubb",
+   "borta_klubb": "Börje Sportklubb",
+   "plats": "Tärnsjö",
+   "arrangor": "Tärnsjö Bordtennisklubb",
+   "arrangorer": [
+    "Tärnsjö Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1190/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "13:00",
+   "serie_id": "435-6120-0",
+   "serie": "Division 6A",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 8",
+   "hemma": "Börje SK B",
+   "borta": "Tärnsjö BTK B",
+   "hemma_klubb": "Börje Sportklubb",
+   "borta_klubb": "Tärnsjö Bordtennisklubb",
+   "plats": "Tärnsjö",
+   "arrangor": "Tärnsjö Bordtennisklubb",
+   "arrangorer": [
+    "Tärnsjö Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1190/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "10:00",
+   "serie_id": "435-6090-0",
+   "serie": "Division 4B",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Uppsala Life IF A",
+   "borta": "Börje SK A",
+   "hemma_klubb": "Uppsala Life Idrottsförening",
+   "borta_klubb": "Börje Sportklubb",
+   "plats": "Tärnsjö",
+   "arrangor": "Tärnsjö Bordtennisklubb",
+   "arrangorer": [
+    "Tärnsjö Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1187/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "14:00",
+   "serie_id": "435-6090-0",
+   "serie": "Division 4B",
+   "evenemang": "Nordöstra Svealands BTF 26/27",
+   "omgang": "Round 8",
+   "hemma": "Sunnersta AIF B",
+   "borta": "Börje SK A",
+   "hemma_klubb": "Sunnersta Allmänna IF",
+   "borta_klubb": "Börje Sportklubb",
+   "plats": "Tärnsjö",
+   "arrangor": "Tärnsjö Bordtennisklubb",
+   "arrangorer": [
+    "Tärnsjö Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/435/1187/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [],
@@ -543,11 +587,11 @@
      "placering": 2,
      "lag": "Uppsala Life IF A",
      "klubb": "Uppsala Life Idrottsförening",
-     "spelade": 6,
-     "vunna": 5,
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
@@ -563,6 +607,17 @@
     },
     {
      "placering": 4,
+     "lag": "Sunnersta AIF B",
+     "klubb": "Sunnersta Allmänna IF",
+     "spelade": 7,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 6,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Stratos Enköping BTK C",
      "klubb": "Stratos Enköping Bordtennisklubb",
      "spelade": 7,
@@ -573,7 +628,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
+     "placering": 6,
      "lag": "Vassunda IF B",
      "klubb": "Vassunda Idrottsförening",
      "spelade": 7,
@@ -584,24 +639,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 6,
-     "lag": "Sunnersta AIF B",
-     "klubb": "Sunnersta Allmänna IF",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 7,
      "lag": "Börje SK A",
      "klubb": "Börje Sportklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -609,10 +653,10 @@
      "placering": 8,
      "lag": "Tärnsjö BTK A",
      "klubb": "Tärnsjö Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -629,32 +673,32 @@
      "placering": 1,
      "lag": "Tärnsjö BTK B",
      "klubb": "Tärnsjö Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 5,
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 11,
+     "matchpoang": 13,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "Vassunda IF C1",
      "klubb": "Vassunda Idrottsförening",
-     "spelade": 6,
-     "vunna": 5,
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Stratos Enköping BTK E",
      "klubb": "Stratos Enköping Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 9,
      "setdiff": "0–0"
     },
@@ -662,43 +706,43 @@
      "placering": 4,
      "lag": "Börje SK B",
      "klubb": "Börje Sportklubb",
-     "spelade": 6,
-     "vunna": 4,
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Heby AIF C1",
-     "klubb": "Heby Allmänna Idrottsförening",
-     "spelade": 6,
+     "lag": "IK Sirius BTK F1",
+     "klubb": "IK Sirius Bordtennisklubb",
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 4,
+     "forlorade": 5,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
-     "lag": "IK Sirius BTK F1",
-     "klubb": "IK Sirius Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 1,
+     "lag": "Heby AIF C1",
+     "klubb": "Heby Allmänna Idrottsförening",
+     "spelade": 7,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 3,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
      "lag": "Heby AIF C2",
      "klubb": "Heby Allmänna Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -706,10 +750,10 @@
      "placering": 8,
      "lag": "Skyttorps IF B",
      "klubb": "Skyttorps Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 1,
      "setdiff": "0–0"
     }

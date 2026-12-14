@@ -4,7 +4,7 @@
   "namn": "Sävsjö Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "Sävsjö BTK A",
@@ -24,24 +24,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "13:00",
-   "serie_id": "372-6633-0",
-   "serie": "DIV 4 NORRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Sävsjö BTK A",
-   "borta": "KFUM Jönköping IA D",
-   "hemma_klubb": "Sävsjö Bordtennisklubb",
-   "borta_klubb": "KFUM Jönköping",
-   "plats": "Sandsjöfors Sporthall",
-   "arrangor": "Sävsjö Bordtennisklubb",
-   "arrangorer": [
-    "Sävsjö Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7"
-  },
   {
    "datum": "2027-01-17",
    "tid": "13:00",
@@ -521,57 +503,6 @@
  ],
  "arrangerar": [
   {
-   "datum": "2026-12-13",
-   "platser": [
-    "Sandsjöfors Sporthall"
-   ],
-   "serier": [
-    "DIV 4 NORRA",
-    "DIV 5 NORRA"
-   ],
-   "antal": 2,
-   "matcher": [
-    {
-     "datum": "2026-12-13",
-     "tid": "13:00",
-     "serie_id": "372-6633-0",
-     "serie": "DIV 4 NORRA",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Sävsjö BTK A",
-     "borta": "KFUM Jönköping IA D",
-     "hemma_klubb": "Sävsjö Bordtennisklubb",
-     "borta_klubb": "KFUM Jönköping",
-     "plats": "Sandsjöfors Sporthall",
-     "arrangor": "Sävsjö Bordtennisklubb",
-     "arrangorer": [
-      "Sävsjö Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7"
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "13:00",
-     "serie_id": "372-6739-0",
-     "serie": "DIV 5 NORRA",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Sävsjö BTK B",
-     "borta": "Ölmstad IF A",
-     "hemma_klubb": "Sävsjö Bordtennisklubb",
-     "borta_klubb": "Ölmstad Idrottsällskap",
-     "plats": "Sandsjöfors Sporthall",
-     "arrangor": "Sävsjö Bordtennisklubb",
-     "arrangorer": [
-      "Sävsjö Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1178/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    }
-   ]
-  },
-  {
    "datum": "2027-01-17",
    "platser": [
     "Sandsjöfors Sporthall"
@@ -900,6 +831,17 @@
     },
     {
      "placering": 3,
+     "lag": "Tranås BTK B",
+     "klubb": "Tranås Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "KFUM Jönköping IAS E",
      "klubb": "KFUM Jönköping",
      "spelade": 6,
@@ -910,24 +852,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
-     "lag": "Tranås BTK B",
-     "klubb": "Tranås Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 5,
      "lag": "BTK Final C",
      "klubb": "Bordtennisklubben Final",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 4,
      "setdiff": "0–0"
     },

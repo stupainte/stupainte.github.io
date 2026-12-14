@@ -4,7 +4,7 @@
   "namn": "Trelleborgs Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "Trelleborgs BTK",
@@ -112,24 +112,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "15:00",
-   "serie_id": "417-5747-0",
-   "serie": "Div 1 S Herr",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "BTK Frej",
-   "borta": "Trelleborgs BTK",
-   "hemma_klubb": "Bordtennisklubben Frej",
-   "borta_klubb": "Trelleborgs Bordtennisklubb",
-   "plats": "A-hallen",
-   "arrangor": "Halmstad Bordtennisklubb",
-   "arrangorer": [
-    "Halmstad Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1148/2/7/7"
-  },
   {
    "datum": "2026-12-14",
    "tid": "19:00",
@@ -2670,41 +2652,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1482/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "15:00",
+   "serie_id": "417-5747-0",
+   "serie": "Div 1 S Herr",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "BTK Frej",
+   "borta": "Trelleborgs BTK",
+   "hemma_klubb": "Bordtennisklubben Frej",
+   "borta_klubb": "Trelleborgs Bordtennisklubb",
+   "plats": "A-hallen",
+   "arrangor": "Halmstad Bordtennisklubb",
+   "arrangorer": [
+    "Halmstad Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1148/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-13",
-   "platser": [
-    "Söderslättshallen, Trelleborg"
-   ],
-   "serier": [
-    "Division 5 Södra 2"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-13",
-     "tid": "14:00",
-     "serie_id": "513-7450-0",
-     "serie": "Division 5 Södra 2",
-     "evenemang": "Skåneserier Senior herr/dam",
-     "omgang": "Round 6",
-     "hemma": "Trelleborgs BTK E",
-     "borta": "Kvarnby AK C",
-     "hemma_klubb": "Trelleborgs Bordtennisklubb",
-     "borta_klubb": "Kvarnby Atletklubb",
-     "plats": "Söderslättshallen, Trelleborg",
-     "arrangor": "Trelleborgs Bordtennisklubb",
-     "arrangorer": [
-      "Trelleborgs Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1482/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    }
-   ]
-  },
   {
    "datum": "2026-12-19",
    "platser": [
@@ -3955,8 +3925,8 @@
     },
     {
      "placering": 5,
-     "lag": "Falkenbergs BTK: B",
-     "klubb": "Falkenbergs Bordtennisklubb",
+     "lag": "Halmstad BTK: B",
+     "klubb": "Halmstad Bordtennisklubb",
      "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
@@ -3966,8 +3936,8 @@
     },
     {
      "placering": 6,
-     "lag": "Halmstad BTK: B",
-     "klubb": "Halmstad Bordtennisklubb",
+     "lag": "Falkenbergs BTK: B",
+     "klubb": "Falkenbergs Bordtennisklubb",
      "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
@@ -4601,11 +4571,11 @@
      "placering": 2,
      "lag": "IF Ale C ",
      "klubb": "Idrottsföreningen Ale",
-     "spelade": 5,
-     "vunna": 3,
+     "spelade": 6,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 7,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
@@ -4623,10 +4593,10 @@
      "placering": 4,
      "lag": "Skurups BTK C",
      "klubb": "Skurups Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 6,
      "setdiff": "0–0"
     },

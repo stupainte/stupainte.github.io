@@ -4,7 +4,7 @@
   "namn": "Alingsås Pingis Klubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "Alingsås PK",
@@ -63,6 +63,38 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
   },
   {
+   "namn": "Alingsås PK blå",
+   "serie": {
+    "namn": "Södra 2"
+   },
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com"
+  },
+  {
+   "namn": "Alingsås PK grön",
+   "serie": {
+    "namn": "Södra 1"
+   },
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com"
+  },
+  {
+   "namn": "Alingsås PK lila",
+   "serie": {
+    "namn": "Södra 1"
+   },
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com"
+  },
+  {
+   "namn": "Alingsås PK svart",
+   "serie": {
+    "namn": "Mellersta"
+   },
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com"
+  },
+  {
    "namn": "Alingsås PK: B",
    "serie": {
     "namn": "Div 3 VSSÖ"
@@ -72,42 +104,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "11:00",
-   "serie_id": "417-5758-0",
-   "serie": "Div 2 VSS",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 7",
-   "hemma": "Alingsås PK",
-   "borta": "Lekstorps IF: B",
-   "hemma_klubb": "Alingsås Pingis Klubb",
-   "borta_klubb": "Lekstorps Idrottsförening",
-   "plats": "A-hallen",
-   "arrangor": "Bordtennisklubben Warta",
-   "arrangorer": [
-    "Bordtennisklubben Warta"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1158/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "15:00",
-   "serie_id": "417-5758-0",
-   "serie": "Div 2 VSS",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "Alingsås PK",
-   "borta": "Borgstena IF",
-   "hemma_klubb": "Alingsås Pingis Klubb",
-   "borta_klubb": "Borgstena IF",
-   "plats": "A-hallen",
-   "arrangor": "Bordtennisklubben Warta",
-   "arrangorer": [
-    "Bordtennisklubben Warta"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1158/2/7/7"
-  },
   {
    "datum": "2027-01-04",
    "tid": "19:00",
@@ -200,6 +196,60 @@
   },
   {
    "datum": "2027-01-17",
+   "tid": "10:00",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 1",
+   "hemma": "Alingsås PK lila",
+   "borta": "Alingsås PK grön",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
+   "tid": "10:00",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 1",
+   "hemma": "Alingsås PK lila",
+   "borta": "Alingsås PK grön",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
+   "tid": "10:00",
+   "serie_id": "367-11566-0",
+   "serie": "Södra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 1",
+   "hemma": "Alingsås PK blå",
+   "borta": "Ulricehamns IF blå",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Ulricehamns Idrottsförening",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2124/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
    "tid": "11:00",
    "serie_id": "417-5758-0",
    "serie": "Div 2 VSS",
@@ -233,6 +283,114 @@
     "Askims Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1170/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
+   "tid": "11:30",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 2",
+   "hemma": "Alingsås PK grön",
+   "borta": "Byttorps IF",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Byttorps Idrottsförening",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
+   "tid": "11:30",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 2",
+   "hemma": "Alingsås PK lila",
+   "borta": "Ulricehamns IF röd",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Ulricehamns Idrottsförening",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
+   "tid": "11:30",
+   "serie_id": "367-11566-0",
+   "serie": "Södra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 2",
+   "hemma": "Mariedals IK gul",
+   "borta": "Alingsås PK blå",
+   "hemma_klubb": "Mariedals Idrottsklubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2124/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
+   "tid": "13:30",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 3",
+   "hemma": "Ulricehamns IF röd",
+   "borta": "Alingsås PK grön",
+   "hemma_klubb": "Ulricehamns Idrottsförening",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
+   "tid": "13:30",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 3",
+   "hemma": "Mariedals IK grön",
+   "borta": "Alingsås PK lila",
+   "hemma_klubb": "Mariedals Idrottsklubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
+   "tid": "13:30",
+   "serie_id": "367-11566-0",
+   "serie": "Södra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 3",
+   "hemma": "Alingsås PK blå",
+   "borta": "Sjömarkens BTK",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Sjömarkens Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Mariedals Idrottsklubb",
+   "arrangorer": [
+    "Mariedals Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2124/2/7/7"
   },
   {
    "datum": "2027-01-17",
@@ -380,6 +538,24 @@
   },
   {
    "datum": "2027-02-14",
+   "tid": "10:00",
+   "serie_id": "367-11576-0",
+   "serie": "Mellersta",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 1",
+   "hemma": "Alingsås PK svart",
+   "borta": "Vedums AIS",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Vedums Allmänna IS",
+   "plats": "-",
+   "arrangor": "Alingsås Pingis Klubb",
+   "arrangorer": [
+    "Alingsås Pingis Klubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+  },
+  {
+   "datum": "2027-02-14",
    "tid": "11:00",
    "serie_id": "417-5758-0",
    "serie": "Div 2 VSS",
@@ -413,6 +589,24 @@
     "Backa Bordtennis Klubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1170/2/7/7"
+  },
+  {
+   "datum": "2027-02-14",
+   "tid": "11:30",
+   "serie_id": "367-11576-0",
+   "serie": "Mellersta",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 2",
+   "hemma": "Trollhättans BTK röd",
+   "borta": "Alingsås PK svart",
+   "hemma_klubb": "Trollhättans Bordtennisklubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Alingsås Pingis Klubb",
+   "arrangorer": [
+    "Alingsås Pingis Klubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
   },
   {
    "datum": "2027-02-14",
@@ -560,6 +754,78 @@
   },
   {
    "datum": "2027-03-14",
+   "tid": "10:00",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 4",
+   "hemma": "Alingsås PK grön",
+   "borta": "Ulricehamns IF svart",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Ulricehamns Idrottsförening",
+   "plats": "-",
+   "arrangor": "Alingsås Pingis Klubb",
+   "arrangorer": [
+    "Alingsås Pingis Klubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-03-14",
+   "tid": "10:00",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 4",
+   "hemma": "Alingsås PK lila",
+   "borta": "Byttorps IF",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Byttorps Idrottsförening",
+   "plats": "-",
+   "arrangor": "Alingsås Pingis Klubb",
+   "arrangorer": [
+    "Alingsås Pingis Klubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-03-14",
+   "tid": "10:00",
+   "serie_id": "367-11566-0",
+   "serie": "Södra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 4",
+   "hemma": "Mariedals IK röd",
+   "borta": "Alingsås PK blå",
+   "hemma_klubb": "Mariedals Idrottsklubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Sjömarkens Bordtennisklubb",
+   "arrangorer": [
+    "Sjömarkens Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2124/2/7/7"
+  },
+  {
+   "datum": "2027-03-14",
+   "tid": "10:00",
+   "serie_id": "367-11576-0",
+   "serie": "Mellersta",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 3",
+   "hemma": "Alingsås PK svart",
+   "borta": "Trollhättans BTK blå",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Trollhättans Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Vedums Allmänna IS",
+   "arrangorer": [
+    "Vedums Allmänna IS"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+  },
+  {
+   "datum": "2027-03-14",
    "tid": "11:00",
    "serie_id": "417-5758-0",
    "serie": "Div 2 VSS",
@@ -575,6 +841,78 @@
     "Bordtennisklubben Warta"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1158/2/7/7"
+  },
+  {
+   "datum": "2027-03-14",
+   "tid": "11:30",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 5",
+   "hemma": "Mariedals IK grön",
+   "borta": "Alingsås PK grön",
+   "hemma_klubb": "Mariedals Idrottsklubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Alingsås Pingis Klubb",
+   "arrangorer": [
+    "Alingsås Pingis Klubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-03-14",
+   "tid": "11:30",
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 5",
+   "hemma": "Ulricehamns IF svart",
+   "borta": "Alingsås PK lila",
+   "hemma_klubb": "Ulricehamns Idrottsförening",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Alingsås Pingis Klubb",
+   "arrangorer": [
+    "Alingsås Pingis Klubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+  },
+  {
+   "datum": "2027-03-14",
+   "tid": "11:30",
+   "serie_id": "367-11576-0",
+   "serie": "Mellersta",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 4",
+   "hemma": "Alingsås PK svart",
+   "borta": "Herrljunga BTK",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Herrljunga Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Vedums Allmänna IS",
+   "arrangorer": [
+    "Vedums Allmänna IS"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+  },
+  {
+   "datum": "2027-03-14",
+   "tid": "13:30",
+   "serie_id": "367-11576-0",
+   "serie": "Mellersta",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 5",
+   "hemma": "Lidan BTK grön",
+   "borta": "Alingsås PK svart",
+   "hemma_klubb": "Lidan Bordtennisklubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Vedums Allmänna IS",
+   "arrangorer": [
+    "Vedums Allmänna IS"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
   },
   {
    "datum": "2027-03-14",
@@ -1517,6 +1855,26 @@
   {
    "datum": "2026-12-13",
    "tid": "11:00",
+   "serie_id": "417-5758-0",
+   "serie": "Div 2 VSS",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 7",
+   "hemma": "Alingsås PK",
+   "borta": "Lekstorps IF: B",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Lekstorps Idrottsförening",
+   "plats": "A-hallen",
+   "arrangor": "Bordtennisklubben Warta",
+   "arrangorer": [
+    "Bordtennisklubben Warta"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1158/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "11:00",
    "serie_id": "417-5771-0",
    "serie": "Div 3 VSSÖ",
    "evenemang": "Nationellt seriespel 2026-2027",
@@ -1591,6 +1949,26 @@
     "Ulricehamns Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1514/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "15:00",
+   "serie_id": "417-5758-0",
+   "serie": "Div 2 VSS",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "Alingsås PK",
+   "borta": "Borgstena IF",
+   "hemma_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Borgstena IF",
+   "plats": "A-hallen",
+   "arrangor": "Bordtennisklubben Warta",
+   "arrangorer": [
+    "Bordtennisklubben Warta"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1158/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
   },
@@ -1676,199 +2054,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-13",
-   "platser": [
-    "-"
-   ],
-   "serier": [
-    "Höst Ungd U-Mellersta"
-   ],
-   "antal": 9,
-   "matcher": [
-    {
-     "datum": "2026-12-13",
-     "tid": "10:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 5",
-     "hemma": "Trollhättans BTK Blå",
-     "borta": "Lidan BTK Grön",
-     "hemma_klubb": "Trollhättans Bordtennisklubb",
-     "borta_klubb": "Lidan Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "10:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 5",
-     "hemma": "Lidan BTK Svart",
-     "borta": "Alingsås PK svart",
-     "hemma_klubb": "Lidan Bordtennisklubb",
-     "borta_klubb": "Ådalslidens Sportklubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "10:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 5",
-     "hemma": "Alingsås PK Ultra",
-     "borta": "Trollhättans BTK Röd",
-     "hemma_klubb": "Alingsås Pingis Klubb",
-     "borta_klubb": "Trollhättans Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "12:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 4",
-     "hemma": "Trollhättans BTK Blå",
-     "borta": "Alingsås PK Ultra",
-     "hemma_klubb": "Trollhättans Bordtennisklubb",
-     "borta_klubb": "Alingsås Pingis Klubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "12:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 4",
-     "hemma": "Trollhättans BTK Röd",
-     "borta": "Lidan BTK Svart",
-     "hemma_klubb": "Trollhättans Bordtennisklubb",
-     "borta_klubb": "Lidan Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb / Trollhättans Bordtennisklubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb",
-      "Trollhättans Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "12:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 4",
-     "hemma": "Alingsås PK svart",
-     "borta": "Lidan BTK Grön",
-     "hemma_klubb": "Ådalslidens Sportklubb",
-     "borta_klubb": "Lidan Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "15:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 3",
-     "hemma": "Alingsås PK svart",
-     "borta": "Trollhättans BTK Blå",
-     "hemma_klubb": "Ådalslidens Sportklubb",
-     "borta_klubb": "Trollhättans Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "15:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 3",
-     "hemma": "Lidan BTK Grön",
-     "borta": "Trollhättans BTK Röd",
-     "hemma_klubb": "Lidan Bordtennisklubb",
-     "borta_klubb": "Trollhättans Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-13",
-     "tid": "15:00",
-     "serie_id": "367-7710-0",
-     "serie": "Höst Ungd U-Mellersta",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 3",
-     "hemma": "Lidan BTK Svart",
-     "borta": "Alingsås PK Ultra",
-     "hemma_klubb": "Lidan Bordtennisklubb",
-     "borta_klubb": "Alingsås Pingis Klubb",
-     "plats": "-",
-     "arrangor": "Alingsås Pingis Klubb",
-     "arrangorer": [
-      "Alingsås Pingis Klubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1515/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    }
-   ]
-  },
   {
    "datum": "2027-01-06",
    "platser": [
@@ -2020,6 +2205,126 @@
    ]
   },
   {
+   "datum": "2027-02-14",
+   "platser": [
+    "-"
+   ],
+   "serier": [
+    "Mellersta"
+   ],
+   "antal": 6,
+   "matcher": [
+    {
+     "datum": "2027-02-14",
+     "tid": "10:00",
+     "serie_id": "367-11576-0",
+     "serie": "Mellersta",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 1",
+     "hemma": "Trollhättans BTK röd",
+     "borta": "Trollhättans BTK blå",
+     "hemma_klubb": "Trollhättans Bordtennisklubb",
+     "borta_klubb": "Trollhättans Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+    },
+    {
+     "datum": "2027-02-14",
+     "tid": "10:00",
+     "serie_id": "367-11576-0",
+     "serie": "Mellersta",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 1",
+     "hemma": "Alingsås PK svart",
+     "borta": "Vedums AIS",
+     "hemma_klubb": "Alingsås Pingis Klubb",
+     "borta_klubb": "Vedums Allmänna IS",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+    },
+    {
+     "datum": "2027-02-14",
+     "tid": "10:00",
+     "serie_id": "367-11576-0",
+     "serie": "Mellersta",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 1",
+     "hemma": "Herrljunga BTK",
+     "borta": "Lidan BTK grön",
+     "hemma_klubb": "Herrljunga Bordtennisklubb",
+     "borta_klubb": "Lidan Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+    },
+    {
+     "datum": "2027-02-14",
+     "tid": "11:30",
+     "serie_id": "367-11576-0",
+     "serie": "Mellersta",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 2",
+     "hemma": "Trollhättans BTK blå",
+     "borta": "Lidan BTK grön",
+     "hemma_klubb": "Trollhättans Bordtennisklubb",
+     "borta_klubb": "Lidan Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+    },
+    {
+     "datum": "2027-02-14",
+     "tid": "11:30",
+     "serie_id": "367-11576-0",
+     "serie": "Mellersta",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 2",
+     "hemma": "Vedums AIS",
+     "borta": "Herrljunga BTK",
+     "hemma_klubb": "Vedums Allmänna IS",
+     "borta_klubb": "Herrljunga Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+    },
+    {
+     "datum": "2027-02-14",
+     "tid": "11:30",
+     "serie_id": "367-11576-0",
+     "serie": "Mellersta",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 2",
+     "hemma": "Trollhättans BTK röd",
+     "borta": "Alingsås PK svart",
+     "hemma_klubb": "Trollhättans Bordtennisklubb",
+     "borta_klubb": "Alingsås Pingis Klubb",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7"
+    }
+   ]
+  },
+  {
    "datum": "2027-02-18",
    "platser": [
     "-"
@@ -2108,6 +2413,126 @@
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1366/2/7/7"
     }
    ]
+  },
+  {
+   "datum": "2027-03-14",
+   "platser": [
+    "-"
+   ],
+   "serier": [
+    "Södra 1"
+   ],
+   "antal": 6,
+   "matcher": [
+    {
+     "datum": "2027-03-14",
+     "tid": "10:00",
+     "serie_id": "367-11558-0",
+     "serie": "Södra 1",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 4",
+     "hemma": "Alingsås PK grön",
+     "borta": "Ulricehamns IF svart",
+     "hemma_klubb": "Alingsås Pingis Klubb",
+     "borta_klubb": "Ulricehamns Idrottsförening",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+    },
+    {
+     "datum": "2027-03-14",
+     "tid": "10:00",
+     "serie_id": "367-11558-0",
+     "serie": "Södra 1",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 4",
+     "hemma": "Alingsås PK lila",
+     "borta": "Byttorps IF",
+     "hemma_klubb": "Alingsås Pingis Klubb",
+     "borta_klubb": "Byttorps Idrottsförening",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+    },
+    {
+     "datum": "2027-03-14",
+     "tid": "10:00",
+     "serie_id": "367-11558-0",
+     "serie": "Södra 1",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 4",
+     "hemma": "Ulricehamns IF röd",
+     "borta": "Mariedals IK grön",
+     "hemma_klubb": "Ulricehamns Idrottsförening",
+     "borta_klubb": "Mariedals Idrottsklubb",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+    },
+    {
+     "datum": "2027-03-14",
+     "tid": "11:30",
+     "serie_id": "367-11558-0",
+     "serie": "Södra 1",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 5",
+     "hemma": "Mariedals IK grön",
+     "borta": "Alingsås PK grön",
+     "hemma_klubb": "Mariedals Idrottsklubb",
+     "borta_klubb": "Alingsås Pingis Klubb",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+    },
+    {
+     "datum": "2027-03-14",
+     "tid": "11:30",
+     "serie_id": "367-11558-0",
+     "serie": "Södra 1",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 5",
+     "hemma": "Byttorps IF",
+     "borta": "Ulricehamns IF röd",
+     "hemma_klubb": "Byttorps Idrottsförening",
+     "borta_klubb": "Ulricehamns Idrottsförening",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+    },
+    {
+     "datum": "2027-03-14",
+     "tid": "11:30",
+     "serie_id": "367-11558-0",
+     "serie": "Södra 1",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 5",
+     "hemma": "Ulricehamns IF svart",
+     "borta": "Alingsås PK lila",
+     "hemma_klubb": "Ulricehamns Idrottsförening",
+     "borta_klubb": "Alingsås Pingis Klubb",
+     "plats": "-",
+     "arrangor": "Alingsås Pingis Klubb",
+     "arrangorer": [
+      "Alingsås Pingis Klubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7"
+    }
+   ]
   }
  ],
  "tabeller": [
@@ -2122,76 +2547,76 @@
      "placering": 1,
      "lag": "Kungsbacka BTK",
      "klubb": "Kungsbacka Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "BTK Warta",
      "klubb": "Bordtennisklubben Warta",
-     "spelade": 6,
-     "vunna": 4,
+     "spelade": 7,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 2,
-     "matchpoang": 9,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "Håcksviks IF",
      "klubb": "Håcksviks Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "Borgstena IF",
-     "klubb": "Borgstena IF",
-     "spelade": 6,
-     "vunna": 2,
+     "lag": "Kungälvs BTK: A1",
+     "klubb": "Kungälvs Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 5,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Kungälvs BTK: A1",
-     "klubb": "Kungälvs Bordtennisklubb",
-     "spelade": 6,
+     "lag": "Alingsås PK",
+     "klubb": "Alingsås Pingis Klubb",
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 4,
+     "forlorade": 5,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
-     "lag": "Alingsås PK",
-     "klubb": "Alingsås Pingis Klubb",
-     "spelade": 6,
-     "vunna": 1,
+     "lag": "Borgstena IF",
+     "klubb": "Borgstena IF",
+     "spelade": 7,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 4,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
      "placering": 7,
      "lag": "Lekstorps IF: B",
      "klubb": "Lekstorps Idrottsförening",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
@@ -2199,10 +2624,10 @@
      "placering": 8,
      "lag": "BTK Linné: B",
      "klubb": "Bordtennisklubben Linné",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 1,
      "setdiff": "0–0"
     }
@@ -2730,6 +3155,220 @@
      "vunna": 0,
      "oavgjorda": 0,
      "forlorade": 6,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    }
+   ]
+  },
+  {
+   "serie_id": "367-11576-0",
+   "serie": "Mellersta",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2125/2/7/7",
+   "startad": false,
+   "rader": [
+    {
+     "placering": 1,
+     "lag": "Trollhättans BTK röd",
+     "klubb": "Trollhättans Bordtennisklubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "Alingsås PK svart",
+     "klubb": "Alingsås Pingis Klubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Herrljunga BTK",
+     "klubb": "Herrljunga Bordtennisklubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Lidan BTK grön",
+     "klubb": "Lidan Bordtennisklubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
+     "lag": "Vedums AIS",
+     "klubb": "Vedums Allmänna IS",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Trollhättans BTK blå",
+     "klubb": "Trollhättans Bordtennisklubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    }
+   ]
+  },
+  {
+   "serie_id": "367-11558-0",
+   "serie": "Södra 1",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2123/2/7/7",
+   "startad": false,
+   "rader": [
+    {
+     "placering": 1,
+     "lag": "Alingsås PK lila",
+     "klubb": "Alingsås Pingis Klubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "Ulricehamns IF röd",
+     "klubb": "Ulricehamns Idrottsförening",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Mariedals IK grön",
+     "klubb": "Mariedals Idrottsklubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Byttorps IF",
+     "klubb": "Byttorps Idrottsförening",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
+     "lag": "Ulricehamns IF svart",
+     "klubb": "Ulricehamns Idrottsförening",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Alingsås PK grön",
+     "klubb": "Alingsås Pingis Klubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    }
+   ]
+  },
+  {
+   "serie_id": "367-11566-0",
+   "serie": "Södra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2124/2/7/7",
+   "startad": false,
+   "rader": [
+    {
+     "placering": 1,
+     "lag": "Sjömarkens BTK",
+     "klubb": "Sjömarkens Bordtennisklubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "Mariedals IK röd",
+     "klubb": "Mariedals Idrottsklubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Alingsås PK blå",
+     "klubb": "Alingsås Pingis Klubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Ulricehamns IF blå",
+     "klubb": "Ulricehamns Idrottsförening",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
+     "lag": "Mariedals IK gul",
+     "klubb": "Mariedals Idrottsklubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

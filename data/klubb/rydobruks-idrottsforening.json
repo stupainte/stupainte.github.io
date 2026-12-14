@@ -4,7 +4,7 @@
   "namn": "Rydöbruks Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "Rydöbruks IF A",
@@ -56,42 +56,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "19:00",
-   "serie_id": "411-7594-0",
-   "serie": "Division 6 Mellersta (1)",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 8",
-   "hemma": "Asige BTK A",
-   "borta": "Rydöbruks IF B1",
-   "hemma_klubb": "Asige Bordtennisklubb",
-   "borta_klubb": "Rydöbruks Idrottsförening",
-   "plats": "Asige",
-   "arrangor": "Asige Bordtennisklubb",
-   "arrangorer": [
-    "Asige Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1260/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "19:00",
-   "serie_id": "411-7594-0",
-   "serie": "Division 6 Mellersta (1)",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 8",
-   "hemma": "Halmstad BTK F3",
-   "borta": "Rydöbruks IF B2",
-   "hemma_klubb": "Halmstad Bordtennisklubb",
-   "borta_klubb": "Rydöbruks Idrottsförening",
-   "plats": "Halmstad Arena",
-   "arrangor": "Halmstad Bordtennisklubb",
-   "arrangorer": [
-    "Halmstad Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1260/2/7/7"
-  },
   {
    "datum": "2027-01-17",
    "tid": "19:00",
@@ -793,38 +757,6 @@
  ],
  "arrangerar": [
   {
-   "datum": "2026-12-13",
-   "platser": [
-    "Rydöbruk"
-   ],
-   "serier": [
-    "Division 5 Mellersta (1)"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-13",
-     "tid": "19:00",
-     "serie_id": "411-7533-0",
-     "serie": "Division 5 Mellersta (1)",
-     "evenemang": "Hallands Bordtennisförbund 2026-27",
-     "omgang": "Round 8",
-     "hemma": "Rydöbruks IF A",
-     "borta": "BTK Ratic C1",
-     "hemma_klubb": "Rydöbruks Idrottsförening",
-     "borta_klubb": "Bordtennisklubben Ratic",
-     "plats": "Rydöbruk",
-     "arrangor": "Rydöbruks Idrottsförening",
-     "arrangorer": [
-      "Rydöbruks Idrottsförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    }
-   ]
-  },
-  {
    "datum": "2027-01-17",
    "platser": [
     "Rydöbruk"
@@ -957,17 +889,6 @@
     },
     {
      "placering": 5,
-     "lag": "Halmstad BTK E2",
-     "klubb": "Halmstad Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
      "lag": "Rydöbruks IF A",
      "klubb": "Rydöbruks Idrottsförening",
      "spelade": 5,
@@ -975,6 +896,17 @@
      "oavgjorda": 0,
      "forlorade": 5,
      "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Halmstad BTK E2",
+     "klubb": "Halmstad Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 3,
      "setdiff": "0–0"
     }
    ]

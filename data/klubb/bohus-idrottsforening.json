@@ -4,7 +4,7 @@
   "namn": "Bohus Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-08T15:07:20Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "Bohus IF A",
@@ -16,25 +16,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "17:45",
-   "serie_id": "371-7264-0",
-   "serie": "Division 10",
-   "evenemang": " Göteborgs Distriktserie",
-   "omgang": "Round 5",
-   "hemma": "Bohus IF A",
-   "borta": "Rudalens IF E",
-   "hemma_klubb": "Bohus Idrottsförening",
-   "borta_klubb": "Rudalens Idrottsförening",
-   "plats": "Bohushallen",
-   "arrangor": "Göteborgs Bordtennisförbund / Bohus Idrottsförening",
-   "arrangorer": [
-    "Göteborgs Bordtennisförbund",
-    "Bohus Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1471/2/7/7"
-  },
   {
    "datum": "2026-12-20",
    "tid": "10:30",
@@ -254,40 +235,30 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1471/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "17:45",
+   "serie_id": "371-7264-0",
+   "serie": "Division 10",
+   "evenemang": " Göteborgs Distriktserie",
+   "omgang": "Round 5",
+   "hemma": "Bohus IF A",
+   "borta": "Rudalens IF E",
+   "hemma_klubb": "Bohus Idrottsförening",
+   "borta_klubb": "Rudalens Idrottsförening",
+   "plats": "Bohushallen",
+   "arrangor": "Göteborgs Bordtennisförbund / Bohus Idrottsförening",
+   "arrangorer": [
+    "Göteborgs Bordtennisförbund",
+    "Bohus Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1471/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-13",
-   "platser": [
-    "Bohushallen"
-   ],
-   "serier": [
-    "Division 10"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-13",
-     "tid": "17:45",
-     "serie_id": "371-7264-0",
-     "serie": "Division 10",
-     "evenemang": " Göteborgs Distriktserie",
-     "omgang": "Round 5",
-     "hemma": "Bohus IF A",
-     "borta": "Rudalens IF E",
-     "hemma_klubb": "Bohus Idrottsförening",
-     "borta_klubb": "Rudalens Idrottsförening",
-     "plats": "Bohushallen",
-     "arrangor": "Göteborgs Bordtennisförbund / Bohus Idrottsförening",
-     "arrangorer": [
-      "Göteborgs Bordtennisförbund",
-      "Bohus Idrottsförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1471/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-31",
    "platser": [
@@ -476,6 +447,17 @@
     },
     {
      "placering": 3,
+     "lag": "Rudalens IF E",
+     "klubb": "Rudalens Idrottsförening",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Torslanda IK E",
      "klubb": "Torslanda Idrottsklubb",
      "spelade": 1,
@@ -486,7 +468,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
+     "placering": 5,
      "lag": "Kungälvs BTK G",
      "klubb": "Kungälvs Bordtennisklubb",
      "spelade": 3,
@@ -494,17 +476,6 @@
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
-     "lag": "Rudalens IF E",
-     "klubb": "Rudalens Idrottsförening",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
      "setdiff": "0–0"
     },
     {

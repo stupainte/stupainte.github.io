@@ -4,7 +4,7 @@
   "namn": "Sibbarps Gymnastik O IF"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "Sibbarps GoIF",
@@ -64,24 +64,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "19:00",
-   "serie_id": "411-7533-0",
-   "serie": "Division 5 Mellersta (1)",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 8",
-   "hemma": "Sibbarps GoIF B",
-   "borta": "BTK Ratic C2",
-   "hemma_klubb": "Sibbarps Gymnastik O IF",
-   "borta_klubb": "Bordtennisklubben Ratic",
-   "plats": "Sibbarp",
-   "arrangor": "Sibbarps Gymnastik O IF",
-   "arrangorer": [
-    "Sibbarps Gymnastik O IF"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7"
-  },
   {
    "datum": "2027-01-10",
    "tid": "19:00",
@@ -1193,39 +1175,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1968/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-12",
+   "tid": "15:00",
+   "serie_id": "411-6340-0",
+   "serie": "Division 4",
+   "evenemang": "Hallands Bordtennisförbund 2026-27",
+   "omgang": "Round 7",
+   "hemma": "Sibbarps GoIF A",
+   "borta": "Halmstad BTK E",
+   "hemma_klubb": "Sibbarps Gymnastik O IF",
+   "borta_klubb": "Halmstad Bordtennisklubb",
+   "plats": "Åsa Idrottshall",
+   "arrangor": "Sibbarps Gymnastik O IF",
+   "arrangorer": [
+    "Sibbarps Gymnastik O IF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1059/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-13",
-   "platser": [
-    "Sibbarp"
-   ],
-   "serier": [
-    "Division 5 Mellersta (1)"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-13",
-     "tid": "19:00",
-     "serie_id": "411-7533-0",
-     "serie": "Division 5 Mellersta (1)",
-     "evenemang": "Hallands Bordtennisförbund 2026-27",
-     "omgang": "Round 8",
-     "hemma": "Sibbarps GoIF B",
-     "borta": "BTK Ratic C2",
-     "hemma_klubb": "Sibbarps Gymnastik O IF",
-     "borta_klubb": "Bordtennisklubben Ratic",
-     "plats": "Sibbarp",
-     "arrangor": "Sibbarps Gymnastik O IF",
-     "arrangorer": [
-      "Sibbarps Gymnastik O IF"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-16",
    "platser": [
@@ -1532,10 +1504,10 @@
      "placering": 1,
      "lag": "Varbergs BTK C",
      "klubb": "Varbergs Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 10,
      "setdiff": "0–0"
     },
@@ -1543,22 +1515,22 @@
      "placering": 2,
      "lag": "Halmstad BTK E",
      "klubb": "Halmstad Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
+     "forlorade": 3,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "BTK Ratic B",
      "klubb": "Bordtennisklubben Ratic",
-     "spelade": 5,
-     "vunna": 2,
+     "spelade": 6,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "0–198"
     },
     {
@@ -1574,35 +1546,35 @@
     },
     {
      "placering": 5,
-     "lag": "Särö Kullavik IF B",
-     "klubb": "Särö Kullavik Idrottsförening",
-     "spelade": 5,
+     "lag": "Laholms BTK Serve B",
+     "klubb": "Laholms Bordtennisklubb Serve",
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
-     "setdiff": "198–0"
+     "forlorade": 4,
+     "matchpoang": 7,
+     "setdiff": "0–0"
     },
     {
      "placering": 6,
-     "lag": "Laholms BTK Serve B",
-     "klubb": "Laholms Bordtennisklubb Serve",
+     "lag": "Särö Kullavik IF B",
+     "klubb": "Särö Kullavik Idrottsförening",
      "spelade": 6,
-     "vunna": 2,
+     "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 5,
-     "setdiff": "0–0"
+     "forlorade": 3,
+     "matchpoang": 6,
+     "setdiff": "198–0"
     },
     {
      "placering": 7,
      "lag": "Sibbarps GoIF A",
      "klubb": "Sibbarps Gymnastik O IF",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 4,
+     "forlorade": 5,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
@@ -1671,17 +1643,6 @@
     },
     {
      "placering": 5,
-     "lag": "Halmstad BTK E2",
-     "klubb": "Halmstad Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
      "lag": "Rydöbruks IF A",
      "klubb": "Rydöbruks Idrottsförening",
      "spelade": 5,
@@ -1689,6 +1650,17 @@
      "oavgjorda": 0,
      "forlorade": 5,
      "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Halmstad BTK E2",
+     "klubb": "Halmstad Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 3,
      "setdiff": "0–0"
     }
    ]

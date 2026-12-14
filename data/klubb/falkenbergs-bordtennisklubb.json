@@ -4,7 +4,7 @@
   "namn": "Falkenbergs Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-14T20:17:07Z",
  "lag": [
   {
    "namn": "Falkenbergs BTK",
@@ -72,42 +72,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-13",
-   "tid": "15:00",
-   "serie_id": "417-5747-0",
-   "serie": "Div 1 S Herr",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 8",
-   "hemma": "Falkenbergs BTK: B",
-   "borta": "IFK Lund Bordtennis",
-   "hemma_klubb": "Falkenbergs Bordtennisklubb",
-   "borta_klubb": "IFK Lund Bordtennis",
-   "plats": "A-hallen",
-   "arrangor": "Halmstad Bordtennisklubb",
-   "arrangorer": [
-    "Halmstad Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1148/2/7/7"
-  },
-  {
-   "datum": "2026-12-13",
-   "tid": "19:00",
-   "serie_id": "411-7533-0",
-   "serie": "Division 5 Mellersta (1)",
-   "evenemang": "Hallands Bordtennisförbund 2026-27",
-   "omgang": "Round 8",
-   "hemma": "Halmstad BTK E2",
-   "borta": "Falkenbergs BTK C",
-   "hemma_klubb": "Halmstad Bordtennisklubb",
-   "borta_klubb": "Falkenbergs Bordtennisklubb",
-   "plats": "Halmstad Arena",
-   "arrangor": "Halmstad Bordtennisklubb",
-   "arrangorer": [
-    "Halmstad Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7"
-  },
   {
    "datum": "2027-01-16",
    "tid": "11:00",
@@ -1662,6 +1626,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1256/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "15:00",
+   "serie_id": "417-5747-0",
+   "serie": "Div 1 S Herr",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 8",
+   "hemma": "Falkenbergs BTK: B",
+   "borta": "IFK Lund Bordtennis",
+   "hemma_klubb": "Falkenbergs Bordtennisklubb",
+   "borta_klubb": "IFK Lund Bordtennis",
+   "plats": "A-hallen",
+   "arrangor": "Halmstad Bordtennisklubb",
+   "arrangorer": [
+    "Halmstad Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1148/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "19:00",
+   "serie_id": "411-7533-0",
+   "serie": "Division 5 Mellersta (1)",
+   "evenemang": "Hallands Bordtennisförbund 2026-27",
+   "omgang": "Round 8",
+   "hemma": "Halmstad BTK E2",
+   "borta": "Falkenbergs BTK C",
+   "hemma_klubb": "Halmstad Bordtennisklubb",
+   "borta_klubb": "Falkenbergs Bordtennisklubb",
+   "plats": "Halmstad Arena",
+   "arrangor": "Halmstad Bordtennisklubb",
+   "arrangorer": [
+    "Halmstad Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/411/1250/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -2179,17 +2183,6 @@
     },
     {
      "placering": 5,
-     "lag": "Halmstad BTK E2",
-     "klubb": "Halmstad Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
      "lag": "Rydöbruks IF A",
      "klubb": "Rydöbruks Idrottsförening",
      "spelade": 5,
@@ -2197,6 +2190,17 @@
      "oavgjorda": 0,
      "forlorade": 5,
      "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Halmstad BTK E2",
+     "klubb": "Halmstad Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 3,
      "setdiff": "0–0"
     }
    ]
@@ -2620,8 +2624,8 @@
     },
     {
      "placering": 5,
-     "lag": "Falkenbergs BTK: B",
-     "klubb": "Falkenbergs Bordtennisklubb",
+     "lag": "Halmstad BTK: B",
+     "klubb": "Halmstad Bordtennisklubb",
      "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
@@ -2631,8 +2635,8 @@
     },
     {
      "placering": 6,
-     "lag": "Halmstad BTK: B",
-     "klubb": "Halmstad Bordtennisklubb",
+     "lag": "Falkenbergs BTK: B",
+     "klubb": "Falkenbergs Bordtennisklubb",
      "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
