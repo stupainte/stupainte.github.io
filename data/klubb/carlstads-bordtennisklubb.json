@@ -4,7 +4,7 @@
   "namn": "Carlstads Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-16T00:03:20Z",
+ "uppdaterad": "2026-12-16T15:06:41Z",
  "lag": [
   {
    "namn": "Carlstad",
@@ -686,6 +686,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1060/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "501-7231-0",
+   "serie": "Division 5",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 7",
+   "hemma": "Carlstad",
+   "borta": "Björkborn",
+   "hemma_klubb": "Carlstads Bordtennisklubb",
+   "borta_klubb": "Björkborns Gymnastik O IF",
+   "plats": null,
+   "arrangor": "Björkborns Gymnastik O IF",
+   "arrangorer": [
+    "Björkborns Gymnastik O IF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1060/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "501-7231-0",
+   "serie": "Division 5",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Carlstad",
+   "borta": "Storfors",
+   "hemma_klubb": "Carlstads Bordtennisklubb",
+   "borta_klubb": "Storfors Bordtennisklubb",
+   "plats": null,
+   "arrangor": "Björkborns Gymnastik O IF",
+   "arrangorer": [
+    "Björkborns Gymnastik O IF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1060/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   },
   {
    "datum": "",
@@ -1946,6 +1986,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Carlstad",
+     "klubb": "Carlstads Bordtennisklubb",
+     "spelade": 3,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 6,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "BrevikArvika",
      "klubb": "Arvika Bordtennisklubb",
      "spelade": 3,
@@ -1956,29 +2007,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
-     "lag": "Carlstad",
-     "klubb": "Carlstads Bordtennisklubb",
-     "spelade": 2,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 3,
-     "lag": "Hööken",
-     "klubb": "Höökens Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
      "lag": "Björkborn",
      "klubb": "Björkborns Gymnastik O IF",
      "spelade": 5,
@@ -1986,6 +2015,17 @@
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 6,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
+     "lag": "Hööken",
+     "klubb": "Höökens Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 3,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
@@ -2014,10 +2054,10 @@
      "placering": 7,
      "lag": "Storfors",
      "klubb": "Storfors Bordtennisklubb",
-     "spelade": 2,
+     "spelade": 3,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 0,
      "setdiff": "0–0"
     },
