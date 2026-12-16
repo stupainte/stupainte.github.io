@@ -4,7 +4,7 @@
   "namn": "IFK Falköping Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-14T20:17:07Z",
+ "uppdaterad": "2026-12-16T00:03:20Z",
  "lag": [
   {
    "namn": "IFK Falköping BTK",
@@ -593,42 +593,6 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1157/2/7/7"
   },
   {
-   "datum": "2027-02-14",
-   "tid": "10:00",
-   "serie_id": "367-11555-0",
-   "serie": "Nordöstra 2",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 4",
-   "hemma": "Skövde PK röd",
-   "borta": "IFK Falköping BTK",
-   "hemma_klubb": "Skövde Pingisklubb",
-   "borta_klubb": "IFK Falköping Bordtennisklubb",
-   "plats": "-",
-   "arrangor": "Skövde Pingisklubb",
-   "arrangorer": [
-    "Skövde Pingisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
-  },
-  {
-   "datum": "2027-02-14",
-   "tid": "11:30",
-   "serie_id": "367-11555-0",
-   "serie": "Nordöstra 2",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 5",
-   "hemma": "Varnhems IF blå",
-   "borta": "IFK Falköping BTK",
-   "hemma_klubb": "Varnhems Idrottsförening",
-   "borta_klubb": "IFK Falköping Bordtennisklubb",
-   "plats": "-",
-   "arrangor": "Skövde Pingisklubb",
-   "arrangorer": [
-    "Skövde Pingisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
-  },
-  {
    "datum": "2027-02-16",
    "tid": "19:00",
    "serie_id": "367-7536-0",
@@ -864,6 +828,24 @@
   },
   {
    "datum": "2027-03-13",
+   "tid": "10:00",
+   "serie_id": "367-11555-0",
+   "serie": "Nordöstra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 4",
+   "hemma": "Skövde PK röd",
+   "borta": "IFK Falköping BTK",
+   "hemma_klubb": "Skövde Pingisklubb",
+   "borta_klubb": "IFK Falköping Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Skövde Pingisklubb",
+   "arrangorer": [
+    "Skövde Pingisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
+  },
+  {
+   "datum": "2027-03-13",
    "tid": "11:00",
    "serie_id": "417-5757-0",
    "serie": "Div 2 VSN",
@@ -879,6 +861,24 @@
     "Vedums Allmänna IS"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1157/2/7/7"
+  },
+  {
+   "datum": "2027-03-13",
+   "tid": "11:30",
+   "serie_id": "367-11555-0",
+   "serie": "Nordöstra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 5",
+   "hemma": "Varnhems IF blå",
+   "borta": "IFK Falköping BTK",
+   "hemma_klubb": "Varnhems Idrottsförening",
+   "borta_klubb": "IFK Falköping Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Skövde Pingisklubb",
+   "arrangorer": [
+    "Skövde Pingisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
   },
   {
    "datum": "2027-03-13",
@@ -3301,6 +3301,17 @@
     },
     {
      "placering": 3,
+     "lag": "Byttorps IF 1",
+     "klubb": "Byttorps Idrottsförening",
+     "spelade": 7,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 9,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "IFK Falköping BTK",
      "klubb": "IFK Falköping Bordtennisklubb",
      "spelade": 6,
@@ -3308,17 +3319,6 @@
      "oavgjorda": 0,
      "forlorade": 4,
      "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Byttorps IF 1",
-     "klubb": "Byttorps Idrottsförening",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -3336,10 +3336,10 @@
      "placering": 6,
      "lag": "Kinna BTK",
      "klubb": "Kinna Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 6,
      "setdiff": "0–0"
     },

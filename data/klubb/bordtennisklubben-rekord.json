@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Rekord"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-12T19:10:15Z",
+ "uppdaterad": "2026-12-16T00:03:20Z",
  "lag": [
   {
    "namn": "BTK Rekord",
@@ -121,24 +121,6 @@
  ],
  "kommande": [
   {
-   "datum": "2026-12-15",
-   "tid": "18:00",
-   "serie_id": "417-5727-0",
-   "serie": "Pingisligan (herr)",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 7",
-   "hemma": "BTK Rekord",
-   "borta": "Halmstad BTK",
-   "hemma_klubb": "Bordtennisklubben Rekord",
-   "borta_klubb": "Halmstad Bordtennisklubb",
-   "plats": "A-hallen",
-   "arrangor": "Bordtennisklubben Rekord",
-   "arrangorer": [
-    "Bordtennisklubben Rekord"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7"
-  },
-  {
    "datum": "2026-12-16",
    "tid": "19:15",
    "serie_id": "513-7453-0",
@@ -186,9 +168,9 @@
    "hemma_klubb": "Linköpings Pingisklubb",
    "borta_klubb": "Bordtennisklubben Rekord",
    "plats": "Hall 1",
-   "arrangor": "Mariedals IK",
+   "arrangor": "Mariedals Idrottsklubb",
    "arrangorer": [
-    "Mariedals IK"
+    "Mariedals Idrottsklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
   },
@@ -204,9 +186,9 @@
    "hemma_klubb": "Bordtennisklubben Rekord",
    "borta_klubb": "Mariedals Idrottsklubb",
    "plats": "Hall 1",
-   "arrangor": "Mariedals IK",
+   "arrangor": "Mariedals Idrottsklubb",
    "arrangorer": [
-    "Mariedals IK"
+    "Mariedals Idrottsklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
   },
@@ -2587,39 +2569,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1176/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-15",
+   "tid": "18:00",
+   "serie_id": "417-5727-0",
+   "serie": "Pingisligan (herr)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 7",
+   "hemma": "BTK Rekord",
+   "borta": "Halmstad BTK",
+   "hemma_klubb": "Bordtennisklubben Rekord",
+   "borta_klubb": "Halmstad Bordtennisklubb",
+   "plats": "A-hallen",
+   "arrangor": "Bordtennisklubben Rekord",
+   "arrangorer": [
+    "Bordtennisklubben Rekord"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 3
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-15",
-   "platser": [
-    "A-hallen"
-   ],
-   "serier": [
-    "Pingisligan (herr)"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-15",
-     "tid": "18:00",
-     "serie_id": "417-5727-0",
-     "serie": "Pingisligan (herr)",
-     "evenemang": "Nationellt seriespel 2026-2027",
-     "omgang": "Round 7",
-     "hemma": "BTK Rekord",
-     "borta": "Halmstad BTK",
-     "hemma_klubb": "Bordtennisklubben Rekord",
-     "borta_klubb": "Halmstad Bordtennisklubb",
-     "plats": "A-hallen",
-     "arrangor": "Bordtennisklubben Rekord",
-     "arrangorer": [
-      "Bordtennisklubben Rekord"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-13",
    "platser": [
@@ -3883,35 +3855,35 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Eslövs AI BTK",
-     "klubb": "Eslövs AI Bordtennisklubb",
+     "lag": "Eskilstuna by STIGA",
+     "klubb": "Linden Bordtennisklubb Eskilstuna",
      "spelade": 3,
      "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 9,
+     "matchpoang": 8,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Eskilstuna by STIGA",
-     "klubb": "Linden Bordtennisklubb Eskilstuna",
-     "spelade": 2,
+     "lag": "Söderhamns UIF",
+     "klubb": "Söderhamns Ungdomsgårds IF",
+     "spelade": 3,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Söderhamns UIF",
-     "klubb": "Söderhamns Ungdomsgårds IF",
-     "spelade": 2,
-     "vunna": 1,
+     "lag": "Eslövs AI BTK",
+     "klubb": "Eslövs AI Bordtennisklubb",
+     "spelade": 4,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 3,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
@@ -3929,11 +3901,11 @@
      "placering": 5,
      "lag": "Kosta SK",
      "klubb": "Kosta Sportklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
+     "forlorade": 3,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {

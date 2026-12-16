@@ -4,7 +4,7 @@
   "namn": "Lekstorps Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-14T20:17:07Z",
+ "uppdaterad": "2026-12-16T00:03:20Z",
  "lag": [
   {
    "namn": "Lekstorp Green Giants",
@@ -120,25 +120,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-14",
-   "tid": "19:00",
-   "serie_id": "371-7238-0",
-   "serie": "Division 6",
-   "evenemang": " Göteborgs Distriktserie",
-   "omgang": "Round 6",
-   "hemma": "Lekstorps IF E",
-   "borta": "BTK Warta D",
-   "hemma_klubb": "Lekstorps Idrottsförening",
-   "borta_klubb": "Bordtennisklubben Warta",
-   "plats": "Röselidsskolan",
-   "arrangor": "Göteborgs Bordtennisförbund / Lekstorps Idrottsförening",
-   "arrangorer": [
-    "Göteborgs Bordtennisförbund",
-    "Lekstorps Idrottsförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1061/2/7/7"
-  },
   {
    "datum": "2026-12-20",
    "tid": "10:00",
@@ -2668,6 +2649,27 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-14",
+   "tid": "19:00",
+   "serie_id": "371-7238-0",
+   "serie": "Division 6",
+   "evenemang": " Göteborgs Distriktserie",
+   "omgang": "Round 6",
+   "hemma": "Lekstorps IF E",
+   "borta": "BTK Warta D",
+   "hemma_klubb": "Lekstorps Idrottsförening",
+   "borta_klubb": "Bordtennisklubben Warta",
+   "plats": "Röselidsskolan",
+   "arrangor": "Göteborgs Bordtennisförbund / Lekstorps Idrottsförening",
+   "arrangorer": [
+    "Göteborgs Bordtennisförbund",
+    "Lekstorps Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1061/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-03-14",
    "tid": "15:00",
    "serie_id": "417-5771-0",
@@ -2689,37 +2691,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-14",
-   "platser": [
-    "Röselidsskolan"
-   ],
-   "serier": [
-    "Division 6"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-14",
-     "tid": "19:00",
-     "serie_id": "371-7238-0",
-     "serie": "Division 6",
-     "evenemang": " Göteborgs Distriktserie",
-     "omgang": "Round 6",
-     "hemma": "Lekstorps IF E",
-     "borta": "BTK Warta D",
-     "hemma_klubb": "Lekstorps Idrottsförening",
-     "borta_klubb": "Bordtennisklubben Warta",
-     "plats": "Röselidsskolan",
-     "arrangor": "Göteborgs Bordtennisförbund / Lekstorps Idrottsförening",
-     "arrangorer": [
-      "Göteborgs Bordtennisförbund",
-      "Lekstorps Idrottsförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/371/1061/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2026-12-20",
    "platser": [
@@ -3674,17 +3645,6 @@
     },
     {
      "placering": 4,
-     "lag": "Backa BTK B",
-     "klubb": "Backa Bordtennis Klubb",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
      "lag": "BTK Warta D",
      "klubb": "Bordtennisklubben Warta",
      "spelade": 1,
@@ -3692,6 +3652,17 @@
      "oavgjorda": 0,
      "forlorade": 0,
      "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
+     "lag": "Backa BTK B",
+     "klubb": "Backa Bordtennis Klubb",
+     "spelade": 0,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 0,
      "setdiff": "0–0"
     },
     {
@@ -3749,6 +3720,17 @@
     },
     {
      "placering": 2,
+     "lag": "BTK Linné J",
+     "klubb": "Bordtennisklubben Linné",
+     "spelade": 1,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Lekstorps IF F",
      "klubb": "Lekstorps Idrottsförening",
      "spelade": 2,
@@ -3759,7 +3741,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 3,
+     "placering": 4,
      "lag": "Rudalens IF C",
      "klubb": "Rudalens Idrottsförening",
      "spelade": 1,
@@ -3767,17 +3749,6 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 1,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "BTK Linné J",
-     "klubb": "Bordtennisklubben Linné",
-     "spelade": 1,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {

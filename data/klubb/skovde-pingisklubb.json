@@ -4,7 +4,7 @@
   "namn": "Skövde Pingisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-14T20:17:07Z",
+ "uppdaterad": "2026-12-16T00:03:20Z",
  "lag": [
   {
    "namn": "Skövde PK",
@@ -416,24 +416,6 @@
   },
   {
    "datum": "2027-02-14",
-   "tid": "10:00",
-   "serie_id": "367-11555-0",
-   "serie": "Nordöstra 2",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 4",
-   "hemma": "Skövde PK röd",
-   "borta": "IFK Falköping BTK",
-   "hemma_klubb": "Skövde Pingisklubb",
-   "borta_klubb": "IFK Falköping Bordtennisklubb",
-   "plats": "-",
-   "arrangor": "Skövde Pingisklubb",
-   "arrangorer": [
-    "Skövde Pingisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
-  },
-  {
-   "datum": "2027-02-14",
    "tid": "11:00",
    "serie_id": "417-5821-0",
    "serie": "Div 3 VSNÖ",
@@ -449,24 +431,6 @@
     "Skövde Pingisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1169/2/7/7"
-  },
-  {
-   "datum": "2027-02-14",
-   "tid": "11:30",
-   "serie_id": "367-11555-0",
-   "serie": "Nordöstra 2",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 5",
-   "hemma": "Skövde PK röd",
-   "borta": "Töreboda BTK grön",
-   "hemma_klubb": "Skövde Pingisklubb",
-   "borta_klubb": "Töreboda Bordtennisklubb",
-   "plats": "-",
-   "arrangor": "Skövde Pingisklubb",
-   "arrangorer": [
-    "Skövde Pingisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
   },
   {
    "datum": "2027-02-14",
@@ -560,6 +524,24 @@
   },
   {
    "datum": "2027-03-13",
+   "tid": "10:00",
+   "serie_id": "367-11555-0",
+   "serie": "Nordöstra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 4",
+   "hemma": "Skövde PK röd",
+   "borta": "IFK Falköping BTK",
+   "hemma_klubb": "Skövde Pingisklubb",
+   "borta_klubb": "IFK Falköping Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Skövde Pingisklubb",
+   "arrangorer": [
+    "Skövde Pingisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
+  },
+  {
+   "datum": "2027-03-13",
    "tid": "11:00",
    "serie_id": "417-5757-0",
    "serie": "Div 2 VSN",
@@ -575,6 +557,24 @@
     "Vedums Allmänna IS"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1157/2/7/7"
+  },
+  {
+   "datum": "2027-03-13",
+   "tid": "11:30",
+   "serie_id": "367-11555-0",
+   "serie": "Nordöstra 2",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 5",
+   "hemma": "Skövde PK röd",
+   "borta": "Töreboda BTK grön",
+   "hemma_klubb": "Skövde Pingisklubb",
+   "borta_klubb": "Töreboda Bordtennisklubb",
+   "plats": "-",
+   "arrangor": "Skövde Pingisklubb",
+   "arrangorer": [
+    "Skövde Pingisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
   },
   {
    "datum": "2027-03-13",
@@ -1657,51 +1657,13 @@
   {
    "datum": "2027-02-14",
    "platser": [
-    "-",
     "A-hallen"
    ],
    "serier": [
-    "Div 3 VSNÖ",
-    "Nordöstra 2"
+    "Div 3 VSNÖ"
    ],
-   "antal": 8,
+   "antal": 4,
    "matcher": [
-    {
-     "datum": "2027-02-14",
-     "tid": "10:00",
-     "serie_id": "367-11555-0",
-     "serie": "Nordöstra 2",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 4",
-     "hemma": "Varnhems IF blå",
-     "borta": "Karlsborgs BTK",
-     "hemma_klubb": "Varnhems Idrottsförening",
-     "borta_klubb": "Karlsborgs Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Skövde Pingisklubb",
-     "arrangorer": [
-      "Skövde Pingisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
-    },
-    {
-     "datum": "2027-02-14",
-     "tid": "10:00",
-     "serie_id": "367-11555-0",
-     "serie": "Nordöstra 2",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 4",
-     "hemma": "Skövde PK röd",
-     "borta": "IFK Falköping BTK",
-     "hemma_klubb": "Skövde Pingisklubb",
-     "borta_klubb": "IFK Falköping Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Skövde Pingisklubb",
-     "arrangorer": [
-      "Skövde Pingisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
-    },
     {
      "datum": "2027-02-14",
      "tid": "11:00",
@@ -1737,42 +1699,6 @@
       "Skövde Pingisklubb"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1169/2/7/7"
-    },
-    {
-     "datum": "2027-02-14",
-     "tid": "11:30",
-     "serie_id": "367-11555-0",
-     "serie": "Nordöstra 2",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 5",
-     "hemma": "Varnhems IF blå",
-     "borta": "IFK Falköping BTK",
-     "hemma_klubb": "Varnhems Idrottsförening",
-     "borta_klubb": "IFK Falköping Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Skövde Pingisklubb",
-     "arrangorer": [
-      "Skövde Pingisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
-    },
-    {
-     "datum": "2027-02-14",
-     "tid": "11:30",
-     "serie_id": "367-11555-0",
-     "serie": "Nordöstra 2",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 5",
-     "hemma": "Skövde PK röd",
-     "borta": "Töreboda BTK grön",
-     "hemma_klubb": "Skövde Pingisklubb",
-     "borta_klubb": "Töreboda Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Skövde Pingisklubb",
-     "arrangorer": [
-      "Skövde Pingisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
     },
     {
      "datum": "2027-02-14",
@@ -1869,6 +1795,90 @@
       "Skövde Pingisklubb"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1241/2/7/7"
+    }
+   ]
+  },
+  {
+   "datum": "2027-03-13",
+   "platser": [
+    "-"
+   ],
+   "serier": [
+    "Nordöstra 2"
+   ],
+   "antal": 4,
+   "matcher": [
+    {
+     "datum": "2027-03-13",
+     "tid": "10:00",
+     "serie_id": "367-11555-0",
+     "serie": "Nordöstra 2",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 4",
+     "hemma": "Varnhems IF blå",
+     "borta": "Karlsborgs BTK",
+     "hemma_klubb": "Varnhems Idrottsförening",
+     "borta_klubb": "Karlsborgs Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Skövde Pingisklubb",
+     "arrangorer": [
+      "Skövde Pingisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
+    },
+    {
+     "datum": "2027-03-13",
+     "tid": "10:00",
+     "serie_id": "367-11555-0",
+     "serie": "Nordöstra 2",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 4",
+     "hemma": "Skövde PK röd",
+     "borta": "IFK Falköping BTK",
+     "hemma_klubb": "Skövde Pingisklubb",
+     "borta_klubb": "IFK Falköping Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Skövde Pingisklubb",
+     "arrangorer": [
+      "Skövde Pingisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
+    },
+    {
+     "datum": "2027-03-13",
+     "tid": "11:30",
+     "serie_id": "367-11555-0",
+     "serie": "Nordöstra 2",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 5",
+     "hemma": "Varnhems IF blå",
+     "borta": "IFK Falköping BTK",
+     "hemma_klubb": "Varnhems Idrottsförening",
+     "borta_klubb": "IFK Falköping Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Skövde Pingisklubb",
+     "arrangorer": [
+      "Skövde Pingisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
+    },
+    {
+     "datum": "2027-03-13",
+     "tid": "11:30",
+     "serie_id": "367-11555-0",
+     "serie": "Nordöstra 2",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 5",
+     "hemma": "Skövde PK röd",
+     "borta": "Töreboda BTK grön",
+     "hemma_klubb": "Skövde Pingisklubb",
+     "borta_klubb": "Töreboda Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Skövde Pingisklubb",
+     "arrangorer": [
+      "Skövde Pingisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/2121/2/7/7"
     }
    ]
   },

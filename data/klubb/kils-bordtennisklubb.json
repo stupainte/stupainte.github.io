@@ -4,7 +4,7 @@
   "namn": "Kils Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-14T20:17:07Z",
+ "uppdaterad": "2026-12-16T00:03:20Z",
  "lag": [
   {
    "namn": "Kil",
@@ -694,6 +694,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1535/2/7/7",
    "hemma_poang": 5,
    "borta_poang": 5
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "501-8688-0",
+   "serie": "Ungdomsserie grupp 2",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 7",
+   "hemma": "Kil 2",
+   "borta": "Brevik",
+   "hemma_klubb": "Kils Bordtennisklubb",
+   "borta_klubb": "Breviks Sportkklubb",
+   "plats": null,
+   "arrangor": "Kils Bordtennisklubb",
+   "arrangorer": [
+    "Kils Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1535/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 9
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "501-8688-0",
+   "serie": "Ungdomsserie grupp 2",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 8",
+   "hemma": "Kristinehamn 2",
+   "borta": "Kil 2",
+   "hemma_klubb": "Kristinehamns Bordtennisförening",
+   "borta_klubb": "Kils Bordtennisklubb",
+   "plats": null,
+   "arrangor": "Kils Bordtennisklubb",
+   "arrangorer": [
+    "Kils Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1535/2/7/7",
+   "hemma_poang": 4,
+   "borta_poang": 6
   },
   {
    "datum": "",
@@ -1388,28 +1428,17 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Arvika 2",
-     "klubb": "Arvika Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Brevik",
+     "klubb": "Breviks Sportkklubb",
+     "spelade": 4,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 34,
+     "forlorade": 0,
+     "matchpoang": 32,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Brevik",
-     "klubb": "Breviks Sportkklubb",
-     "spelade": 3,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 22,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
      "lag": "Kil 2",
      "klubb": "Kils Bordtennisklubb",
      "spelade": 1,
@@ -1420,40 +1449,18 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 4,
-     "lag": "Munkfors",
-     "klubb": "Munkfors Bordtennisklubb",
-     "spelade": 2,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 7,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 5,
-     "lag": "Hööken 2",
-     "klubb": "Höökens Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 19,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "Arvika 3",
+     "placering": 3,
+     "lag": "Arvika 2",
      "klubb": "Arvika Bordtennisklubb",
-     "spelade": 2,
-     "vunna": 1,
+     "spelade": 5,
+     "vunna": 4,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 13,
+     "matchpoang": 34,
      "setdiff": "0–0"
     },
     {
-     "placering": 7,
+     "placering": 4,
      "lag": "Kristinehamn 2",
      "klubb": "Kristinehamns Bordtennisförening",
      "spelade": 4,
@@ -1464,13 +1471,46 @@
      "setdiff": "0–0"
     },
     {
+     "placering": 5,
+     "lag": "Munkfors",
+     "klubb": "Munkfors Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Hööken 2",
+     "klubb": "Höökens Bordtennisklubb",
+     "spelade": 4,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 19,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
+     "lag": "Arvika 3",
+     "klubb": "Arvika Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 13,
+     "setdiff": "0–0"
+    },
+    {
      "placering": 8,
      "lag": "Carlstad 3",
      "klubb": "Carlstads Bordtennisklubb",
-     "spelade": 3,
+     "spelade": 4,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 6,
      "setdiff": "0–0"
     }

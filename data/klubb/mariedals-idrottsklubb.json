@@ -4,7 +4,7 @@
   "namn": "Mariedals Idrottsklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-14T20:17:07Z",
+ "uppdaterad": "2026-12-16T00:03:20Z",
  "lag": [
   {
    "namn": "Mariedals IK",
@@ -306,9 +306,9 @@
    "hemma_klubb": "Bordtennisklubben Rekord",
    "borta_klubb": "Mariedals Idrottsklubb",
    "plats": "Hall 1",
-   "arrangor": "Mariedals IK",
+   "arrangor": "Mariedals Idrottsklubb",
    "arrangorer": [
-    "Mariedals IK"
+    "Mariedals Idrottsklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
   },
@@ -324,9 +324,9 @@
    "hemma_klubb": "Mariedals Idrottsklubb",
    "borta_klubb": "Linköpings Pingisklubb",
    "plats": "Hall 1",
-   "arrangor": "Mariedals IK",
+   "arrangor": "Mariedals Idrottsklubb",
    "arrangorer": [
-    "Mariedals IK"
+    "Mariedals Idrottsklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
   },
@@ -2957,6 +2957,72 @@
  ],
  "arrangerar": [
   {
+   "datum": "2026-12-20",
+   "platser": [
+    "Hall 1"
+   ],
+   "serier": [
+    "F12 lag Kvalgrupp 1"
+   ],
+   "antal": 3,
+   "matcher": [
+    {
+     "datum": "2026-12-20",
+     "tid": "10:30",
+     "serie_id": "511-10761-0",
+     "serie": "F12 lag Kvalgrupp 1",
+     "evenemang": "Lag-SM 2027 kvalspel",
+     "omgang": "Round 1",
+     "hemma": "Linköpings PK",
+     "borta": "BTK Rekord",
+     "hemma_klubb": "Linköpings Pingisklubb",
+     "borta_klubb": "Bordtennisklubben Rekord",
+     "plats": "Hall 1",
+     "arrangor": "Mariedals Idrottsklubb",
+     "arrangorer": [
+      "Mariedals Idrottsklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
+    },
+    {
+     "datum": "2026-12-20",
+     "tid": "13:00",
+     "serie_id": "511-10761-0",
+     "serie": "F12 lag Kvalgrupp 1",
+     "evenemang": "Lag-SM 2027 kvalspel",
+     "omgang": "Round 2",
+     "hemma": "BTK Rekord",
+     "borta": "Mariedals IK",
+     "hemma_klubb": "Bordtennisklubben Rekord",
+     "borta_klubb": "Mariedals Idrottsklubb",
+     "plats": "Hall 1",
+     "arrangor": "Mariedals Idrottsklubb",
+     "arrangorer": [
+      "Mariedals Idrottsklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
+    },
+    {
+     "datum": "2026-12-20",
+     "tid": "16:00",
+     "serie_id": "511-10761-0",
+     "serie": "F12 lag Kvalgrupp 1",
+     "evenemang": "Lag-SM 2027 kvalspel",
+     "omgang": "Round 3",
+     "hemma": "Mariedals IK",
+     "borta": "Linköpings PK",
+     "hemma_klubb": "Mariedals Idrottsklubb",
+     "borta_klubb": "Linköpings Pingisklubb",
+     "plats": "Hall 1",
+     "arrangor": "Mariedals Idrottsklubb",
+     "arrangorer": [
+      "Mariedals Idrottsklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2020/2/7/7"
+    }
+   ]
+  },
+  {
    "datum": "2027-01-10",
    "platser": [
     "-"
@@ -4514,6 +4580,17 @@
     },
     {
      "placering": 3,
+     "lag": "Byttorps IF 1",
+     "klubb": "Byttorps Idrottsförening",
+     "spelade": 7,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 9,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "IFK Falköping BTK",
      "klubb": "IFK Falköping Bordtennisklubb",
      "spelade": 6,
@@ -4521,17 +4598,6 @@
      "oavgjorda": 0,
      "forlorade": 4,
      "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Byttorps IF 1",
-     "klubb": "Byttorps Idrottsförening",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -4549,10 +4615,10 @@
      "placering": 6,
      "lag": "Kinna BTK",
      "klubb": "Kinna Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
