@@ -4,7 +4,7 @@
   "namn": "Eslövs AI Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-16T00:03:20Z",
+ "uppdaterad": "2026-12-17T10:48:22Z",
  "lag": [
   {
    "namn": "Eslövs AI BTK",
@@ -104,24 +104,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-16",
-   "tid": "18:00",
-   "serie_id": "417-5727-0",
-   "serie": "Pingisligan (herr)",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 6",
-   "hemma": "Eskilstuna by STIGA",
-   "borta": "Eslövs AI BTK",
-   "hemma_klubb": "Linden Bordtennisklubb Eskilstuna",
-   "borta_klubb": "Eslövs AI Bordtennisklubb",
-   "plats": "A-hallen",
-   "arrangor": "Linden Bordtennisklubb Eskilstuna",
-   "arrangorer": [
-    "Linden Bordtennisklubb Eskilstuna"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "09:00",
@@ -1700,6 +1682,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7",
    "hemma_poang": 3,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-16",
+   "tid": "18:00",
+   "serie_id": "417-5727-0",
+   "serie": "Pingisligan (herr)",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 6",
+   "hemma": "Eskilstuna by STIGA",
+   "borta": "Eslövs AI BTK",
+   "hemma_klubb": "Linden Bordtennisklubb Eskilstuna",
+   "borta_klubb": "Eslövs AI Bordtennisklubb",
+   "plats": "A-hallen",
+   "arrangor": "Linden Bordtennisklubb Eskilstuna",
+   "arrangorer": [
+    "Linden Bordtennisklubb Eskilstuna"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 3
   }
  ],
  "arrangerar": [
@@ -1748,7 +1750,9 @@
      "arrangorer": [
       "Eslövs AI Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-19",
@@ -1784,7 +1788,9 @@
      "arrangorer": [
       "Eslövs AI Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-19",
@@ -2470,17 +2476,28 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "Eskilstuna by STIGA",
-     "klubb": "Linden Bordtennisklubb Eskilstuna",
-     "spelade": 3,
-     "vunna": 3,
+     "lag": "Eslövs AI BTK",
+     "klubb": "Eslövs AI Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 8,
+     "forlorade": 1,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
+     "lag": "Eskilstuna by STIGA",
+     "klubb": "Linden Bordtennisklubb Eskilstuna",
+     "spelade": 4,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Söderhamns UIF",
      "klubb": "Söderhamns Ungdomsgårds IF",
      "spelade": 3,
@@ -2488,17 +2505,6 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Eslövs AI BTK",
-     "klubb": "Eslövs AI Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {

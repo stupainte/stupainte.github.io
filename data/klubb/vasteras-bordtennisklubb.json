@@ -4,7 +4,7 @@
   "namn": "Västerås Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-14T20:17:07Z",
+ "uppdaterad": "2026-12-17T10:48:22Z",
  "lag": [
   {
    "namn": "Västerås 1",
@@ -3735,13 +3735,33 @@
   {
    "datum": "2027-01-16",
    "platser": [
-    "A-hallen"
+    "A-hallen",
+    "Energihallen"
    ],
    "serier": [
-    "Div 2 ÖSS"
+    "Div 2 ÖSS",
+    "Division 4"
    ],
-   "antal": 8,
+   "antal": 10,
    "matcher": [
+    {
+     "datum": "2027-01-16",
+     "tid": "10:00",
+     "serie_id": "482-6738-0",
+     "serie": "Division 4",
+     "evenemang": "Västmanlands Distriktsserier 2026-2027",
+     "omgang": "Round 6",
+     "hemma": "Hallstahammars BTK B",
+     "borta": "Köpings BTK Valla",
+     "hemma_klubb": "Hallstahammars Bordtennisklubb",
+     "borta_klubb": "Köpings Bordtennisklubb",
+     "plats": "Energihallen",
+     "arrangor": "Västerås Bordtennisklubb",
+     "arrangorer": [
+      "Västerås Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/482/1059/2/7/7"
+    },
     {
      "datum": "2027-01-16",
      "tid": "11:00",
@@ -3813,6 +3833,24 @@
       "Västerås Bordtennisklubb"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1156/2/7/7"
+    },
+    {
+     "datum": "2027-01-16",
+     "tid": "13:30",
+     "serie_id": "482-6738-0",
+     "serie": "Division 4",
+     "evenemang": "Västmanlands Distriktsserier 2026-2027",
+     "omgang": "Round 7",
+     "hemma": "Hallstahammars BTK B",
+     "borta": "Köpings BTK GL",
+     "hemma_klubb": "Hallstahammars Bordtennisklubb",
+     "borta_klubb": "Köpings Bordtennisklubb",
+     "plats": "Energihallen",
+     "arrangor": "Västerås Bordtennisklubb",
+     "arrangorer": [
+      "Västerås Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/482/1059/2/7/7"
     },
     {
      "datum": "2027-01-16",

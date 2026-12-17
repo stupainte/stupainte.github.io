@@ -4,7 +4,7 @@
   "namn": "Arkelstorps Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-16T00:03:20Z",
+ "uppdaterad": "2026-12-17T10:48:22Z",
  "lag": [
   {
    "namn": "Arkelstorps BTK A",
@@ -32,24 +32,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-16",
-   "tid": "19:00",
-   "serie_id": "513-7449-0",
-   "serie": "Division 5 Nordöstra",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 7",
-   "hemma": "Hässleholms BTK B1",
-   "borta": "Arkelstorps BTK B",
-   "hemma_klubb": "Hässleholms Bordtennisklubb",
-   "borta_klubb": "Arkelstorps Bordtennisklubb",
-   "plats": "Björklundahallen, Hövdingegatan 17, Hässleholm",
-   "arrangor": "Hässleholms Bordtennisklubb",
-   "arrangorer": [
-    "Hässleholms Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1483/2/7/7"
-  },
   {
    "datum": "2027-01-14",
    "tid": "19:00",
@@ -581,6 +563,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1477/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-16",
+   "tid": "19:00",
+   "serie_id": "513-7449-0",
+   "serie": "Division 5 Nordöstra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 7",
+   "hemma": "Hässleholms BTK B1",
+   "borta": "Arkelstorps BTK B",
+   "hemma_klubb": "Hässleholms Bordtennisklubb",
+   "borta_klubb": "Arkelstorps Bordtennisklubb",
+   "plats": "Björklundahallen, Hövdingegatan 17, Hässleholm",
+   "arrangor": "Hässleholms Bordtennisklubb",
+   "arrangorer": [
+    "Hässleholms Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1483/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -927,11 +929,11 @@
      "placering": 1,
      "lag": "Hässleholms BTK B1",
      "klubb": "Hässleholms Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 6,
+     "spelade": 7,
+     "vunna": 7,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 12,
+     "matchpoang": 14,
      "setdiff": "0–0"
     },
     {
@@ -958,6 +960,17 @@
     },
     {
      "placering": 4,
+     "lag": "Winnö IF B",
+     "klubb": "Winnö Idrottsförening",
+     "spelade": 3,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 3,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 5,
      "lag": "Bjärnums BTK",
      "klubb": "Bjärnums Bordtennisklubb",
      "spelade": 5,
@@ -968,7 +981,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 5,
+     "placering": 6,
      "lag": "Hylta GF",
      "klubb": "Hylta Gymnastikförening",
      "spelade": 4,
@@ -976,17 +989,6 @@
      "oavgjorda": 0,
      "forlorade": 2,
      "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
-     "lag": "Winnö IF B",
-     "klubb": "Winnö Idrottsförening",
-     "spelade": 3,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
@@ -1004,10 +1006,10 @@
      "placering": 8,
      "lag": "Arkelstorps BTK B",
      "klubb": "Arkelstorps Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 6,
+     "forlorade": 7,
      "matchpoang": 1,
      "setdiff": "0–0"
     }

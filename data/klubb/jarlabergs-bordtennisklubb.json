@@ -4,7 +4,7 @@
   "namn": "Jarlabergs Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-16T00:03:20Z",
+ "uppdaterad": "2026-12-17T10:48:22Z",
  "lag": [
   {
    "namn": "Jarlabergs BTK",
@@ -1467,6 +1467,26 @@
   {
    "datum": "2026-12-13",
    "tid": "18:00",
+   "serie_id": "464-7935-0",
+   "serie": "div 7 Mellersta A",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "IFK Täby BTK D3",
+   "borta": "Jarlabergs BTK B1",
+   "hemma_klubb": "IFK Täby Bordtennisklubb",
+   "borta_klubb": "Jarlabergs Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "IFK Täby Bordtennisklubb",
+   "arrangorer": [
+    "IFK Täby Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1591/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-13",
+   "tid": "18:00",
    "serie_id": "464-7936-0",
    "serie": "Div 7 Mellersta B",
    "evenemang": "Stockholms BTF 26/27",
@@ -2130,6 +2150,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Ingarö IF C1",
+     "klubb": "Ingarö Idrottsförening",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 12,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Hammarby IF BTF F1",
      "klubb": "Hammarby IF Bordtennisförening",
      "spelade": 7,
@@ -2140,24 +2171,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
-     "lag": "Ingarö IF C1",
-     "klubb": "Ingarö Idrottsförening",
-     "spelade": 6,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 10,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 3,
      "lag": "Huddinge BTK C2",
      "klubb": "Huddinge Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 9,
      "setdiff": "0–0"
     },
@@ -2476,8 +2496,8 @@
     },
     {
      "placering": 4,
-     "lag": "Solna BTK D3",
-     "klubb": "Solna Bordtennisklubb",
+     "lag": "Jarlabergs BTK B1",
+     "klubb": "Jarlabergs Bordtennisklubb",
      "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
@@ -2487,13 +2507,13 @@
     },
     {
      "placering": 5,
-     "lag": "Jarlabergs BTK B1",
-     "klubb": "Jarlabergs Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
+     "lag": "Solna BTK D3",
+     "klubb": "Solna Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 4,
-     "matchpoang": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -2511,10 +2531,10 @@
      "placering": 7,
      "lag": "IFK Täby BTK D3",
      "klubb": "IFK Täby Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 3,
      "setdiff": "0–0"
     },

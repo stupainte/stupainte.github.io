@@ -4,7 +4,7 @@
   "namn": "Vaggeryds Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-16T00:03:20Z",
+ "uppdaterad": "2026-12-17T10:48:22Z",
  "lag": [
   {
    "namn": "Vaggeryd BTK 1",
@@ -65,7 +65,7 @@
  ],
  "kommande": [
   {
-   "datum": "2027-01-17",
+   "datum": "2027-01-15",
    "tid": "13:00",
    "serie_id": "372-6766-0",
    "serie": "Veteran Norra A",
@@ -191,6 +191,24 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1307/2/7/7"
   },
   {
+   "datum": "2027-02-26",
+   "tid": "13:00",
+   "serie_id": "372-6766-0",
+   "serie": "Veteran Norra A",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 11",
+   "hemma": "Vaggeryds BTK A",
+   "borta": "Vetlanda BTK A",
+   "hemma_klubb": "Vaggeryds Bordtennisklubb",
+   "borta_klubb": "Vetlanda Bordtennisklubb",
+   "plats": "Vaggeryds Idrottshall",
+   "arrangor": "Vaggeryds Bordtennisklubb",
+   "arrangorer": [
+    "Vaggeryds Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1307/2/7/7"
+  },
+  {
    "datum": "2027-02-28",
    "tid": "13:00",
    "serie_id": "372-6633-0",
@@ -207,24 +225,6 @@
     "Vaggeryds Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7"
-  },
-  {
-   "datum": "2027-02-28",
-   "tid": "13:00",
-   "serie_id": "372-6766-0",
-   "serie": "Veteran Norra A",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 11",
-   "hemma": "Vaggeryds BTK A",
-   "borta": "Vetlanda BTK A",
-   "hemma_klubb": "Vaggeryds Bordtennisklubb",
-   "borta_klubb": "Vetlanda Bordtennisklubb",
-   "plats": "Vaggeryds Idrottshall",
-   "arrangor": "Vaggeryds Bordtennisklubb",
-   "arrangorer": [
-    "Vaggeryds Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1307/2/7/7"
   },
   {
    "datum": "2027-03-13",
@@ -335,7 +335,7 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1173/2/7/7"
   },
   {
-   "datum": "2027-03-21",
+   "datum": "2027-03-19",
    "tid": "13:00",
    "serie_id": "372-6766-0",
    "serie": "Veteran Norra A",
@@ -1299,15 +1299,44 @@
  ],
  "arrangerar": [
   {
+   "datum": "2027-01-15",
+   "platser": [
+    "Vaggeryds Idrottshall"
+   ],
+   "serier": [
+    "Veteran Norra A"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2027-01-15",
+     "tid": "13:00",
+     "serie_id": "372-6766-0",
+     "serie": "Veteran Norra A",
+     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+     "omgang": "Round 8",
+     "hemma": "Vaggeryds BTK A",
+     "borta": "BTK Clipper A",
+     "hemma_klubb": "Vaggeryds Bordtennisklubb",
+     "borta_klubb": "Bordtennisklubben Clipper",
+     "plats": "Vaggeryds Idrottshall",
+     "arrangor": "Vaggeryds Bordtennisklubb",
+     "arrangorer": [
+      "Vaggeryds Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1307/2/7/7"
+    }
+   ]
+  },
+  {
    "datum": "2027-01-17",
    "platser": [
     "Vaggeryds Idrottshall"
    ],
    "serier": [
-    "Div 6 Norra B",
-    "Veteran Norra A"
+    "Div 6 Norra B"
    ],
-   "antal": 2,
+   "antal": 1,
    "matcher": [
     {
      "datum": "2027-01-17",
@@ -1328,24 +1357,6 @@
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1185/2/7/7",
      "hemma_poang": 0,
      "borta_poang": 2
-    },
-    {
-     "datum": "2027-01-17",
-     "tid": "13:00",
-     "serie_id": "372-6766-0",
-     "serie": "Veteran Norra A",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 8",
-     "hemma": "Vaggeryds BTK A",
-     "borta": "BTK Clipper A",
-     "hemma_klubb": "Vaggeryds Bordtennisklubb",
-     "borta_klubb": "Bordtennisklubben Clipper",
-     "plats": "Vaggeryds Idrottshall",
-     "arrangor": "Vaggeryds Bordtennisklubb",
-     "arrangorer": [
-      "Vaggeryds Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1307/2/7/7"
     }
    ]
   },
@@ -1401,36 +1412,17 @@
    ]
   },
   {
-   "datum": "2027-02-28",
+   "datum": "2027-02-26",
    "platser": [
     "Vaggeryds Idrottshall"
    ],
    "serier": [
-    "DIV 4 NORRA",
     "Veteran Norra A"
    ],
-   "antal": 2,
+   "antal": 1,
    "matcher": [
     {
-     "datum": "2027-02-28",
-     "tid": "13:00",
-     "serie_id": "372-6633-0",
-     "serie": "DIV 4 NORRA",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 11",
-     "hemma": "Vaggeryds BTK B",
-     "borta": "Bruzaholms SK A",
-     "hemma_klubb": "Vaggeryds Bordtennisklubb",
-     "borta_klubb": "Bruzaholms Sportklubb",
-     "plats": "Vaggeryds Idrottshall",
-     "arrangor": "Vaggeryds Bordtennisklubb",
-     "arrangorer": [
-      "Vaggeryds Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7"
-    },
-    {
-     "datum": "2027-02-28",
+     "datum": "2027-02-26",
      "tid": "13:00",
      "serie_id": "372-6766-0",
      "serie": "Veteran Norra A",
@@ -1450,7 +1442,37 @@
    ]
   },
   {
-   "datum": "2027-03-21",
+   "datum": "2027-02-28",
+   "platser": [
+    "Vaggeryds Idrottshall"
+   ],
+   "serier": [
+    "DIV 4 NORRA"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2027-02-28",
+     "tid": "13:00",
+     "serie_id": "372-6633-0",
+     "serie": "DIV 4 NORRA",
+     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+     "omgang": "Round 11",
+     "hemma": "Vaggeryds BTK B",
+     "borta": "Bruzaholms SK A",
+     "hemma_klubb": "Vaggeryds Bordtennisklubb",
+     "borta_klubb": "Bruzaholms Sportklubb",
+     "plats": "Vaggeryds Idrottshall",
+     "arrangor": "Vaggeryds Bordtennisklubb",
+     "arrangorer": [
+      "Vaggeryds Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1105/2/7/7"
+    }
+   ]
+  },
+  {
+   "datum": "2027-03-19",
    "platser": [
     "Vaggeryds Idrottshall"
    ],
@@ -1460,7 +1482,7 @@
    "antal": 1,
    "matcher": [
     {
-     "datum": "2027-03-21",
+     "datum": "2027-03-19",
      "tid": "13:00",
      "serie_id": "372-6766-0",
      "serie": "Veteran Norra A",

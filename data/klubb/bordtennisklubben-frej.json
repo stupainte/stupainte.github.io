@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Frej"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-14T20:17:07Z",
+ "uppdaterad": "2026-12-17T10:48:22Z",
  "lag": [
   {
    "namn": "BTK Frej",
@@ -72,24 +72,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10763-1",
-   "serie": "P12 lag Kvalgrupp 1 (1) Group 2",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "Jämjö BTK",
-   "borta": "BTK Frej",
-   "hemma_klubb": "Jämjö Bordtennisklubb",
-   "borta_klubb": "Bordtennisklubben Frej",
-   "plats": "Hall 1",
-   "arrangor": "Eslövs AI Bordtennisklubb",
-   "arrangorer": [
-    "Eslövs AI Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "15:00",
@@ -1543,6 +1525,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-19",
+   "tid": "09:00",
+   "serie_id": "511-10763-1",
+   "serie": "P12 lag Kvalgrupp 1 (1) Group 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "Jämjö BTK",
+   "borta": "BTK Frej",
+   "hemma_klubb": "Jämjö Bordtennisklubb",
+   "borta_klubb": "Bordtennisklubben Frej",
+   "plats": "Hall 1",
+   "arrangor": "Eslövs AI Bordtennisklubb",
+   "arrangorer": [
+    "Eslövs AI Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-01-31",
    "tid": "13:00",
    "serie_id": "372-6761-0",
@@ -1781,40 +1783,40 @@
    "serie": "P12 lag Kvalgrupp 1 (1) Group 2",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Jämjö BTK",
-     "klubb": "Jämjö Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "BTK Frej",
+     "klubb": "Bordtennisklubben Frej",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
+     "matchpoang": 2,
+     "setdiff": "99–0"
     },
     {
      "placering": 2,
      "lag": "Mariedals IK",
      "klubb": "Mariedals Idrottsklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
+     "matchpoang": 2,
+     "setdiff": "99–0"
     },
     {
      "placering": 3,
-     "lag": "BTK Frej",
-     "klubb": "Bordtennisklubben Frej",
-     "spelade": 0,
+     "lag": "Jämjö BTK",
+     "klubb": "Jämjö Bordtennisklubb",
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 2,
      "matchpoang": 0,
-     "setdiff": "0–0"
+     "setdiff": "0–198"
     }
    ]
   },
