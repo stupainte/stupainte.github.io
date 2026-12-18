@@ -4,7 +4,7 @@
   "namn": "Kågeröds Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-17T10:48:22Z",
+ "uppdaterad": "2026-12-18T10:17:15Z",
  "lag": [
   {
    "namn": "Kågeröds BTK",
@@ -80,24 +80,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-17",
-   "tid": "19:15",
-   "serie_id": "513-7446-0",
-   "serie": "Division 5 Västra",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 7",
-   "hemma": "IFK Lund E2",
-   "borta": "Kågeröds BTK E",
-   "hemma_klubb": "IFK Lund Bordtennis",
-   "borta_klubb": "Kågeröds Bordtennisklubb",
-   "plats": "IFK-hallen, Centrala IP, Lund",
-   "arrangor": "IFK Lund Bordtennis",
-   "arrangorer": [
-    "IFK Lund Bordtennis"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1480/2/7/7"
-  },
   {
    "datum": "2027-01-13",
    "tid": "19:00",
@@ -2265,6 +2247,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1480/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-17",
+   "tid": "19:15",
+   "serie_id": "513-7446-0",
+   "serie": "Division 5 Västra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 7",
+   "hemma": "IFK Lund E2",
+   "borta": "Kågeröds BTK E",
+   "hemma_klubb": "IFK Lund Bordtennis",
+   "borta_klubb": "Kågeröds Bordtennisklubb",
+   "plats": "IFK-hallen, Centrala IP, Lund",
+   "arrangor": "IFK Lund Bordtennis",
+   "arrangorer": [
+    "IFK Lund Bordtennis"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1480/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -3000,6 +3002,17 @@
     },
     {
      "placering": 6,
+     "lag": "BTK Rekord C",
+     "klubb": "Bordtennisklubben Rekord",
+     "spelade": 7,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
      "lag": "BTK Rekord D",
      "klubb": "Bordtennisklubben Rekord",
      "spelade": 7,
@@ -3010,24 +3023,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 7,
-     "lag": "BTK Rekord C",
-     "klubb": "Bordtennisklubben Rekord",
-     "spelade": 6,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 8,
      "lag": "BTK Scania B",
      "klubb": "Bordtennisklubben Scania",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     }
@@ -3064,41 +3066,41 @@
     },
     {
      "placering": 3,
-     "lag": "IFK Lund E1",
+     "lag": "IFK Lund E2",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 5,
-     "vunna": 2,
+     "spelade": 6,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 3,
-     "matchpoang": 6,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "IFK Lund E2",
+     "lag": "IFK Lund E1",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
+     "forlorade": 4,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
      "placering": 5,
-     "lag": "Kågeröds BTK E",
-     "klubb": "Kågeröds Bordtennisklubb",
-     "spelade": 5,
+     "lag": "Klippans BTK B",
+     "klubb": "Klippans Bordtennisklubb",
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
      "placering": 6,
-     "lag": "BTK Scania C",
-     "klubb": "Bordtennisklubben Scania",
+     "lag": "Kågeröds BTK E",
+     "klubb": "Kågeröds Bordtennisklubb",
      "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
@@ -3108,13 +3110,13 @@
     },
     {
      "placering": 7,
-     "lag": "Klippans BTK B",
-     "klubb": "Klippans Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 0,
+     "lag": "BTK Scania C",
+     "klubb": "Bordtennisklubben Scania",
+     "spelade": 6,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 5,
-     "matchpoang": 1,
+     "matchpoang": 3,
      "setdiff": "0–0"
     }
    ]

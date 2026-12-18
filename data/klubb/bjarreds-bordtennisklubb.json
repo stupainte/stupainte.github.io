@@ -4,7 +4,7 @@
   "namn": "Bjärreds Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-17T10:48:22Z",
+ "uppdaterad": "2026-12-18T10:17:15Z",
  "lag": [
   {
    "namn": "Bjärreds BTK",
@@ -1747,6 +1747,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1148/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-16",
+   "tid": "19:00",
+   "serie_id": "513-7447-0",
+   "serie": "Division 5 Södra 1",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 7",
+   "hemma": "Bjärreds BTK B",
+   "borta": "Limhamns BTK B",
+   "hemma_klubb": "Bjärreds Bordtennisklubb",
+   "borta_klubb": "Limhamns Bordtennisklubb",
+   "plats": "Löddesnäshallen, Apotekarvägen 4, 237 32 Bjärred",
+   "arrangor": "Bjärreds Bordtennisklubb",
+   "arrangorer": [
+    "Bjärreds Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1481/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -2839,6 +2859,17 @@
     },
     {
      "placering": 2,
+     "lag": "Bjärreds BTK B",
+     "klubb": "Bjärreds Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Kvarnby AK B",
      "klubb": "Kvarnby Atletklubb",
      "spelade": 5,
@@ -2849,20 +2880,9 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 3,
+     "placering": 4,
      "lag": "Skurups BTK B",
      "klubb": "Skurups Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Bjärreds BTK B",
-     "klubb": "Bjärreds Bordtennisklubb",
      "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
@@ -2885,10 +2905,10 @@
      "placering": 6,
      "lag": "Limhamns BTK B",
      "klubb": "Limhamns Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     },

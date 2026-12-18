@@ -4,7 +4,7 @@
   "namn": "Bordtennisklubben Rekord"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-17T10:48:22Z",
+ "uppdaterad": "2026-12-18T10:17:15Z",
  "lag": [
   {
    "namn": "BTK Rekord",
@@ -120,24 +120,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-17",
-   "tid": "19:00",
-   "serie_id": "513-7453-0",
-   "serie": "Division 4 Västra",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 7",
-   "hemma": "BTK Scania B",
-   "borta": "BTK Rekord C",
-   "hemma_klubb": "Bordtennisklubben Scania",
-   "borta_klubb": "Bordtennisklubben Rekord",
-   "plats": "Puls Arena, Varggatan 17, Landskrona",
-   "arrangor": "Bordtennisklubben Scania",
-   "arrangorer": [
-    "Bordtennisklubben Scania"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1479/2/7/7"
-  },
   {
    "datum": "2026-12-20",
    "tid": "10:30",
@@ -2591,6 +2573,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1479/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-17",
+   "tid": "19:00",
+   "serie_id": "513-7453-0",
+   "serie": "Division 4 Västra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 7",
+   "hemma": "BTK Scania B",
+   "borta": "BTK Rekord C",
+   "hemma_klubb": "Bordtennisklubben Scania",
+   "borta_klubb": "Bordtennisklubben Rekord",
+   "plats": "Puls Arena, Varggatan 17, Landskrona",
+   "arrangor": "Bordtennisklubben Scania",
+   "arrangorer": [
+    "Bordtennisklubben Scania"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1479/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -4490,6 +4492,17 @@
     },
     {
      "placering": 6,
+     "lag": "BTK Rekord C",
+     "klubb": "Bordtennisklubben Rekord",
+     "spelade": 7,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 5,
+     "matchpoang": 5,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
      "lag": "BTK Rekord D",
      "klubb": "Bordtennisklubben Rekord",
      "spelade": 7,
@@ -4500,24 +4513,13 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 7,
-     "lag": "BTK Rekord C",
-     "klubb": "Bordtennisklubben Rekord",
-     "spelade": 6,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 8,
      "lag": "BTK Scania B",
      "klubb": "Bordtennisklubben Scania",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
+     "forlorade": 6,
      "matchpoang": 2,
      "setdiff": "0–0"
     }

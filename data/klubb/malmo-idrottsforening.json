@@ -4,7 +4,7 @@
   "namn": "Malmö Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-17T10:48:22Z",
+ "uppdaterad": "2026-12-18T10:17:15Z",
  "lag": [
   {
    "namn": "Malmö IF",
@@ -3759,6 +3759,26 @@
    "serie": "Division 4 Södra",
    "evenemang": "Skåneserier Senior herr/dam",
    "omgang": "Round 7",
+   "hemma": "IF Ale B",
+   "borta": "Malmö IF D",
+   "hemma_klubb": "Idrottsföreningen Ale",
+   "borta_klubb": "Malmö Idrottsförening",
+   "plats": "Idrottsvillan, Kåseberga",
+   "arrangor": "Idrottsföreningen Ale",
+   "arrangorer": [
+    "Idrottsföreningen Ale"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1478/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-15",
+   "tid": "19:00",
+   "serie_id": "513-7452-0",
+   "serie": "Division 4 Södra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 7",
    "hemma": "Malmö IF C",
    "borta": "Trelleborgs BTK D",
    "hemma_klubb": "Malmö Idrottsförening",
@@ -5727,6 +5747,17 @@
     },
     {
      "placering": 3,
+     "lag": "IF Ale B",
+     "klubb": "Idrottsföreningen Ale",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 6,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "Trelleborgs BTK D",
      "klubb": "Trelleborgs Bordtennisklubb",
      "spelade": 7,
@@ -5734,17 +5765,6 @@
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 8,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "IF Ale B",
-     "klubb": "Idrottsföreningen Ale",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
@@ -5773,11 +5793,11 @@
      "placering": 7,
      "lag": "Malmö IF D",
      "klubb": "Malmö Idrottsförening",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 2,
+     "forlorade": 5,
+     "matchpoang": 3,
      "setdiff": "0–0"
     },
     {
@@ -5813,6 +5833,17 @@
     },
     {
      "placering": 2,
+     "lag": "Bjärreds BTK B",
+     "klubb": "Bjärreds Bordtennisklubb",
+     "spelade": 6,
+     "vunna": 4,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 8,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Kvarnby AK B",
      "klubb": "Kvarnby Atletklubb",
      "spelade": 5,
@@ -5823,20 +5854,9 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 3,
+     "placering": 4,
      "lag": "Skurups BTK B",
      "klubb": "Skurups Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "Bjärreds BTK B",
-     "klubb": "Bjärreds Bordtennisklubb",
      "spelade": 5,
      "vunna": 3,
      "oavgjorda": 0,
@@ -5859,10 +5879,10 @@
      "placering": 6,
      "lag": "Limhamns BTK B",
      "klubb": "Limhamns Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 4,
+     "forlorade": 5,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
@@ -5890,11 +5910,11 @@
      "placering": 1,
      "lag": "IFK Lund E4",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 5,
-     "vunna": 5,
+     "spelade": 6,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
@@ -5923,10 +5943,10 @@
      "placering": 4,
      "lag": "Skurups BTK C",
      "klubb": "Skurups Bordtennisklubb",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },
