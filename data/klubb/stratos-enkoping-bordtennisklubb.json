@@ -4,7 +4,7 @@
   "namn": "Stratos Enköping Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "Stratos Enköping BTK",
@@ -3212,7 +3212,9 @@
      "arrangorer": [
       "Stratos Enköping Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2021/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2021/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-19",
@@ -3923,23 +3925,23 @@
    "serie": "F12 lag Kvalgrupp 2",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2021/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Vassunda IF",
-     "klubb": "Vassunda Idrottsförening",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Solna BTK",
+     "klubb": "Solna Bordtennisklubb",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Solna BTK",
-     "klubb": "Solna Bordtennisklubb",
+     "lag": "Vassunda IF",
+     "klubb": "Vassunda Idrottsförening",
      "spelade": 0,
      "vunna": 0,
      "oavgjorda": 0,
@@ -3962,10 +3964,10 @@
      "placering": 4,
      "lag": "Hammarby IF BTF",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 0,
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -5069,6 +5071,28 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Bålsta BTK uC",
+     "klubb": "Bålsta Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "Vassunda IF uA1",
+     "klubb": "Vassunda Idrottsförening",
+     "spelade": 2,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Sunnersta AIF uC2",
      "klubb": "Sunnersta Allmänna IF",
      "spelade": 3,
@@ -5076,28 +5100,6 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Bålsta BTK uC",
-     "klubb": "Bålsta Bordtennisklubb",
-     "spelade": 1,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Vassunda IF uA1",
-     "klubb": "Vassunda Idrottsförening",
-     "spelade": 1,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -5148,11 +5150,11 @@
      "placering": 8,
      "lag": "Sunnersta AIF uC1",
      "klubb": "Sunnersta Allmänna IF",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 3,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 2,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -5170,10 +5172,10 @@
      "placering": 10,
      "lag": "Bälinge IF uB",
      "klubb": "Bälinge Idrottsförening",
-     "spelade": 1,
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

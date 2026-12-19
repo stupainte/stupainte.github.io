@@ -4,7 +4,7 @@
   "namn": "Linköpings Pingisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "Linköpings PK",
@@ -288,24 +288,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10775-0",
-   "serie": "P14 lag Kvalgrupp 3",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "BTK Linné",
-   "borta": "Linköpings PK",
-   "hemma_klubb": "Bordtennisklubben Linné",
-   "borta_klubb": "Linköpings Pingisklubb",
-   "plats": "Hall 1",
-   "arrangor": "Askims Bordtennisklubb",
-   "arrangorer": [
-    "Askims Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "10:00",
@@ -6451,6 +6433,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1746/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "09:00",
+   "serie_id": "511-10775-0",
+   "serie": "P14 lag Kvalgrupp 3",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "BTK Linné",
+   "borta": "Linköpings PK",
+   "hemma_klubb": "Bordtennisklubben Linné",
+   "borta_klubb": "Linköpings Pingisklubb",
+   "plats": "Hall 1",
+   "arrangor": "Askims Bordtennisklubb",
+   "arrangorer": [
+    "Askims Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -8245,17 +8247,17 @@
    "serie": "P12 lag Kvalgrupp 2 (1) Group 2",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Västers BTK",
-     "klubb": "Västers Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Ulricehamns IF",
+     "klubb": "Ulricehamns Idrottsförening",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -8271,12 +8273,12 @@
     },
     {
      "placering": 3,
-     "lag": "Ulricehamns IF",
-     "klubb": "Ulricehamns Idrottsförening",
-     "spelade": 0,
+     "lag": "Västers BTK",
+     "klubb": "Västers Bordtennisklubb",
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -8287,49 +8289,49 @@
    "serie": "P14 lag Kvalgrupp 3",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
      "lag": "Askims BTK",
      "klubb": "Askims Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "BTK Linné",
-     "klubb": "Bordtennisklubben Linné",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Linköpings PK",
+     "klubb": "Linköpings Pingisklubb",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Stenungsunds BTF",
-     "klubb": "Stenungsunds Bordtennisförening",
-     "spelade": 0,
+     "lag": "BTK Linné",
+     "klubb": "Bordtennisklubben Linné",
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "Linköpings PK",
-     "klubb": "Linköpings Pingisklubb",
-     "spelade": 0,
+     "lag": "Stenungsunds BTF",
+     "klubb": "Stenungsunds Bordtennisförening",
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -9671,6 +9673,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Västers BTK V2",
+     "klubb": "Västers Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "IF Norcopensarna V4",
      "klubb": "Idrottsföreningen Norcopensarna",
      "spelade": 5,
@@ -9681,7 +9694,7 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
+     "placering": 3,
      "lag": "IF Norcopensarna V5",
      "klubb": "Idrottsföreningen Norcopensarna",
      "spelade": 5,
@@ -9692,25 +9705,14 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 3,
-     "lag": "Västers BTK V2",
-     "klubb": "Västers Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 1,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 4,
      "lag": "Västers BTK V1",
      "klubb": "Västers Bordtennisklubb",
-     "spelade": 4,
+     "spelade": 5,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 4,
+     "forlorade": 4,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {

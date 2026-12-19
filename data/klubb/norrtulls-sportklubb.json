@@ -4,7 +4,7 @@
   "namn": "Norrtulls Sportklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "Norrtulls SK",
@@ -161,24 +161,6 @@
     "IFK Österåkers Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "13:00",
-   "serie_id": "511-10791-0",
-   "serie": "HJ18 lag Kvalgrupp 2",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "Norrtulls SK",
-   "borta": "Ängby SK: 2",
-   "hemma_klubb": "Norrtulls Sportklubb",
-   "borta_klubb": "Ängby Sportklubb",
-   "plats": "Hall 1",
-   "arrangor": "Ängby Sportklubb",
-   "arrangorer": [
-    "Ängby Sportklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2035/2/7/7"
   },
   {
    "datum": "2026-12-19",
@@ -3736,6 +3718,26 @@
   },
   {
    "datum": "2026-12-19",
+   "tid": "13:00",
+   "serie_id": "511-10791-0",
+   "serie": "HJ18 lag Kvalgrupp 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "Norrtulls SK",
+   "borta": "Ängby SK: 2",
+   "hemma_klubb": "Norrtulls Sportklubb",
+   "borta_klubb": "Ängby Sportklubb",
+   "plats": "Hall 1",
+   "arrangor": "Ängby Sportklubb",
+   "arrangorer": [
+    "Ängby Sportklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2035/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-19",
    "tid": "15:00",
    "serie_id": "511-10771-1",
    "serie": "P12 lag Kvalgrupp 4 (1) Group 2",
@@ -4664,29 +4666,29 @@
    "serie": "HJ18 lag Kvalgrupp 2",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2035/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Norrtulls SK",
-     "klubb": "Norrtulls Sportklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Ängby SK: 2",
+     "klubb": "Ängby Sportklubb",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
+     "matchpoang": 2,
+     "setdiff": "99–0"
     },
     {
      "placering": 2,
-     "lag": "Ängby SK: 2",
-     "klubb": "Ängby Sportklubb",
-     "spelade": 0,
+     "lag": "Norrtulls SK",
+     "klubb": "Norrtulls Sportklubb",
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
-     "setdiff": "0–0"
+     "setdiff": "0–99"
     }
    ]
   },
@@ -4779,17 +4781,17 @@
    "serie": "P14 lag Kvalgrupp 4 (1) Group 2",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
      "lag": "KFUM Stocksund IA",
      "klubb": "KFUM Stocksund IA",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -4807,10 +4809,10 @@
      "placering": 3,
      "lag": "Hammarby IF BTF: 2",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 0,
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

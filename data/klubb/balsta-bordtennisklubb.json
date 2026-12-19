@@ -4,7 +4,7 @@
   "namn": "Bålsta Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "Bålsta BTK A",
@@ -1149,6 +1149,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-12",
+   "tid": "14:00",
+   "serie_id": "648-11412-0",
+   "serie": "Ungdom U-serie Div 3",
+   "evenemang": "NÖS Ungdomsserie 26/27",
+   "omgang": "Round 3",
+   "hemma": "Sunnersta AIF uC1",
+   "borta": "Bålsta BTK uC",
+   "hemma_klubb": "Sunnersta Allmänna IF",
+   "borta_klubb": "Bålsta Bordtennisklubb",
+   "plats": "Svandammshallen",
+   "arrangor": "Sunnersta Allmänna IF",
+   "arrangorer": [
+    "Sunnersta Allmänna IF"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/648/2114/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2026-12-13",
    "tid": "10:00",
    "serie_id": "435-6117-0",
@@ -1652,6 +1672,28 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Bålsta BTK uC",
+     "klubb": "Bålsta Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "Vassunda IF uA1",
+     "klubb": "Vassunda Idrottsförening",
+     "spelade": 2,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
      "lag": "Sunnersta AIF uC2",
      "klubb": "Sunnersta Allmänna IF",
      "spelade": 3,
@@ -1659,28 +1701,6 @@
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Bålsta BTK uC",
-     "klubb": "Bålsta Bordtennisklubb",
-     "spelade": 1,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Vassunda IF uA1",
-     "klubb": "Vassunda Idrottsförening",
-     "spelade": 1,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -1731,11 +1751,11 @@
      "placering": 8,
      "lag": "Sunnersta AIF uC1",
      "klubb": "Sunnersta Allmänna IF",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 3,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 2,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -1753,10 +1773,10 @@
      "placering": 10,
      "lag": "Bälinge IF uB",
      "klubb": "Bälinge Idrottsförening",
-     "spelade": 1,
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 2,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

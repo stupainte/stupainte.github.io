@@ -4,7 +4,7 @@
   "namn": "Simon Sportklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "Simon SK-A1",
@@ -692,6 +692,27 @@
    "serie": "Division 5",
    "evenemang": "Örebro Läns Distriktsserier 2026/2027",
    "omgang": "Round 9",
+   "hemma": "AGA BTK-C",
+   "borta": "Simon SK-A2",
+   "hemma_klubb": "Aga Bordtennisklubb",
+   "borta_klubb": "Simon Sportklubb",
+   "plats": "AGA BTK",
+   "arrangor": "Örebro Läns Bordtennisförbund / Aga Bordtennisklubb",
+   "arrangorer": [
+    "Örebro Läns Bordtennisförbund",
+    "Aga Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/460/1060/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-10",
+   "tid": "18:00",
+   "serie_id": "460-8125-0",
+   "serie": "Division 5",
+   "evenemang": "Örebro Läns Distriktsserier 2026/2027",
+   "omgang": "Round 9",
    "hemma": "Storå BTK-C",
    "borta": "Simon SK-A1",
    "hemma_klubb": "Storå Bordtennisklubb",
@@ -1074,15 +1095,26 @@
      "placering": 8,
      "lag": "AGA BTK-C",
      "klubb": "Aga Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 3,
+     "forlorade": 6,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 9,
+     "lag": "Simon SK-A2",
+     "klubb": "Simon Sportklubb",
+     "spelade": 7,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 6,
+     "matchpoang": 3,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 10,
      "lag": "BTK Safir-D1",
      "klubb": "Bordtennisklubben Safir",
      "spelade": 9,
@@ -1090,17 +1122,6 @@
      "oavgjorda": 0,
      "forlorade": 8,
      "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 10,
-     "lag": "Simon SK-A2",
-     "klubb": "Simon Sportklubb",
-     "spelade": 6,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 2,
      "setdiff": "0–0"
     }
    ]

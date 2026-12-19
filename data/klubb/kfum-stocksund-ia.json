@@ -4,7 +4,7 @@
   "namn": "KFUM Stocksund IA"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-16T15:06:41Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "KFUM Stocksund",
@@ -104,24 +104,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10776-1",
-   "serie": "P14 lag Kvalgrupp 4 (1) Group 2",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "KFUM Stocksund IA",
-   "borta": "Hammarby IF BTF: 2",
-   "hemma_klubb": "KFUM Stocksund IA",
-   "borta_klubb": "Hammarby IF Bordtennisförening",
-   "plats": "Hall 1",
-   "arrangor": "IFK Österåkers Bordtennisklubb",
-   "arrangorer": [
-    "IFK Österåkers Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "12:00",
@@ -2555,6 +2537,26 @@
    "borta_poang": 2
   },
   {
+   "datum": "2026-12-19",
+   "tid": "09:00",
+   "serie_id": "511-10776-1",
+   "serie": "P14 lag Kvalgrupp 4 (1) Group 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "KFUM Stocksund IA",
+   "borta": "Hammarby IF BTF: 2",
+   "hemma_klubb": "KFUM Stocksund IA",
+   "borta_klubb": "Hammarby IF Bordtennisförening",
+   "plats": "Hall 1",
+   "arrangor": "IFK Österåkers Bordtennisklubb",
+   "arrangorer": [
+    "IFK Österåkers Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-02-04",
    "tid": "19:15",
    "serie_id": "464-8289-0",
@@ -3269,17 +3271,17 @@
    "serie": "P14 lag Kvalgrupp 4 (1) Group 2",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
      "lag": "KFUM Stocksund IA",
      "klubb": "KFUM Stocksund IA",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -3297,10 +3299,10 @@
      "placering": 3,
      "lag": "Hammarby IF BTF: 2",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 0,
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

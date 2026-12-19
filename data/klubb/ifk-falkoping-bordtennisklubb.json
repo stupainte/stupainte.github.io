@@ -4,7 +4,7 @@
   "namn": "IFK Falköping Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "IFK Falköping BTK",
@@ -88,24 +88,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10767-0",
-   "serie": "P12 lag Kvalgrupp 2 (1)",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "IFK Falköping BTK",
-   "borta": "KFUM Jönköping",
-   "hemma_klubb": "IFK Falköping Bordtennisklubb",
-   "borta_klubb": "KFUM Jönköping",
-   "plats": "Hall 1",
-   "arrangor": "KFUM Jönköping",
-   "arrangorer": [
-    "KFUM Jönköping"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "12:00",
@@ -1981,6 +1963,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-19",
+   "tid": "09:00",
+   "serie_id": "511-10767-0",
+   "serie": "P12 lag Kvalgrupp 2 (1)",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "IFK Falköping BTK",
+   "borta": "KFUM Jönköping",
+   "hemma_klubb": "IFK Falköping Bordtennisklubb",
+   "borta_klubb": "KFUM Jönköping",
+   "plats": "Hall 1",
+   "arrangor": "KFUM Jönköping",
+   "arrangorer": [
+    "KFUM Jönköping"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-01-05",
    "tid": "18:00",
    "serie_id": "367-6440-0",
@@ -2631,17 +2633,17 @@
    "serie": "P12 lag Kvalgrupp 2 (1)",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
      "lag": "IFK Falköping BTK",
      "klubb": "IFK Falköping Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -2659,10 +2661,10 @@
      "placering": 3,
      "lag": "KFUM Jönköping",
      "klubb": "KFUM Jönköping",
-     "spelade": 0,
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

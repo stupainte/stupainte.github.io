@@ -4,7 +4,7 @@
   "namn": "Halmstad Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "HBTKG3/Oskarström",
@@ -293,24 +293,6 @@
     "Malmö Idrottsförening"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2027/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "12:00",
-   "serie_id": "511-10763-0",
-   "serie": "P12 lag Kvalgrupp 1 (1)",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 2",
-   "hemma": "Halmstad BTK",
-   "borta": "Trelleborgs BTK",
-   "hemma_klubb": "Halmstad Bordtennisklubb",
-   "borta_klubb": "Trelleborgs Bordtennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "Eslövs AI Bordtennisklubb",
-   "arrangorer": [
-    "Eslövs AI Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7"
   },
   {
    "datum": "2026-12-19",
@@ -4384,6 +4366,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1118/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 3
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "12:00",
+   "serie_id": "511-10763-0",
+   "serie": "P12 lag Kvalgrupp 1 (1)",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 2",
+   "hemma": "Halmstad BTK",
+   "borta": "Trelleborgs BTK",
+   "hemma_klubb": "Halmstad Bordtennisklubb",
+   "borta_klubb": "Trelleborgs Bordtennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "Eslövs AI Bordtennisklubb",
+   "arrangorer": [
+    "Eslövs AI Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -6602,40 +6604,40 @@
    "serie": "P12 lag Kvalgrupp 1 (1)",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Trelleborgs BTK",
-     "klubb": "Trelleborgs Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Eslövs AI BTK",
+     "klubb": "Eslövs AI Bordtennisklubb",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
+     "matchpoang": 2,
+     "setdiff": "99–0"
     },
     {
      "placering": 2,
      "lag": "Halmstad BTK",
      "klubb": "Halmstad Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
+     "matchpoang": 2,
+     "setdiff": "99–0"
     },
     {
      "placering": 3,
-     "lag": "Eslövs AI BTK",
-     "klubb": "Eslövs AI Bordtennisklubb",
-     "spelade": 0,
+     "lag": "Trelleborgs BTK",
+     "klubb": "Trelleborgs Bordtennisklubb",
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 2,
      "matchpoang": 0,
-     "setdiff": "0–0"
+     "setdiff": "0–198"
     }
    ]
   },

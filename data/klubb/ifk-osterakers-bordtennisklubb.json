@@ -4,7 +4,7 @@
   "namn": "IFK Österåkers Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "IFK Österåkers BTK",
@@ -5613,7 +5613,9 @@
      "arrangorer": [
       "IFK Österåkers Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-19",
@@ -5631,7 +5633,9 @@
      "arrangorer": [
       "IFK Österåkers Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-19",
@@ -7345,17 +7349,17 @@
    "serie": "P14 lag Kvalgrupp 4 (1)",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Hammarby IF BTF: 3",
-     "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Ängby SK: 2",
+     "klubb": "Ängby Sportklubb",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -7371,12 +7375,12 @@
     },
     {
      "placering": 3,
-     "lag": "Ängby SK: 2",
-     "klubb": "Ängby Sportklubb",
-     "spelade": 0,
+     "lag": "Hammarby IF BTF: 3",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

@@ -4,7 +4,7 @@
   "namn": "Askims Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "Askims BTK",
@@ -112,24 +112,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10775-0",
-   "serie": "P14 lag Kvalgrupp 3",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "Askims BTK",
-   "borta": "Stenungsunds BTF",
-   "hemma_klubb": "Askims Bordtennisklubb",
-   "borta_klubb": "Stenungsunds Bordtennisförening",
-   "plats": "Hall 1",
-   "arrangor": "Askims Bordtennisklubb",
-   "arrangorer": [
-    "Askims Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "13:00",
@@ -2157,6 +2139,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-19",
+   "tid": "09:00",
+   "serie_id": "511-10775-0",
+   "serie": "P14 lag Kvalgrupp 3",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "Askims BTK",
+   "borta": "Stenungsunds BTF",
+   "hemma_klubb": "Askims Bordtennisklubb",
+   "borta_klubb": "Stenungsunds Bordtennisförening",
+   "plats": "Hall 1",
+   "arrangor": "Askims Bordtennisklubb",
+   "arrangorer": [
+    "Askims Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-02-14",
    "tid": "15:00",
    "serie_id": "417-5771-0",
@@ -2204,7 +2206,9 @@
      "arrangorer": [
       "Askims Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-19",
@@ -2222,7 +2226,9 @@
      "arrangorer": [
       "Askims Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-19",
@@ -3688,49 +3694,49 @@
    "serie": "P14 lag Kvalgrupp 3",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2028/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
      "lag": "Askims BTK",
      "klubb": "Askims Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "BTK Linné",
-     "klubb": "Bordtennisklubben Linné",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Linköpings PK",
+     "klubb": "Linköpings Pingisklubb",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Stenungsunds BTF",
-     "klubb": "Stenungsunds Bordtennisförening",
-     "spelade": 0,
+     "lag": "BTK Linné",
+     "klubb": "Bordtennisklubben Linné",
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     },
     {
      "placering": 4,
-     "lag": "Linköpings PK",
-     "klubb": "Linköpings Pingisklubb",
-     "spelade": 0,
+     "lag": "Stenungsunds BTF",
+     "klubb": "Stenungsunds Bordtennisförening",
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

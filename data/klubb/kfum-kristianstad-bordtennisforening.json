@@ -4,7 +4,7 @@
   "namn": "KFUM Kristianstad Bordtennisförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-17T10:48:22Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "KFUM Kristianstad BTF",
@@ -88,42 +88,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-18",
-   "tid": "19:00",
-   "serie_id": "513-7449-0",
-   "serie": "Division 5 Nordöstra",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 7",
-   "hemma": "KFUM Kristianstad BTF D",
-   "borta": "Bjärnums BTK",
-   "hemma_klubb": "KFUM Kristianstad Bordtennisförening",
-   "borta_klubb": "Bjärnums Bordtennisklubb",
-   "plats": "Bordtennishallen i Kristianstad Arena",
-   "arrangor": "KFUM Kristianstad Bordtennisförening",
-   "arrangorer": [
-    "KFUM Kristianstad Bordtennisförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1483/2/7/7"
-  },
-  {
-   "datum": "2026-12-18",
-   "tid": "19:00",
-   "serie_id": "513-7451-0",
-   "serie": "Division 4 Nordöstra (1)",
-   "evenemang": "Skåneserier Senior herr/dam",
-   "omgang": "Round 7",
-   "hemma": "KFUM Kristianstad BTF B",
-   "borta": "Degeberga GoIF B",
-   "hemma_klubb": "KFUM Kristianstad Bordtennisförening",
-   "borta_klubb": "Degeberga Gymnastik O IF",
-   "plats": "Bordtennishallen i Kristianstad Arena",
-   "arrangor": "KFUM Kristianstad Bordtennisförening",
-   "arrangorer": [
-    "KFUM Kristianstad Bordtennisförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1477/2/7/7"
-  },
   {
    "datum": "2027-01-12",
    "tid": "19:00",
@@ -1931,58 +1895,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1477/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-18",
+   "tid": "19:00",
+   "serie_id": "513-7449-0",
+   "serie": "Division 5 Nordöstra",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 7",
+   "hemma": "KFUM Kristianstad BTF D",
+   "borta": "Bjärnums BTK",
+   "hemma_klubb": "KFUM Kristianstad Bordtennisförening",
+   "borta_klubb": "Bjärnums Bordtennisklubb",
+   "plats": "Bordtennishallen i Kristianstad Arena",
+   "arrangor": "KFUM Kristianstad Bordtennisförening",
+   "arrangorer": [
+    "KFUM Kristianstad Bordtennisförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1483/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-18",
-   "platser": [
-    "Bordtennishallen i Kristianstad Arena"
-   ],
-   "serier": [
-    "Division 4 Nordöstra (1)",
-    "Division 5 Nordöstra"
-   ],
-   "antal": 2,
-   "matcher": [
-    {
-     "datum": "2026-12-18",
-     "tid": "19:00",
-     "serie_id": "513-7451-0",
-     "serie": "Division 4 Nordöstra (1)",
-     "evenemang": "Skåneserier Senior herr/dam",
-     "omgang": "Round 7",
-     "hemma": "KFUM Kristianstad BTF B",
-     "borta": "Degeberga GoIF B",
-     "hemma_klubb": "KFUM Kristianstad Bordtennisförening",
-     "borta_klubb": "Degeberga Gymnastik O IF",
-     "plats": "Bordtennishallen i Kristianstad Arena",
-     "arrangor": "KFUM Kristianstad Bordtennisförening",
-     "arrangorer": [
-      "KFUM Kristianstad Bordtennisförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1477/2/7/7"
-    },
-    {
-     "datum": "2026-12-18",
-     "tid": "19:00",
-     "serie_id": "513-7449-0",
-     "serie": "Division 5 Nordöstra",
-     "evenemang": "Skåneserier Senior herr/dam",
-     "omgang": "Round 7",
-     "hemma": "KFUM Kristianstad BTF D",
-     "borta": "Bjärnums BTK",
-     "hemma_klubb": "KFUM Kristianstad Bordtennisförening",
-     "borta_klubb": "Bjärnums Bordtennisklubb",
-     "plats": "Bordtennishallen i Kristianstad Arena",
-     "arrangor": "KFUM Kristianstad Bordtennisförening",
-     "arrangorer": [
-      "KFUM Kristianstad Bordtennisförening"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1483/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-15",
    "platser": [
@@ -3229,17 +3164,6 @@
     },
     {
      "placering": 2,
-     "lag": "Verums GoIF",
-     "klubb": "Verums Gymnastik O IF",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
      "lag": "KFUM Kristianstad BTF D",
      "klubb": "KFUM Kristianstad Bordtennisförening",
      "spelade": 6,
@@ -3247,6 +3171,17 @@
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Verums GoIF",
+     "klubb": "Verums Gymnastik O IF",
+     "spelade": 5,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -3262,23 +3197,23 @@
     },
     {
      "placering": 5,
-     "lag": "Bjärnums BTK",
-     "klubb": "Bjärnums Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
      "lag": "Hylta GF",
      "klubb": "Hylta Gymnastikförening",
      "spelade": 4,
      "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 2,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Bjärnums BTK",
+     "klubb": "Bjärnums Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 3,
      "matchpoang": 4,
      "setdiff": "0–0"
     },

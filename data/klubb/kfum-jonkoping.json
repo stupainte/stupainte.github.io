@@ -4,7 +4,7 @@
   "namn": "KFUM Jönköping"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-16T00:03:20Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": " KFUM Jönköping IA G",
@@ -144,24 +144,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10767-0",
-   "serie": "P12 lag Kvalgrupp 2 (1)",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "IFK Falköping BTK",
-   "borta": "KFUM Jönköping",
-   "hemma_klubb": "IFK Falköping Bordtennisklubb",
-   "borta_klubb": "KFUM Jönköping",
-   "plats": "Hall 1",
-   "arrangor": "KFUM Jönköping",
-   "arrangorer": [
-    "KFUM Jönköping"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "15:00",
@@ -3356,6 +3338,26 @@
    "borta_poang": 1
   },
   {
+   "datum": "2026-12-19",
+   "tid": "09:00",
+   "serie_id": "511-10767-0",
+   "serie": "P12 lag Kvalgrupp 2 (1)",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "IFK Falköping BTK",
+   "borta": "KFUM Jönköping",
+   "hemma_klubb": "IFK Falköping Bordtennisklubb",
+   "borta_klubb": "KFUM Jönköping",
+   "plats": "Hall 1",
+   "arrangor": "KFUM Jönköping",
+   "arrangorer": [
+    "KFUM Jönköping"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-01-17",
    "tid": "13:00",
    "serie_id": "372-6760-0",
@@ -3424,7 +3426,9 @@
      "arrangorer": [
       "KFUM Jönköping"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
+     "hemma_poang": 2,
+     "borta_poang": 0
     },
     {
      "datum": "2026-12-19",
@@ -3442,7 +3446,9 @@
      "arrangorer": [
       "KFUM Jönköping"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     },
     {
      "datum": "2026-12-19",
@@ -4745,17 +4751,17 @@
    "serie": "P12 lag Kvalgrupp 2 (1)",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
      "lag": "IFK Falköping BTK",
      "klubb": "IFK Falköping Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
@@ -4773,10 +4779,10 @@
      "placering": 3,
      "lag": "KFUM Jönköping",
      "klubb": "KFUM Jönköping",
-     "spelade": 0,
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -5267,11 +5273,11 @@
      "placering": 1,
      "lag": "Tranås BTK 1",
      "klubb": "Tranås Bordtennisklubb",
-     "spelade": 3,
-     "vunna": 2,
+     "spelade": 4,
+     "vunna": 3,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 5,
+     "matchpoang": 7,
      "setdiff": "0–0"
     },
     {
@@ -5300,10 +5306,10 @@
      "placering": 4,
      "lag": "Tranås BTK 2",
      "klubb": "Tranås Bordtennisklubb",
-     "spelade": 3,
+     "spelade": 4,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 3,
      "setdiff": "0–0"
     },

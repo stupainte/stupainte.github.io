@@ -4,7 +4,7 @@
   "namn": "Solna Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "Silly Smashers",
@@ -136,24 +136,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10762-0",
-   "serie": "F12 lag Kvalgrupp 2",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "Solna BTK",
-   "borta": "Hammarby IF BTF",
-   "hemma_klubb": "Solna Bordtennisklubb",
-   "borta_klubb": "Hammarby IF Bordtennisförening",
-   "plats": "Hall 1",
-   "arrangor": "Stratos Enköping Bordtennisklubb",
-   "arrangorer": [
-    "Stratos Enköping Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2021/2/7/7"
-  },
   {
    "datum": "2026-12-19",
    "tid": "09:00",
@@ -3207,6 +3189,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1590/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "09:00",
+   "serie_id": "511-10762-0",
+   "serie": "F12 lag Kvalgrupp 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "Solna BTK",
+   "borta": "Hammarby IF BTF",
+   "hemma_klubb": "Solna Bordtennisklubb",
+   "borta_klubb": "Hammarby IF Bordtennisförening",
+   "plats": "Hall 1",
+   "arrangor": "Stratos Enköping Bordtennisklubb",
+   "arrangorer": [
+    "Stratos Enköping Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2021/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -4111,23 +4113,23 @@
    "serie": "F12 lag Kvalgrupp 2",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2021/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Vassunda IF",
-     "klubb": "Vassunda Idrottsförening",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Solna BTK",
+     "klubb": "Solna Bordtennisklubb",
+     "spelade": 1,
+     "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Solna BTK",
-     "klubb": "Solna Bordtennisklubb",
+     "lag": "Vassunda IF",
+     "klubb": "Vassunda Idrottsförening",
      "spelade": 0,
      "vunna": 0,
      "oavgjorda": 0,
@@ -4150,10 +4152,10 @@
      "placering": 4,
      "lag": "Hammarby IF BTF",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 0,
+     "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

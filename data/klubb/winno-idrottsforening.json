@@ -4,7 +4,7 @@
   "namn": "Winnö Idrottsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-17T10:48:22Z",
+ "uppdaterad": "2026-12-19T09:50:16Z",
  "lag": [
   {
    "namn": "Winnö IF A",
@@ -32,6 +32,24 @@
   }
  ],
  "kommande": [
+  {
+   "datum": "2026-12-29",
+   "tid": "19:15",
+   "serie_id": "513-7451-0",
+   "serie": "Division 4 Nordöstra (1)",
+   "evenemang": "Skåneserier Senior herr/dam",
+   "omgang": "Round 6",
+   "hemma": "Winnö IF A",
+   "borta": "Degeberga GoIF B",
+   "hemma_klubb": "Winnö Idrottsförening",
+   "borta_klubb": "Degeberga Gymnastik O IF",
+   "plats": "Färlövs skola",
+   "arrangor": "Winnö Idrottsförening",
+   "arrangorer": [
+    "Winnö Idrottsförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1477/2/7/7"
+  },
   {
    "datum": "2027-01-12",
    "tid": "19:00",
@@ -547,6 +565,36 @@
  ],
  "arrangerar": [
   {
+   "datum": "2026-12-29",
+   "platser": [
+    "Färlövs skola"
+   ],
+   "serier": [
+    "Division 4 Nordöstra (1)"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2026-12-29",
+     "tid": "19:15",
+     "serie_id": "513-7451-0",
+     "serie": "Division 4 Nordöstra (1)",
+     "evenemang": "Skåneserier Senior herr/dam",
+     "omgang": "Round 6",
+     "hemma": "Winnö IF A",
+     "borta": "Degeberga GoIF B",
+     "hemma_klubb": "Winnö Idrottsförening",
+     "borta_klubb": "Degeberga Gymnastik O IF",
+     "plats": "Färlövs skola",
+     "arrangor": "Winnö Idrottsförening",
+     "arrangorer": [
+      "Winnö Idrottsförening"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/513/1477/2/7/7"
+    }
+   ]
+  },
+  {
    "datum": "2027-01-12",
    "platser": [
     "Färlövs skola"
@@ -958,17 +1006,6 @@
     },
     {
      "placering": 2,
-     "lag": "Verums GoIF",
-     "klubb": "Verums Gymnastik O IF",
-     "spelade": 5,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
      "lag": "KFUM Kristianstad BTF D",
      "klubb": "KFUM Kristianstad Bordtennisförening",
      "spelade": 6,
@@ -976,6 +1013,17 @@
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Verums GoIF",
+     "klubb": "Verums Gymnastik O IF",
+     "spelade": 5,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 6,
      "setdiff": "0–0"
     },
     {
@@ -991,23 +1039,23 @@
     },
     {
      "placering": 5,
-     "lag": "Bjärnums BTK",
-     "klubb": "Bjärnums Bordtennisklubb",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 6,
      "lag": "Hylta GF",
      "klubb": "Hylta Gymnastikförening",
      "spelade": 4,
      "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 2,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
+     "lag": "Bjärnums BTK",
+     "klubb": "Bjärnums Bordtennisklubb",
+     "spelade": 5,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 3,
      "matchpoang": 4,
      "setdiff": "0–0"
     },
