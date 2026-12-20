@@ -4,7 +4,7 @@
   "namn": "Eslövs AI Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-19T09:50:16Z",
+ "uppdaterad": "2026-12-20T09:56:17Z",
  "lag": [
   {
    "namn": "Eslövs AI BTK",
@@ -26,6 +26,14 @@
    "namn": "Eslövs AI BTK",
    "serie": {
     "namn": "P12 lag Kvalgrupp 1 (1)"
+   },
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com"
+  },
+  {
+   "namn": "Eslövs AI BTK",
+   "serie": {
+    "namn": "P12 lag Kvalgrupp 1 (2) Knockout"
    },
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
@@ -104,96 +112,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10784-0",
-   "serie": "HJ18 lag Kvalgrupp 3",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "Eslövs AI BTK: 2",
-   "borta": "Lyckeby BTK",
-   "hemma_klubb": "Eslövs AI Bordtennisklubb",
-   "borta_klubb": "Lyckeby Bordtennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "Trelleborgs Bordtennisklubb",
-   "arrangorer": [
-    "Trelleborgs Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2036/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "13:00",
-   "serie_id": "511-10784-0",
-   "serie": "HJ18 lag Kvalgrupp 3",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 2",
-   "hemma": "Trelleborgs BTK",
-   "borta": "Eslövs AI BTK: 2",
-   "hemma_klubb": "Trelleborgs Bordtennisklubb",
-   "borta_klubb": "Eslövs AI Bordtennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "Trelleborgs Bordtennisklubb",
-   "arrangorer": [
-    "Trelleborgs Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2036/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "13:00",
-   "serie_id": "511-10779-0",
-   "serie": "P16 lag Kvalgrupp 2",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 2",
-   "hemma": "BTK Linné",
-   "borta": "Eslövs AI BTK",
-   "hemma_klubb": "Bordtennisklubben Linné",
-   "borta_klubb": "Eslövs AI Bordtennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "Bordtennisklubben Linné",
-   "arrangorer": [
-    "Bordtennisklubben Linné"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2031/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "15:00",
-   "serie_id": "511-10763-0",
-   "serie": "P12 lag Kvalgrupp 1 (1)",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 3",
-   "hemma": "Eslövs AI BTK",
-   "borta": "Halmstad BTK",
-   "hemma_klubb": "Eslövs AI Bordtennisklubb",
-   "borta_klubb": "Halmstad Bordtennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "Eslövs AI Bordtennisklubb",
-   "arrangorer": [
-    "Eslövs AI Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "16:00",
-   "serie_id": "511-10779-0",
-   "serie": "P16 lag Kvalgrupp 2",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 3",
-   "hemma": "Eslövs AI BTK",
-   "borta": "IFK Lund Bordtennis",
-   "hemma_klubb": "Eslövs AI Bordtennisklubb",
-   "borta_klubb": "IFK Lund Bordtennis",
-   "plats": "Hall 1",
-   "arrangor": "Bordtennisklubben Linné",
-   "arrangorer": [
-    "Bordtennisklubben Linné"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2031/2/7/7"
-  },
   {
    "datum": "2027-01-12",
    "tid": "18:00",
@@ -843,6 +761,24 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1119/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "511-10764-0",
+   "serie": "P12 lag Kvalgrupp 1 (2) Knockout",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Final",
+   "hemma": "Eslövs AI BTK",
+   "borta": "BTK Frej",
+   "hemma_klubb": "Eslövs AI Bordtennisklubb",
+   "borta_klubb": "Bordtennisklubben Frej",
+   "plats": null,
+   "arrangor": null,
+   "arrangorer": [],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   },
   {
    "datum": "2026-04-06",
@@ -1706,138 +1642,69 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
    "hemma_poang": 0,
    "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "13:00",
+   "serie_id": "511-10779-0",
+   "serie": "P16 lag Kvalgrupp 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 2",
+   "hemma": "BTK Linné",
+   "borta": "Eslövs AI BTK",
+   "hemma_klubb": "Bordtennisklubben Linné",
+   "borta_klubb": "Eslövs AI Bordtennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "Bordtennisklubben Linné",
+   "arrangorer": [
+    "Bordtennisklubben Linné"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2031/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "15:00",
+   "serie_id": "511-10763-0",
+   "serie": "P12 lag Kvalgrupp 1 (1)",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 3",
+   "hemma": "Eslövs AI BTK",
+   "borta": "Halmstad BTK",
+   "hemma_klubb": "Eslövs AI Bordtennisklubb",
+   "borta_klubb": "Halmstad Bordtennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "Eslövs AI Bordtennisklubb",
+   "arrangorer": [
+    "Eslövs AI Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "16:00",
+   "serie_id": "511-10779-0",
+   "serie": "P16 lag Kvalgrupp 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 3",
+   "hemma": "Eslövs AI BTK",
+   "borta": "IFK Lund Bordtennis",
+   "hemma_klubb": "Eslövs AI Bordtennisklubb",
+   "borta_klubb": "IFK Lund Bordtennis",
+   "plats": "Hall 1",
+   "arrangor": "Bordtennisklubben Linné",
+   "arrangorer": [
+    "Bordtennisklubben Linné"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2031/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-19",
-   "platser": [
-    "Hall 1"
-   ],
-   "serier": [
-    "P12 lag Kvalgrupp 1 (1)",
-    "P12 lag Kvalgrupp 1 (1) Group 2"
-   ],
-   "antal": 6,
-   "matcher": [
-    {
-     "datum": "2026-12-19",
-     "tid": "09:00",
-     "serie_id": "511-10763-0",
-     "serie": "P12 lag Kvalgrupp 1 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 1",
-     "hemma": "Trelleborgs BTK",
-     "borta": "Eslövs AI BTK",
-     "hemma_klubb": "Trelleborgs Bordtennisklubb",
-     "borta_klubb": "Eslövs AI Bordtennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "Eslövs AI Bordtennisklubb",
-     "arrangorer": [
-      "Eslövs AI Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "09:00",
-     "serie_id": "511-10763-1",
-     "serie": "P12 lag Kvalgrupp 1 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 1",
-     "hemma": "Jämjö BTK",
-     "borta": "BTK Frej",
-     "hemma_klubb": "Jämjö Bordtennisklubb",
-     "borta_klubb": "Bordtennisklubben Frej",
-     "plats": "Hall 1",
-     "arrangor": "Eslövs AI Bordtennisklubb",
-     "arrangorer": [
-      "Eslövs AI Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "12:00",
-     "serie_id": "511-10763-0",
-     "serie": "P12 lag Kvalgrupp 1 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 2",
-     "hemma": "Halmstad BTK",
-     "borta": "Trelleborgs BTK",
-     "hemma_klubb": "Halmstad Bordtennisklubb",
-     "borta_klubb": "Trelleborgs Bordtennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "Eslövs AI Bordtennisklubb",
-     "arrangorer": [
-      "Eslövs AI Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "12:00",
-     "serie_id": "511-10763-1",
-     "serie": "P12 lag Kvalgrupp 1 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 2",
-     "hemma": "Mariedals IK",
-     "borta": "Jämjö BTK",
-     "hemma_klubb": "Mariedals Idrottsklubb",
-     "borta_klubb": "Jämjö Bordtennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "Eslövs AI Bordtennisklubb",
-     "arrangorer": [
-      "Eslövs AI Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "15:00",
-     "serie_id": "511-10763-0",
-     "serie": "P12 lag Kvalgrupp 1 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 3",
-     "hemma": "Eslövs AI BTK",
-     "borta": "Halmstad BTK",
-     "hemma_klubb": "Eslövs AI Bordtennisklubb",
-     "borta_klubb": "Halmstad Bordtennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "Eslövs AI Bordtennisklubb",
-     "arrangorer": [
-      "Eslövs AI Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7"
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "15:00",
-     "serie_id": "511-10763-1",
-     "serie": "P12 lag Kvalgrupp 1 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 3",
-     "hemma": "BTK Frej",
-     "borta": "Mariedals IK",
-     "hemma_klubb": "Bordtennisklubben Frej",
-     "borta_klubb": "Mariedals Idrottsklubb",
-     "plats": "Hall 1",
-     "arrangor": "Eslövs AI Bordtennisklubb",
-     "arrangorer": [
-      "Eslövs AI Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-16",
    "platser": [
@@ -2122,21 +1989,21 @@
      "placering": 1,
      "lag": "Eslövs AI BTK",
      "klubb": "Eslövs AI Bordtennisklubb",
-     "spelade": 1,
-     "vunna": 1,
+     "spelade": 2,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 2,
+     "matchpoang": 4,
      "setdiff": "99–0"
     },
     {
      "placering": 2,
      "lag": "Halmstad BTK",
      "klubb": "Halmstad Bordtennisklubb",
-     "spelade": 1,
+     "spelade": 2,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 2,
      "setdiff": "99–0"
     },
@@ -2154,36 +2021,14 @@
    ]
   },
   {
-   "serie_id": "511-10779-0",
-   "serie": "P16 lag Kvalgrupp 2",
+   "serie_id": "511-10764-0",
+   "serie": "P12 lag Kvalgrupp 1 (2) Knockout",
    "evenemang": "Lag-SM 2027 kvalspel",
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2031/2/7/7",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
    "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "BTK Linné",
-     "klubb": "Bordtennisklubben Linné",
-     "spelade": 1,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 2,
-     "lag": "Mariedals IK",
-     "klubb": "Mariedals Idrottsklubb",
-     "spelade": 1,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 2,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
      "lag": "Eslövs AI BTK",
      "klubb": "Eslövs AI Bordtennisklubb",
      "spelade": 1,
@@ -2194,13 +2039,66 @@
      "setdiff": "0–0"
     },
     {
+     "placering": 2,
+     "lag": "BTK Frej",
+     "klubb": "Bordtennisklubben Frej",
+     "spelade": 1,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    }
+   ]
+  },
+  {
+   "serie_id": "511-10779-0",
+   "serie": "P16 lag Kvalgrupp 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2031/2/7/7",
+   "startad": true,
+   "rader": [
+    {
+     "placering": 1,
+     "lag": "Mariedals IK",
+     "klubb": "Mariedals Idrottsklubb",
+     "spelade": 3,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 6,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "BTK Linné",
+     "klubb": "Bordtennisklubben Linné",
+     "spelade": 3,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Eslövs AI BTK",
+     "klubb": "Eslövs AI Bordtennisklubb",
+     "spelade": 3,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
      "placering": 4,
      "lag": "IFK Lund Bordtennis",
      "klubb": "IFK Lund Bordtennis",
-     "spelade": 1,
+     "spelade": 3,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 1,
+     "forlorade": 3,
      "matchpoang": 0,
      "setdiff": "0–0"
     }

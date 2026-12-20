@@ -4,7 +4,7 @@
   "namn": "Haga Fotbollsförening"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-20T09:56:17Z",
  "lag": [
   {
    "namn": "Haga FF",
@@ -24,42 +24,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "10:00",
-   "serie_id": "467-6786-0",
-   "serie": "Division 4",
-   "evenemang": "Östergötlands BTF 2026/2027",
-   "omgang": "Round 8",
-   "hemma": "IF Norcopensarna: C1",
-   "borta": "Haga FF",
-   "hemma_klubb": "Idrottsföreningen Norcopensarna",
-   "borta_klubb": "Haga Fotbollsförening",
-   "plats": "Yasaka Arena",
-   "arrangor": "Linköpings Pingisklubb",
-   "arrangorer": [
-    "Linköpings Pingisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1059/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "14:00",
-   "serie_id": "467-6786-0",
-   "serie": "Division 4",
-   "evenemang": "Östergötlands BTF 2026/2027",
-   "omgang": "Round 9",
-   "hemma": "Västers BTK: D",
-   "borta": "Haga FF",
-   "hemma_klubb": "Västers Bordtennisklubb",
-   "borta_klubb": "Haga Fotbollsförening",
-   "plats": "Yasaka Arena",
-   "arrangor": "Linköpings Pingisklubb",
-   "arrangorer": [
-    "Linköpings Pingisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1059/2/7/7"
-  },
   {
    "datum": "2027-01-30",
    "tid": "10:00",
@@ -373,6 +337,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1059/2/7/7",
    "hemma_poang": 1,
    "borta_poang": 1
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "10:00",
+   "serie_id": "467-6786-0",
+   "serie": "Division 4",
+   "evenemang": "Östergötlands BTF 2026/2027",
+   "omgang": "Round 8",
+   "hemma": "IF Norcopensarna: C1",
+   "borta": "Haga FF",
+   "hemma_klubb": "Idrottsföreningen Norcopensarna",
+   "borta_klubb": "Haga Fotbollsförening",
+   "plats": "Yasaka Arena",
+   "arrangor": "Linköpings Pingisklubb",
+   "arrangorer": [
+    "Linköpings Pingisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1059/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "14:00",
+   "serie_id": "467-6786-0",
+   "serie": "Division 4",
+   "evenemang": "Östergötlands BTF 2026/2027",
+   "omgang": "Round 9",
+   "hemma": "Västers BTK: D",
+   "borta": "Haga FF",
+   "hemma_klubb": "Västers Bordtennisklubb",
+   "borta_klubb": "Haga Fotbollsförening",
+   "plats": "Yasaka Arena",
+   "arrangor": "Linköpings Pingisklubb",
+   "arrangorer": [
+    "Linköpings Pingisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/467/1059/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [],
@@ -397,13 +401,13 @@
     },
     {
      "placering": 2,
-     "lag": "Linköpings PK: D1",
-     "klubb": "Linköpings Pingisklubb",
+     "lag": "IF Norcopensarna: C2",
+     "klubb": "Idrottsföreningen Norcopensarna",
      "spelade": 7,
-     "vunna": 5,
+     "vunna": 4,
      "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 11,
+     "forlorade": 3,
+     "matchpoang": 9,
      "setdiff": "0–0"
     },
     {
@@ -419,13 +423,13 @@
     },
     {
      "placering": 4,
-     "lag": "IF Norcopensarna: C2",
-     "klubb": "Idrottsföreningen Norcopensarna",
+     "lag": "Linköpings PK: D1",
+     "klubb": "Linköpings Pingisklubb",
      "spelade": 7,
-     "vunna": 4,
+     "vunna": 5,
      "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 9,
+     "forlorade": 2,
+     "matchpoang": 11,
      "setdiff": "0–0"
     },
     {
@@ -452,17 +456,6 @@
     },
     {
      "placering": 7,
-     "lag": "Haga FF",
-     "klubb": "Haga Fotbollsförening",
-     "spelade": 7,
-     "vunna": 1,
-     "oavgjorda": 0,
-     "forlorade": 6,
-     "matchpoang": 3,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 8,
      "lag": "Linköpings PK: D2",
      "klubb": "Linköpings Pingisklubb",
      "spelade": 7,
@@ -470,6 +463,17 @@
      "oavgjorda": 0,
      "forlorade": 7,
      "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 8,
+     "lag": "Haga FF",
+     "klubb": "Haga Fotbollsförening",
+     "spelade": 7,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 6,
+     "matchpoang": 3,
      "setdiff": "0–0"
     }
    ]

@@ -4,7 +4,7 @@
   "namn": "IFK Österåkers Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-19T09:50:16Z",
+ "uppdaterad": "2026-12-20T09:56:17Z",
  "lag": [
   {
    "namn": "IFK Österåkers BTK",
@@ -34,6 +34,14 @@
    "namn": "IFK Österåkers BTK",
    "serie": {
     "namn": "P14 lag Kvalgrupp 4 (1)"
+   },
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com"
+  },
+  {
+   "namn": "IFK Österåkers BTK",
+   "serie": {
+    "namn": "P14 lag Kvalgrupp 4 (2) Knockout"
    },
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
@@ -200,78 +208,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "09:00",
-   "serie_id": "511-10769-1",
-   "serie": "P12 lag Kvalgrupp 3 (1) Group 2",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 1",
-   "hemma": "Hammarby IF BTF: 1",
-   "borta": "IFK Österåkers BTK",
-   "hemma_klubb": "Hammarby IF Bordtennisförening",
-   "borta_klubb": "IFK Österåkers Bordtennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "IFK Täby Bordtennisklubb",
-   "arrangorer": [
-    "IFK Täby Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2024/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "12:00",
-   "serie_id": "511-10776-0",
-   "serie": "P14 lag Kvalgrupp 4 (1)",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 2",
-   "hemma": "IFK Österåkers BTK",
-   "borta": "Hammarby IF BTF: 3",
-   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
-   "borta_klubb": "Hammarby IF Bordtennisförening",
-   "plats": "Hall 1",
-   "arrangor": "IFK Österåkers Bordtennisklubb",
-   "arrangorer": [
-    "IFK Österåkers Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "15:00",
-   "serie_id": "511-10776-0",
-   "serie": "P14 lag Kvalgrupp 4 (1)",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 3",
-   "hemma": "Ängby SK: 2",
-   "borta": "IFK Österåkers BTK",
-   "hemma_klubb": "Ängby Sportklubb",
-   "borta_klubb": "IFK Österåkers Bordtennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "IFK Österåkers Bordtennisklubb",
-   "arrangorer": [
-    "IFK Österåkers Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
-  },
-  {
-   "datum": "2026-12-19",
-   "tid": "15:00",
-   "serie_id": "511-10769-1",
-   "serie": "P12 lag Kvalgrupp 3 (1) Group 2",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 3",
-   "hemma": "IFK Österåkers BTK",
-   "borta": "IF Norcopensarna",
-   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
-   "borta_klubb": "Idrottsföreningen Norcopensarna",
-   "plats": "Hall 1",
-   "arrangor": "IFK Täby Bordtennisklubb",
-   "arrangorer": [
-    "IFK Täby Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2024/2/7/7"
-  },
   {
    "datum": "2027-01-11",
    "tid": "12:30",
@@ -2823,6 +2759,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1300/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 1
+  },
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "511-10777-0",
+   "serie": "P14 lag Kvalgrupp 4 (2) Knockout",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Final",
+   "hemma": "IFK Österåkers BTK",
+   "borta": "KFUM Stocksund IA",
+   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
+   "borta_klubb": "KFUM Stocksund IA",
+   "plats": null,
+   "arrangor": "IFK Österåkers Bordtennisklubb",
+   "arrangorer": [
+    "IFK Österåkers Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   },
   {
    "datum": "2026-09-19",
@@ -5545,6 +5501,86 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-19",
+   "tid": "09:00",
+   "serie_id": "511-10769-1",
+   "serie": "P12 lag Kvalgrupp 3 (1) Group 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 1",
+   "hemma": "Hammarby IF BTF: 1",
+   "borta": "IFK Österåkers BTK",
+   "hemma_klubb": "Hammarby IF Bordtennisförening",
+   "borta_klubb": "IFK Österåkers Bordtennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "IFK Täby Bordtennisklubb",
+   "arrangorer": [
+    "IFK Täby Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2024/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "12:00",
+   "serie_id": "511-10776-0",
+   "serie": "P14 lag Kvalgrupp 4 (1)",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 2",
+   "hemma": "IFK Österåkers BTK",
+   "borta": "Hammarby IF BTF: 3",
+   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
+   "borta_klubb": "Hammarby IF Bordtennisförening",
+   "plats": "Hall 1",
+   "arrangor": "IFK Österåkers Bordtennisklubb",
+   "arrangorer": [
+    "IFK Österåkers Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "15:00",
+   "serie_id": "511-10776-0",
+   "serie": "P14 lag Kvalgrupp 4 (1)",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 3",
+   "hemma": "Ängby SK: 2",
+   "borta": "IFK Österåkers BTK",
+   "hemma_klubb": "Ängby Sportklubb",
+   "borta_klubb": "IFK Österåkers Bordtennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "IFK Österåkers Bordtennisklubb",
+   "arrangorer": [
+    "IFK Österåkers Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "15:00",
+   "serie_id": "511-10769-1",
+   "serie": "P12 lag Kvalgrupp 3 (1) Group 2",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 3",
+   "hemma": "IFK Österåkers BTK",
+   "borta": "IF Norcopensarna",
+   "hemma_klubb": "IFK Österåkers Bordtennisklubb",
+   "borta_klubb": "Idrottsföreningen Norcopensarna",
+   "plats": "Hall 1",
+   "arrangor": "IFK Täby Bordtennisklubb",
+   "arrangorer": [
+    "IFK Täby Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2024/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
    "datum": "2027-01-16",
    "tid": "15:00",
    "serie_id": "417-5815-0",
@@ -5586,131 +5622,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-19",
-   "platser": [
-    "Hall 1"
-   ],
-   "serier": [
-    "P14 lag Kvalgrupp 4 (1)",
-    "P14 lag Kvalgrupp 4 (1) Group 2"
-   ],
-   "antal": 6,
-   "matcher": [
-    {
-     "datum": "2026-12-19",
-     "tid": "09:00",
-     "serie_id": "511-10776-0",
-     "serie": "P14 lag Kvalgrupp 4 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 1",
-     "hemma": "Hammarby IF BTF: 3",
-     "borta": "Ängby SK: 2",
-     "hemma_klubb": "Hammarby IF Bordtennisförening",
-     "borta_klubb": "Ängby Sportklubb",
-     "plats": "Hall 1",
-     "arrangor": "IFK Österåkers Bordtennisklubb",
-     "arrangorer": [
-      "IFK Österåkers Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "09:00",
-     "serie_id": "511-10776-1",
-     "serie": "P14 lag Kvalgrupp 4 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 1",
-     "hemma": "KFUM Stocksund IA",
-     "borta": "Hammarby IF BTF: 2",
-     "hemma_klubb": "KFUM Stocksund IA",
-     "borta_klubb": "Hammarby IF Bordtennisförening",
-     "plats": "Hall 1",
-     "arrangor": "IFK Österåkers Bordtennisklubb",
-     "arrangorer": [
-      "IFK Österåkers Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "12:00",
-     "serie_id": "511-10776-0",
-     "serie": "P14 lag Kvalgrupp 4 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 2",
-     "hemma": "IFK Österåkers BTK",
-     "borta": "Hammarby IF BTF: 3",
-     "hemma_klubb": "IFK Österåkers Bordtennisklubb",
-     "borta_klubb": "Hammarby IF Bordtennisförening",
-     "plats": "Hall 1",
-     "arrangor": "IFK Österåkers Bordtennisklubb",
-     "arrangorer": [
-      "IFK Österåkers Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "12:00",
-     "serie_id": "511-10776-1",
-     "serie": "P14 lag Kvalgrupp 4 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 2",
-     "hemma": "Norrtulls SK: 2",
-     "borta": "KFUM Stocksund IA",
-     "hemma_klubb": "Norrtulls Sportklubb",
-     "borta_klubb": "KFUM Stocksund IA",
-     "plats": "Hall 1",
-     "arrangor": "IFK Österåkers Bordtennisklubb",
-     "arrangorer": [
-      "IFK Österåkers Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "15:00",
-     "serie_id": "511-10776-0",
-     "serie": "P14 lag Kvalgrupp 4 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 3",
-     "hemma": "Ängby SK: 2",
-     "borta": "IFK Österåkers BTK",
-     "hemma_klubb": "Ängby Sportklubb",
-     "borta_klubb": "IFK Österåkers Bordtennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "IFK Österåkers Bordtennisklubb",
-     "arrangorer": [
-      "IFK Österåkers Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "15:00",
-     "serie_id": "511-10776-1",
-     "serie": "P14 lag Kvalgrupp 4 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 3",
-     "hemma": "Hammarby IF BTF: 2",
-     "borta": "Norrtulls SK: 2",
-     "hemma_klubb": "Hammarby IF Bordtennisförening",
-     "borta_klubb": "Norrtulls Sportklubb",
-     "plats": "Hall 1",
-     "arrangor": "IFK Österåkers Bordtennisklubb",
-     "arrangorer": [
-      "IFK Österåkers Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-12",
    "platser": [
@@ -7307,38 +7218,38 @@
    "serie": "P12 lag Kvalgrupp 3 (1) Group 2",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2024/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
      "lag": "Hammarby IF BTF: 1",
      "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 2,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
      "lag": "IF Norcopensarna",
      "klubb": "Idrottsföreningen Norcopensarna",
-     "spelade": 0,
-     "vunna": 0,
+     "spelade": 2,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
      "lag": "IFK Österåkers BTK",
      "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 0,
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 2,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
@@ -7353,8 +7264,50 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "IFK Österåkers BTK",
+     "klubb": "IFK Österåkers Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Ängby SK: 2",
      "klubb": "Ängby Sportklubb",
+     "spelade": 2,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 3,
+     "lag": "Hammarby IF BTF: 3",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 2,
+     "vunna": 0,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 0,
+     "setdiff": "0–0"
+    }
+   ]
+  },
+  {
+   "serie_id": "511-10777-0",
+   "serie": "P14 lag Kvalgrupp 4 (2) Knockout",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2029/2/7/7",
+   "startad": true,
+   "rader": [
+    {
+     "placering": 1,
+     "lag": "IFK Österåkers BTK",
+     "klubb": "IFK Österåkers Bordtennisklubb",
      "spelade": 1,
      "vunna": 1,
      "oavgjorda": 0,
@@ -7364,19 +7317,8 @@
     },
     {
      "placering": 2,
-     "lag": "IFK Österåkers BTK",
-     "klubb": "IFK Österåkers Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
-     "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Hammarby IF BTF: 3",
-     "klubb": "Hammarby IF Bordtennisförening",
+     "lag": "KFUM Stocksund IA",
+     "klubb": "KFUM Stocksund IA",
      "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
@@ -9108,6 +9050,17 @@
     },
     {
      "placering": 5,
+     "lag": "Hammarby IF BTF ",
+     "klubb": "Hammarby IF Bordtennisförening",
+     "spelade": 7,
+     "vunna": 3,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 7,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 6,
      "lag": "Norrtulls SK B",
      "klubb": "Norrtulls Sportklubb",
      "spelade": 7,
@@ -9118,25 +9071,14 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 6,
-     "lag": "Hammarby IF BTF ",
-     "klubb": "Hammarby IF Bordtennisförening",
-     "spelade": 6,
-     "vunna": 3,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
      "placering": 7,
      "lag": "Spårvägens BTK B",
      "klubb": "Spårvägens Bordtennisklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 2,
      "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 4,
+     "forlorade": 5,
+     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {

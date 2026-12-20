@@ -4,7 +4,7 @@
   "namn": "KFUM Jönköping"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-19T09:50:16Z",
+ "uppdaterad": "2026-12-20T09:56:17Z",
  "lag": [
   {
    "namn": " KFUM Jönköping IA G",
@@ -18,6 +18,14 @@
    "namn": "KFUM Jönköping",
    "serie": {
     "namn": "P12 lag Kvalgrupp 2 (1)"
+   },
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com"
+  },
+  {
+   "namn": "KFUM Jönköping",
+   "serie": {
+    "namn": "P12 lag Kvalgrupp 2 (2) Knockout"
    },
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
@@ -144,24 +152,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-19",
-   "tid": "15:00",
-   "serie_id": "511-10767-0",
-   "serie": "P12 lag Kvalgrupp 2 (1)",
-   "evenemang": "Lag-SM 2027 kvalspel",
-   "omgang": "Round 3",
-   "hemma": "KFUM Jönköping",
-   "borta": "Sjömarkens BTK",
-   "hemma_klubb": "KFUM Jönköping",
-   "borta_klubb": "Sjömarkens Bordtennisklubb",
-   "plats": "Hall 1",
-   "arrangor": "KFUM Jönköping",
-   "arrangorer": [
-    "KFUM Jönköping"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
-  },
   {
    "datum": "2027-01-11",
    "tid": "13:00",
@@ -1496,6 +1486,26 @@
   }
  ],
  "resultat": [
+  {
+   "datum": "",
+   "tid": "",
+   "serie_id": "511-11675-0",
+   "serie": "P12 lag Kvalgrupp 2 (2) Knockout",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Final",
+   "hemma": "KFUM Jönköping",
+   "borta": "Ulricehamns IF",
+   "hemma_klubb": "KFUM Jönköping",
+   "borta_klubb": "Ulricehamns Idrottsförening",
+   "plats": null,
+   "arrangor": "KFUM Jönköping",
+   "arrangorer": [
+    "KFUM Jönköping"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
   {
    "datum": "2026-09-19",
    "tid": "10:00",
@@ -3358,6 +3368,26 @@
    "borta_poang": 0
   },
   {
+   "datum": "2026-12-19",
+   "tid": "15:00",
+   "serie_id": "511-10767-0",
+   "serie": "P12 lag Kvalgrupp 2 (1)",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 3",
+   "hemma": "KFUM Jönköping",
+   "borta": "Sjömarkens BTK",
+   "hemma_klubb": "KFUM Jönköping",
+   "borta_klubb": "Sjömarkens Bordtennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "KFUM Jönköping",
+   "arrangorer": [
+    "KFUM Jönköping"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
    "datum": "2027-01-17",
    "tid": "13:00",
    "serie_id": "372-6760-0",
@@ -3399,131 +3429,6 @@
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-19",
-   "platser": [
-    "Hall 1"
-   ],
-   "serier": [
-    "P12 lag Kvalgrupp 2 (1)",
-    "P12 lag Kvalgrupp 2 (1) Group 2"
-   ],
-   "antal": 6,
-   "matcher": [
-    {
-     "datum": "2026-12-19",
-     "tid": "09:00",
-     "serie_id": "511-10767-0",
-     "serie": "P12 lag Kvalgrupp 2 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 1",
-     "hemma": "IFK Falköping BTK",
-     "borta": "KFUM Jönköping",
-     "hemma_klubb": "IFK Falköping Bordtennisklubb",
-     "borta_klubb": "KFUM Jönköping",
-     "plats": "Hall 1",
-     "arrangor": "KFUM Jönköping",
-     "arrangorer": [
-      "KFUM Jönköping"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
-     "hemma_poang": 2,
-     "borta_poang": 0
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "09:00",
-     "serie_id": "511-10767-1",
-     "serie": "P12 lag Kvalgrupp 2 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 1",
-     "hemma": "Västers BTK",
-     "borta": "Ulricehamns IF",
-     "hemma_klubb": "Västers Bordtennisklubb",
-     "borta_klubb": "Ulricehamns Idrottsförening",
-     "plats": "Hall 1",
-     "arrangor": "KFUM Jönköping",
-     "arrangorer": [
-      "KFUM Jönköping"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
-     "hemma_poang": 0,
-     "borta_poang": 2
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "12:00",
-     "serie_id": "511-10767-0",
-     "serie": "P12 lag Kvalgrupp 2 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 2",
-     "hemma": "Sjömarkens BTK",
-     "borta": "IFK Falköping BTK",
-     "hemma_klubb": "Sjömarkens Bordtennisklubb",
-     "borta_klubb": "IFK Falköping Bordtennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "KFUM Jönköping",
-     "arrangorer": [
-      "KFUM Jönköping"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "12:00",
-     "serie_id": "511-10767-1",
-     "serie": "P12 lag Kvalgrupp 2 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 2",
-     "hemma": "Linköpings PK",
-     "borta": "Västers BTK",
-     "hemma_klubb": "Linköpings Pingisklubb",
-     "borta_klubb": "Västers Bordtennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "KFUM Jönköping",
-     "arrangorer": [
-      "KFUM Jönköping"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "15:00",
-     "serie_id": "511-10767-0",
-     "serie": "P12 lag Kvalgrupp 2 (1)",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 3",
-     "hemma": "KFUM Jönköping",
-     "borta": "Sjömarkens BTK",
-     "hemma_klubb": "KFUM Jönköping",
-     "borta_klubb": "Sjömarkens Bordtennisklubb",
-     "plats": "Hall 1",
-     "arrangor": "KFUM Jönköping",
-     "arrangorer": [
-      "KFUM Jönköping"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
-    },
-    {
-     "datum": "2026-12-19",
-     "tid": "15:00",
-     "serie_id": "511-10767-1",
-     "serie": "P12 lag Kvalgrupp 2 (1) Group 2",
-     "evenemang": "Lag-SM 2027 kvalspel",
-     "omgang": "Round 3",
-     "hemma": "Ulricehamns IF",
-     "borta": "Linköpings PK",
-     "hemma_klubb": "Ulricehamns Idrottsförening",
-     "borta_klubb": "Linköpings Pingisklubb",
-     "plats": "Hall 1",
-     "arrangor": "KFUM Jönköping",
-     "arrangorer": [
-      "KFUM Jönköping"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-17",
    "platser": [
@@ -4755,35 +4660,66 @@
    "rader": [
     {
      "placering": 1,
-     "lag": "IFK Falköping BTK",
-     "klubb": "IFK Falköping Bordtennisklubb",
-     "spelade": 1,
+     "lag": "KFUM Jönköping",
+     "klubb": "KFUM Jönköping",
+     "spelade": 2,
      "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 1,
      "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Sjömarkens BTK",
-     "klubb": "Sjömarkens Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "IFK Falköping BTK",
+     "klubb": "IFK Falköping Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "KFUM Jönköping",
-     "klubb": "KFUM Jönköping",
+     "lag": "Sjömarkens BTK",
+     "klubb": "Sjömarkens Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
+     "setdiff": "0–0"
+    }
+   ]
+  },
+  {
+   "serie_id": "511-11675-0",
+   "serie": "P12 lag Kvalgrupp 2 (2) Knockout",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2023/2/7/7",
+   "startad": true,
+   "rader": [
+    {
+     "placering": 1,
+     "lag": "Ulricehamns IF",
+     "klubb": "Ulricehamns Idrottsförening",
      "spelade": 1,
      "vunna": 0,
      "oavgjorda": 0,
      "forlorade": 1,
      "matchpoang": 0,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
+     "lag": "KFUM Jönköping",
+     "klubb": "KFUM Jönköping",
+     "spelade": 1,
+     "vunna": 1,
+     "oavgjorda": 0,
+     "forlorade": 0,
+     "matchpoang": 2,
      "setdiff": "0–0"
     }
    ]
