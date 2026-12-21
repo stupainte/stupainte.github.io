@@ -4,7 +4,7 @@
   "namn": "Listerby Idrottsklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-16T00:03:20Z",
+ "uppdaterad": "2026-12-21T11:26:33Z",
  "lag": [
   {
    "namn": "Listerby IK",
@@ -64,24 +64,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2026-12-20",
-   "tid": "11:00",
-   "serie_id": "372-6762-0",
-   "serie": "DIV 4 SÖDRA",
-   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-   "omgang": "Round 7",
-   "hemma": "Listerby IK B",
-   "borta": "Dänningelanda BTK C",
-   "hemma_klubb": "Listerby Idrottsklubb",
-   "borta_klubb": "Dänningelanda Bordtennisklubb",
-   "plats": "Listerby BT-hallen",
-   "arrangor": "Listerby Idrottsklubb",
-   "arrangorer": [
-    "Listerby Idrottsklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1104/2/7/7"
-  },
   {
    "datum": "2027-01-16",
    "tid": "11:00",
@@ -1529,39 +1511,29 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1177/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-20",
+   "tid": "11:00",
+   "serie_id": "372-6762-0",
+   "serie": "DIV 4 SÖDRA",
+   "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Listerby IK B",
+   "borta": "Dänningelanda BTK C",
+   "hemma_klubb": "Listerby Idrottsklubb",
+   "borta_klubb": "Dänningelanda Bordtennisklubb",
+   "plats": "Listerby BT-hallen",
+   "arrangor": "Listerby Idrottsklubb",
+   "arrangorer": [
+    "Listerby Idrottsklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1104/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
-  {
-   "datum": "2026-12-20",
-   "platser": [
-    "Listerby BT-hallen"
-   ],
-   "serier": [
-    "DIV 4 SÖDRA"
-   ],
-   "antal": 1,
-   "matcher": [
-    {
-     "datum": "2026-12-20",
-     "tid": "11:00",
-     "serie_id": "372-6762-0",
-     "serie": "DIV 4 SÖDRA",
-     "evenemang": "SYDÖSTRA GÖTALANDS BTF 26/27",
-     "omgang": "Round 7",
-     "hemma": "Listerby IK B",
-     "borta": "Dänningelanda BTK C",
-     "hemma_klubb": "Listerby Idrottsklubb",
-     "borta_klubb": "Dänningelanda Bordtennisklubb",
-     "plats": "Listerby BT-hallen",
-     "arrangor": "Listerby Idrottsklubb",
-     "arrangorer": [
-      "Listerby Idrottsklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/372/1104/2/7/7"
-    }
-   ]
-  },
   {
    "datum": "2027-01-16",
    "platser": [
@@ -2129,11 +2101,11 @@
      "placering": 2,
      "lag": "Dänningelanda BTK C",
      "klubb": "Dänningelanda Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 5,
+     "spelade": 7,
+     "vunna": 6,
      "oavgjorda": 0,
      "forlorade": 1,
-     "matchpoang": 10,
+     "matchpoang": 12,
      "setdiff": "0–0"
     },
     {
@@ -2162,10 +2134,10 @@
      "placering": 5,
      "lag": "Listerby IK B",
      "klubb": "Listerby Idrottsklubb",
-     "spelade": 6,
+     "spelade": 7,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 3,
+     "forlorade": 4,
      "matchpoang": 6,
      "setdiff": "0–0"
     },

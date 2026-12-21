@@ -4,7 +4,7 @@
   "namn": "Tullinge Triangelpojkar Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-20T09:56:17Z",
+ "uppdaterad": "2026-12-21T11:26:33Z",
  "lag": [
   {
    "namn": "Tullinge TP BTF",
@@ -2849,6 +2849,26 @@
   {
    "datum": "2026-12-11",
    "tid": "19:00",
+   "serie_id": "464-7911-0",
+   "serie": "Div 5 Södra",
+   "evenemang": "Stockholms BTF 26/27",
+   "omgang": "Round 7",
+   "hemma": "Tyresö BTK C",
+   "borta": "Tullinge TP BTK C",
+   "hemma_klubb": "Tyresö Bordtennisklubb",
+   "borta_klubb": "Tullinge Triangelpojkar Bordtennisklubb",
+   "plats": "Arrangörs hall",
+   "arrangor": "Tyresö Bordtennisklubb",
+   "arrangorer": [
+    "Tyresö Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/464/1584/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-11",
+   "tid": "19:00",
    "serie_id": "464-7780-0",
    "serie": "Div 4 Södra",
    "evenemang": "Stockholms BTF 26/27",
@@ -4304,6 +4324,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Tyresö BTK C",
+     "klubb": "Tyresö Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 11,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Spårvägens BTK G",
      "klubb": "Spårvägens Bordtennisklubb",
      "spelade": 6,
@@ -4314,20 +4345,9 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
+     "placering": 3,
      "lag": "Ingarö IF B",
      "klubb": "Ingarö Idrottsförening",
-     "spelade": 6,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Tyresö BTK C",
-     "klubb": "Tyresö Bordtennisklubb",
      "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
@@ -4359,23 +4379,23 @@
     },
     {
      "placering": 6,
-     "lag": "Tullinge TP BTK C",
-     "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
      "lag": "Jarlabergs BTK",
      "klubb": "Jarlabergs Bordtennisklubb",
      "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 6,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
+     "lag": "Tullinge TP BTK C",
+     "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "0–0"
     },

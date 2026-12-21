@@ -4,7 +4,7 @@
   "namn": "Spårvägens Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-20T09:56:17Z",
+ "uppdaterad": "2026-12-21T11:26:33Z",
  "lag": [
   {
    "namn": "Smashing Pumpkins",
@@ -825,6 +825,24 @@
   },
   {
    "datum": "2027-01-17",
+   "tid": "10:00",
+   "serie_id": "417-5766-0",
+   "serie": "Div 3 ÖSNÖ",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 9",
+   "hemma": "Sunnersta AIF: A1",
+   "borta": "Spårvägens BTK: D3",
+   "hemma_klubb": "Sunnersta Allmänna IF",
+   "borta_klubb": "Spårvägens Bordtennisklubb",
+   "plats": "A-hallen",
+   "arrangor": "Hammarby IF Bordtennisförening",
+   "arrangorer": [
+    "Hammarby IF Bordtennisförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1165/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
    "tid": "11:00",
    "serie_id": "417-5743-0",
    "serie": "Div 1 Ö Herr",
@@ -840,24 +858,6 @@
     "Linköpings Pingisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1146/2/7/7"
-  },
-  {
-   "datum": "2027-01-17",
-   "tid": "11:00",
-   "serie_id": "417-5766-0",
-   "serie": "Div 3 ÖSNÖ",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 9",
-   "hemma": "Sunnersta AIF: A1",
-   "borta": "Spårvägens BTK: D3",
-   "hemma_klubb": "Sunnersta Allmänna IF",
-   "borta_klubb": "Spårvägens Bordtennisklubb",
-   "plats": "A-hallen",
-   "arrangor": "Hammarby IF Bordtennisförening",
-   "arrangorer": [
-    "Hammarby IF Bordtennisförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1165/2/7/7"
   },
   {
    "datum": "2027-01-17",
@@ -933,6 +933,24 @@
   },
   {
    "datum": "2027-01-17",
+   "tid": "14:00",
+   "serie_id": "417-5766-0",
+   "serie": "Div 3 ÖSNÖ",
+   "evenemang": "Nationellt seriespel 2026-2027",
+   "omgang": "Round 10",
+   "hemma": "Spårvägens BTK: D3",
+   "borta": "Tibble-Kungsängens BTK: B",
+   "hemma_klubb": "Spårvägens Bordtennisklubb",
+   "borta_klubb": "Tibble-Kungsängen Bordtennisklubb",
+   "plats": "A-hallen",
+   "arrangor": "Hammarby IF Bordtennisförening",
+   "arrangorer": [
+    "Hammarby IF Bordtennisförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1165/2/7/7"
+  },
+  {
+   "datum": "2027-01-17",
    "tid": "15:00",
    "serie_id": "417-5743-0",
    "serie": "Div 1 Ö Herr",
@@ -948,24 +966,6 @@
     "Linköpings Pingisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1146/2/7/7"
-  },
-  {
-   "datum": "2027-01-17",
-   "tid": "15:00",
-   "serie_id": "417-5766-0",
-   "serie": "Div 3 ÖSNÖ",
-   "evenemang": "Nationellt seriespel 2026-2027",
-   "omgang": "Round 10",
-   "hemma": "Spårvägens BTK: D3",
-   "borta": "Tibble-Kungsängens BTK: B",
-   "hemma_klubb": "Spårvägens Bordtennisklubb",
-   "borta_klubb": "Tibble-Kungsängen Bordtennisklubb",
-   "plats": "A-hallen",
-   "arrangor": "Hammarby IF Bordtennisförening",
-   "arrangorer": [
-    "Hammarby IF Bordtennisförening"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1165/2/7/7"
   },
   {
    "datum": "2027-01-17",
@@ -12177,6 +12177,17 @@
    "rader": [
     {
      "placering": 1,
+     "lag": "Tyresö BTK C",
+     "klubb": "Tyresö Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 5,
+     "oavgjorda": 0,
+     "forlorade": 2,
+     "matchpoang": 11,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 2,
      "lag": "Spårvägens BTK G",
      "klubb": "Spårvägens Bordtennisklubb",
      "spelade": 6,
@@ -12187,20 +12198,9 @@
      "setdiff": "0–0"
     },
     {
-     "placering": 2,
+     "placering": 3,
      "lag": "Ingarö IF B",
      "klubb": "Ingarö Idrottsförening",
-     "spelade": 6,
-     "vunna": 4,
-     "oavgjorda": 0,
-     "forlorade": 2,
-     "matchpoang": 9,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 3,
-     "lag": "Tyresö BTK C",
-     "klubb": "Tyresö Bordtennisklubb",
      "spelade": 6,
      "vunna": 4,
      "oavgjorda": 0,
@@ -12232,23 +12232,23 @@
     },
     {
      "placering": 6,
-     "lag": "Tullinge TP BTK C",
-     "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
-     "spelade": 6,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 4,
-     "matchpoang": 4,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 7,
      "lag": "Jarlabergs BTK",
      "klubb": "Jarlabergs Bordtennisklubb",
      "spelade": 7,
      "vunna": 1,
      "oavgjorda": 0,
      "forlorade": 6,
+     "matchpoang": 4,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 7,
+     "lag": "Tullinge TP BTK C",
+     "klubb": "Tullinge Triangelpojkar Bordtennisklubb",
+     "spelade": 7,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 5,
      "matchpoang": 4,
      "setdiff": "0–0"
     },

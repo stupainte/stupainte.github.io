@@ -4,7 +4,7 @@
   "namn": "Visby IF Gute Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-20T09:56:17Z",
+ "uppdaterad": "2026-12-21T11:26:33Z",
  "lag": [
   {
    "namn": "VIF Gute BTK 1",
@@ -145,24 +145,6 @@
     "Klintehamns Idrottsklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/505/2100/2/7/7"
-  },
-  {
-   "datum": "2027-01-10",
-   "tid": "18:00",
-   "serie_id": "505-7514-0",
-   "serie": "Division 4",
-   "evenemang": "Distriktsserier Gotland",
-   "omgang": "Round 8",
-   "hemma": "VIF Gute BTK B",
-   "borta": "Visby BTK B",
-   "hemma_klubb": "Visby IF Gute Bordtennisklubb",
-   "borta_klubb": "Visby Bordtennisklubb",
-   "plats": "S:t Hans",
-   "arrangor": "Visby IF Gute Bordtennisklubb",
-   "arrangorer": [
-    "Visby IF Gute Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/505/1059/2/7/7"
   },
   {
    "datum": "2027-01-17",
@@ -1193,6 +1175,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/505/2099/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2027-01-10",
+   "tid": "18:00",
+   "serie_id": "505-7514-0",
+   "serie": "Division 4",
+   "evenemang": "Distriktsserier Gotland",
+   "omgang": "Round 8",
+   "hemma": "VIF Gute BTK B",
+   "borta": "Visby BTK B",
+   "hemma_klubb": "Visby IF Gute Bordtennisklubb",
+   "borta_klubb": "Visby Bordtennisklubb",
+   "plats": "S:t Hans",
+   "arrangor": "Visby IF Gute Bordtennisklubb",
+   "arrangorer": [
+    "Visby IF Gute Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/505/1059/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
   }
  ],
  "arrangerar": [
@@ -1272,7 +1274,9 @@
      "arrangorer": [
       "Visby IF Gute Bordtennisklubb"
      ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/505/1059/2/7/7"
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/505/1059/2/7/7",
+     "hemma_poang": 0,
+     "borta_poang": 2
     }
    ]
   },
@@ -1579,11 +1583,11 @@
      "placering": 1,
      "lag": "Visby BTK B",
      "klubb": "Visby Bordtennisklubb",
-     "spelade": 4,
-     "vunna": 4,
+     "spelade": 5,
+     "vunna": 5,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 8,
+     "matchpoang": 10,
      "setdiff": "0–0"
     },
     {
@@ -1601,10 +1605,10 @@
      "placering": 3,
      "lag": "IFK Visby B 2",
      "klubb": "IFK Visby",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 3,
      "oavgjorda": 0,
-     "forlorade": 2,
+     "forlorade": 3,
      "matchpoang": 6,
      "setdiff": "0–0"
     },

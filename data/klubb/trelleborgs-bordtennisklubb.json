@@ -4,7 +4,7 @@
   "namn": "Trelleborgs Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-20T09:56:17Z",
+ "uppdaterad": "2026-12-21T11:26:33Z",
  "lag": [
   {
    "namn": "Trelleborgs BTK",
@@ -2646,6 +2646,46 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2022/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "13:00",
+   "serie_id": "511-10784-0",
+   "serie": "HJ18 lag Kvalgrupp 3",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 2",
+   "hemma": "Trelleborgs BTK",
+   "borta": "Eslövs AI BTK: 2",
+   "hemma_klubb": "Trelleborgs Bordtennisklubb",
+   "borta_klubb": "Eslövs AI Bordtennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "Trelleborgs Bordtennisklubb",
+   "arrangorer": [
+    "Trelleborgs Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2036/2/7/7",
+   "hemma_poang": 0,
+   "borta_poang": 2
+  },
+  {
+   "datum": "2026-12-19",
+   "tid": "16:00",
+   "serie_id": "511-10784-0",
+   "serie": "HJ18 lag Kvalgrupp 3",
+   "evenemang": "Lag-SM 2027 kvalspel",
+   "omgang": "Round 3",
+   "hemma": "Lyckeby BTK",
+   "borta": "Trelleborgs BTK",
+   "hemma_klubb": "Lyckeby Bordtennisklubb",
+   "borta_klubb": "Trelleborgs Bordtennisklubb",
+   "plats": "Hall 1",
+   "arrangor": "Trelleborgs Bordtennisklubb",
+   "arrangorer": [
+    "Trelleborgs Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2036/2/7/7",
+   "hemma_poang": 2,
+   "borta_poang": 0
   }
  ],
  "arrangerar": [
@@ -3701,38 +3741,38 @@
    "serie": "HJ18 lag Kvalgrupp 3",
    "evenemang": "Lag-SM 2027 kvalspel",
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/511/2036/2/7/7",
-   "startad": false,
+   "startad": true,
    "rader": [
     {
      "placering": 1,
-     "lag": "Eslövs AI BTK: 2",
-     "klubb": "Eslövs AI Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Lyckeby BTK",
+     "klubb": "Lyckeby Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 2,
      "oavgjorda": 0,
      "forlorade": 0,
-     "matchpoang": 0,
+     "matchpoang": 4,
      "setdiff": "0–0"
     },
     {
      "placering": 2,
-     "lag": "Trelleborgs BTK",
-     "klubb": "Trelleborgs Bordtennisklubb",
-     "spelade": 0,
-     "vunna": 0,
+     "lag": "Eslövs AI BTK: 2",
+     "klubb": "Eslövs AI Bordtennisklubb",
+     "spelade": 2,
+     "vunna": 1,
      "oavgjorda": 0,
-     "forlorade": 0,
-     "matchpoang": 0,
+     "forlorade": 1,
+     "matchpoang": 2,
      "setdiff": "0–0"
     },
     {
      "placering": 3,
-     "lag": "Lyckeby BTK",
-     "klubb": "Lyckeby Bordtennisklubb",
-     "spelade": 0,
+     "lag": "Trelleborgs BTK",
+     "klubb": "Trelleborgs Bordtennisklubb",
+     "spelade": 2,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 0,
+     "forlorade": 2,
      "matchpoang": 0,
      "setdiff": "0–0"
     }
