@@ -4,7 +4,7 @@
   "namn": "Lidan Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-18T10:17:15Z",
+ "uppdaterad": "2026-12-22T11:01:27Z",
  "lag": [
   {
    "namn": "Lidan BTK",
@@ -88,24 +88,6 @@
   }
  ],
  "kommande": [
-  {
-   "datum": "2027-01-06",
-   "tid": "18:00",
-   "serie_id": "367-6440-0",
-   "serie": "4-Nordöstra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 9",
-   "hemma": "Lidan BTK",
-   "borta": "Blikstorps AIK B",
-   "hemma_klubb": "Lidan Bordtennisklubb",
-   "borta_klubb": "Blikstorps Allmänna IK",
-   "plats": "-",
-   "arrangor": "Lidan Bordtennisklubb",
-   "arrangorer": [
-    "Lidan Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
-  },
   {
    "datum": "2027-01-06",
    "tid": "19:00",
@@ -306,6 +288,24 @@
   },
   {
    "datum": "2027-01-27",
+   "tid": "19:00",
+   "serie_id": "367-7460-0",
+   "serie": "6-Mellersta",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 11",
+   "hemma": "Lidan BTK B",
+   "borta": "Alingsås PK D",
+   "hemma_klubb": "Lidan Bordtennisklubb",
+   "borta_klubb": "Alingsås Pingis Klubb",
+   "plats": "-",
+   "arrangor": "Lidan Bordtennisklubb",
+   "arrangorer": [
+    "Lidan Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1366/2/7/7"
+  },
+  {
+   "datum": "2027-01-29",
    "tid": "18:00",
    "serie_id": "367-6440-0",
    "serie": "4-Nordöstra",
@@ -323,22 +323,22 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
   },
   {
-   "datum": "2027-01-27",
-   "tid": "19:00",
-   "serie_id": "367-7460-0",
-   "serie": "6-Mellersta",
+   "datum": "2027-01-31",
+   "tid": "18:00",
+   "serie_id": "367-6440-0",
+   "serie": "4-Nordöstra",
    "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 11",
-   "hemma": "Lidan BTK B",
-   "borta": "Alingsås PK D",
+   "omgang": "Round 9",
+   "hemma": "Lidan BTK",
+   "borta": "Blikstorps AIK B",
    "hemma_klubb": "Lidan Bordtennisklubb",
-   "borta_klubb": "Alingsås Pingis Klubb",
+   "borta_klubb": "Blikstorps Allmänna IK",
    "plats": "-",
    "arrangor": "Lidan Bordtennisklubb",
    "arrangorer": [
     "Lidan Bordtennisklubb"
    ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1366/2/7/7"
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
   },
   {
    "datum": "2027-02-01",
@@ -450,24 +450,6 @@
   },
   {
    "datum": "2027-02-24",
-   "tid": "18:00",
-   "serie_id": "367-6440-0",
-   "serie": "4-Nordöstra",
-   "evenemang": "Nordvästra Götalands BTF 26/27",
-   "omgang": "Round 13",
-   "hemma": "Lidan BTK",
-   "borta": "Vedums AIS B",
-   "hemma_klubb": "Lidan Bordtennisklubb",
-   "borta_klubb": "Vedums Allmänna IS",
-   "plats": "-",
-   "arrangor": "Lidan Bordtennisklubb",
-   "arrangorer": [
-    "Lidan Bordtennisklubb"
-   ],
-   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
-  },
-  {
-   "datum": "2027-02-24",
    "tid": "19:00",
    "serie_id": "367-7460-0",
    "serie": "6-Mellersta",
@@ -483,6 +465,24 @@
     "Lidan Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1366/2/7/7"
+  },
+  {
+   "datum": "2027-02-26",
+   "tid": "18:00",
+   "serie_id": "367-6440-0",
+   "serie": "4-Nordöstra",
+   "evenemang": "Nordvästra Götalands BTF 26/27",
+   "omgang": "Round 13",
+   "hemma": "Lidan BTK",
+   "borta": "Vedums AIS B",
+   "hemma_klubb": "Lidan Bordtennisklubb",
+   "borta_klubb": "Vedums Allmänna IS",
+   "plats": "-",
+   "arrangor": "Lidan Bordtennisklubb",
+   "arrangorer": [
+    "Lidan Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
   },
   {
    "datum": "2027-03-01",
@@ -1497,30 +1497,11 @@
     "-"
    ],
    "serier": [
-    "4-Nordöstra",
     "6-Mellersta",
     "7-Nordöstra"
    ],
-   "antal": 3,
+   "antal": 2,
    "matcher": [
-    {
-     "datum": "2027-01-06",
-     "tid": "18:00",
-     "serie_id": "367-6440-0",
-     "serie": "4-Nordöstra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 9",
-     "hemma": "Lidan BTK",
-     "borta": "Blikstorps AIK B",
-     "hemma_klubb": "Lidan Bordtennisklubb",
-     "borta_klubb": "Blikstorps Allmänna IK",
-     "plats": "-",
-     "arrangor": "Lidan Bordtennisklubb",
-     "arrangorer": [
-      "Lidan Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
-    },
     {
      "datum": "2027-01-06",
      "tid": "19:00",
@@ -1769,29 +1750,10 @@
     "-"
    ],
    "serier": [
-    "4-Nordöstra",
     "6-Mellersta"
    ],
-   "antal": 2,
+   "antal": 1,
    "matcher": [
-    {
-     "datum": "2027-01-27",
-     "tid": "18:00",
-     "serie_id": "367-6440-0",
-     "serie": "4-Nordöstra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 11",
-     "hemma": "Lidan BTK",
-     "borta": "Skagersviks BTK",
-     "hemma_klubb": "Lidan Bordtennisklubb",
-     "borta_klubb": "Skagersviks Bordtennisklubb",
-     "plats": "-",
-     "arrangor": "Lidan Bordtennisklubb",
-     "arrangorer": [
-      "Lidan Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
-    },
     {
      "datum": "2027-01-27",
      "tid": "19:00",
@@ -1809,6 +1771,66 @@
       "Lidan Bordtennisklubb"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1366/2/7/7"
+    }
+   ]
+  },
+  {
+   "datum": "2027-01-29",
+   "platser": [
+    "-"
+   ],
+   "serier": [
+    "4-Nordöstra"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2027-01-29",
+     "tid": "18:00",
+     "serie_id": "367-6440-0",
+     "serie": "4-Nordöstra",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 11",
+     "hemma": "Lidan BTK",
+     "borta": "Skagersviks BTK",
+     "hemma_klubb": "Lidan Bordtennisklubb",
+     "borta_klubb": "Skagersviks Bordtennisklubb",
+     "plats": "-",
+     "arrangor": "Lidan Bordtennisklubb",
+     "arrangorer": [
+      "Lidan Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
+    }
+   ]
+  },
+  {
+   "datum": "2027-01-31",
+   "platser": [
+    "-"
+   ],
+   "serier": [
+    "4-Nordöstra"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2027-01-31",
+     "tid": "18:00",
+     "serie_id": "367-6440-0",
+     "serie": "4-Nordöstra",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 9",
+     "hemma": "Lidan BTK",
+     "borta": "Blikstorps AIK B",
+     "hemma_klubb": "Lidan Bordtennisklubb",
+     "borta_klubb": "Blikstorps Allmänna IK",
+     "plats": "-",
+     "arrangor": "Lidan Bordtennisklubb",
+     "arrangorer": [
+      "Lidan Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
     }
    ]
   },
@@ -1848,29 +1870,10 @@
     "-"
    ],
    "serier": [
-    "4-Nordöstra",
     "6-Mellersta"
    ],
-   "antal": 2,
+   "antal": 1,
    "matcher": [
-    {
-     "datum": "2027-02-24",
-     "tid": "18:00",
-     "serie_id": "367-6440-0",
-     "serie": "4-Nordöstra",
-     "evenemang": "Nordvästra Götalands BTF 26/27",
-     "omgang": "Round 13",
-     "hemma": "Lidan BTK",
-     "borta": "Vedums AIS B",
-     "hemma_klubb": "Lidan Bordtennisklubb",
-     "borta_klubb": "Vedums Allmänna IS",
-     "plats": "-",
-     "arrangor": "Lidan Bordtennisklubb",
-     "arrangorer": [
-      "Lidan Bordtennisklubb"
-     ],
-     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
-    },
     {
      "datum": "2027-02-24",
      "tid": "19:00",
@@ -1888,6 +1891,36 @@
       "Lidan Bordtennisklubb"
      ],
      "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1366/2/7/7"
+    }
+   ]
+  },
+  {
+   "datum": "2027-02-26",
+   "platser": [
+    "-"
+   ],
+   "serier": [
+    "4-Nordöstra"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2027-02-26",
+     "tid": "18:00",
+     "serie_id": "367-6440-0",
+     "serie": "4-Nordöstra",
+     "evenemang": "Nordvästra Götalands BTF 26/27",
+     "omgang": "Round 13",
+     "hemma": "Lidan BTK",
+     "borta": "Vedums AIS B",
+     "hemma_klubb": "Lidan Bordtennisklubb",
+     "borta_klubb": "Vedums Allmänna IS",
+     "plats": "-",
+     "arrangor": "Lidan Bordtennisklubb",
+     "arrangorer": [
+      "Lidan Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/367/1080/2/7/7"
     }
    ]
   }
