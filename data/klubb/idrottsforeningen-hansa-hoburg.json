@@ -4,7 +4,7 @@
   "namn": "Idrottsföreningen Hansa-Hoburg"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-21T11:26:33Z",
+ "uppdaterad": "2026-12-24T11:08:50Z",
  "lag": [
   {
    "namn": "IF Hansa-Hoburg",
@@ -225,6 +225,26 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/505/1059/2/7/7",
    "hemma_poang": 2,
    "borta_poang": 0
+  },
+  {
+   "datum": "2026-12-20",
+   "tid": "18:00",
+   "serie_id": "505-7514-0",
+   "serie": "Division 4",
+   "evenemang": "Distriktsserier Gotland",
+   "omgang": "Round 7",
+   "hemma": "IF Hansa-Hoburg",
+   "borta": "IFK Visby B 3",
+   "hemma_klubb": "Idrottsföreningen Hansa-Hoburg",
+   "borta_klubb": "IFK Visby",
+   "plats": "Hansahallen",
+   "arrangor": "Idrottsföreningen Hansa-Hoburg",
+   "arrangorer": [
+    "Idrottsföreningen Hansa-Hoburg"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/505/1059/2/7/7",
+   "hemma_poang": 1,
+   "borta_poang": 1
   }
  ],
  "arrangerar": [
@@ -351,6 +371,17 @@
     },
     {
      "placering": 3,
+     "lag": "IFK Visby B 3",
+     "klubb": "IFK Visby",
+     "spelade": 6,
+     "vunna": 2,
+     "oavgjorda": 0,
+     "forlorade": 4,
+     "matchpoang": 6,
+     "setdiff": "0–0"
+    },
+    {
+     "placering": 4,
      "lag": "IFK Visby B 2",
      "klubb": "IFK Visby",
      "spelade": 6,
@@ -358,17 +389,6 @@
      "oavgjorda": 0,
      "forlorade": 3,
      "matchpoang": 6,
-     "setdiff": "0–0"
-    },
-    {
-     "placering": 4,
-     "lag": "IFK Visby B 3",
-     "klubb": "IFK Visby",
-     "spelade": 5,
-     "vunna": 2,
-     "oavgjorda": 0,
-     "forlorade": 3,
-     "matchpoang": 5,
      "setdiff": "0–0"
     },
     {
@@ -397,11 +417,11 @@
      "placering": 7,
      "lag": "IF Hansa-Hoburg",
      "klubb": "Idrottsföreningen Hansa-Hoburg",
-     "spelade": 5,
+     "spelade": 6,
      "vunna": 0,
      "oavgjorda": 0,
-     "forlorade": 5,
-     "matchpoang": 0,
+     "forlorade": 6,
+     "matchpoang": 1,
      "setdiff": "0–0"
     }
    ]
