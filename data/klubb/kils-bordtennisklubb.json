@@ -4,7 +4,7 @@
   "namn": "Kils Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-21T11:26:33Z",
+ "uppdaterad": "2026-12-30T11:31:24Z",
  "lag": [
   {
    "namn": "Kil",
@@ -58,6 +58,24 @@
  "kommande": [
   {
    "datum": "2027-01-16",
+   "tid": "10:00",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 9",
+   "hemma": "Kil",
+   "borta": "Arvika",
+   "hemma_klubb": "Kils Bordtennisklubb",
+   "borta_klubb": "Arvika Bordtennisklubb",
+   "plats": "Kil",
+   "arrangor": "Kils Bordtennisklubb",
+   "arrangorer": [
+    "Kils Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+  },
+  {
+   "datum": "2027-01-16",
    "tid": "11:00",
    "serie_id": "417-5757-0",
    "serie": "Div 2 VSN",
@@ -73,6 +91,24 @@
     "IFK Falköping Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1157/2/7/7"
+  },
+  {
+   "datum": "2027-01-16",
+   "tid": "13:30",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 10",
+   "hemma": "Kil",
+   "borta": "Värmskog",
+   "hemma_klubb": "Kils Bordtennisklubb",
+   "borta_klubb": "Värmskogs Sportklubb",
+   "plats": "Kil",
+   "arrangor": "Kils Bordtennisklubb",
+   "arrangorer": [
+    "Kils Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
   },
   {
    "datum": "2027-01-16",
@@ -94,6 +130,24 @@
   },
   {
    "datum": "2027-02-13",
+   "tid": "10:00",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 11",
+   "hemma": "Kristinehamn",
+   "borta": "Kil",
+   "hemma_klubb": "Kristinehamns Bordtennisförening",
+   "borta_klubb": "Kils Bordtennisklubb",
+   "plats": "A-salen Karlstad",
+   "arrangor": "Carlstads Bordtennisklubb",
+   "arrangorer": [
+    "Carlstads Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+  },
+  {
+   "datum": "2027-02-13",
    "tid": "11:00",
    "serie_id": "417-5757-0",
    "serie": "Div 2 VSN",
@@ -112,6 +166,24 @@
   },
   {
    "datum": "2027-02-13",
+   "tid": "13:30",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 12",
+   "hemma": "Hööken",
+   "borta": "Kil",
+   "hemma_klubb": "Höökens Bordtennisklubb",
+   "borta_klubb": "Kils Bordtennisklubb",
+   "plats": "A-salen Karlstad",
+   "arrangor": "Carlstads Bordtennisklubb",
+   "arrangorer": [
+    "Carlstads Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+  },
+  {
+   "datum": "2027-02-13",
    "tid": "15:00",
    "serie_id": "417-5757-0",
    "serie": "Div 2 VSN",
@@ -127,6 +199,24 @@
     "Skagersviks Bordtennisklubb"
    ],
    "stupa_url": "https://sbtfeventsott.stupaevents.com/events/417/1157/2/7/7"
+  },
+  {
+   "datum": "2027-03-13",
+   "tid": "10:00",
+   "serie_id": "501-7039-0",
+   "serie": "Division 4",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 13",
+   "hemma": "Kil",
+   "borta": "Björkborn",
+   "hemma_klubb": "Kils Bordtennisklubb",
+   "borta_klubb": "Björkborns Gymnastik O IF",
+   "plats": "kristinehamn",
+   "arrangor": "Kristinehamns Bordtennisförening",
+   "arrangorer": [
+    "Kristinehamns Bordtennisförening"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
   },
   {
    "datum": "2027-03-13",
@@ -1080,7 +1170,92 @@
    "borta_poang": 0
   }
  ],
- "arrangerar": [],
+ "arrangerar": [
+  {
+   "datum": "2027-01-16",
+   "platser": [
+    "Kil"
+   ],
+   "serier": [
+    "Division 4"
+   ],
+   "antal": 4,
+   "matcher": [
+    {
+     "datum": "2027-01-16",
+     "tid": "10:00",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 9",
+     "hemma": "Kristinehamn",
+     "borta": "Värmskog",
+     "hemma_klubb": "Kristinehamns Bordtennisförening",
+     "borta_klubb": "Värmskogs Sportklubb",
+     "plats": "Kil",
+     "arrangor": "Kils Bordtennisklubb",
+     "arrangorer": [
+      "Kils Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    },
+    {
+     "datum": "2027-01-16",
+     "tid": "10:00",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 9",
+     "hemma": "Kil",
+     "borta": "Arvika",
+     "hemma_klubb": "Kils Bordtennisklubb",
+     "borta_klubb": "Arvika Bordtennisklubb",
+     "plats": "Kil",
+     "arrangor": "Kils Bordtennisklubb",
+     "arrangorer": [
+      "Kils Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    },
+    {
+     "datum": "2027-01-16",
+     "tid": "13:30",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 10",
+     "hemma": "Kil",
+     "borta": "Värmskog",
+     "hemma_klubb": "Kils Bordtennisklubb",
+     "borta_klubb": "Värmskogs Sportklubb",
+     "plats": "Kil",
+     "arrangor": "Kils Bordtennisklubb",
+     "arrangorer": [
+      "Kils Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    },
+    {
+     "datum": "2027-01-16",
+     "tid": "13:30",
+     "serie_id": "501-7039-0",
+     "serie": "Division 4",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 10",
+     "hemma": "Kristinehamn",
+     "borta": "Arvika",
+     "hemma_klubb": "Kristinehamns Bordtennisförening",
+     "borta_klubb": "Arvika Bordtennisklubb",
+     "plats": "Kil",
+     "arrangor": "Kils Bordtennisklubb",
+     "arrangorer": [
+      "Kils Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1059/2/7/7"
+    }
+   ]
+  }
+ ],
  "tabeller": [
   {
    "serie_id": "417-5757-0",

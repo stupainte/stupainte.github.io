@@ -4,7 +4,7 @@
   "namn": "Sunne Bordtennisklubb"
  },
  "sasong": "2026/2027",
- "uppdaterad": "2026-12-13T18:42:59Z",
+ "uppdaterad": "2026-12-30T11:31:24Z",
  "lag": [
   {
    "namn": "Sunne",
@@ -15,7 +15,62 @@
    "stupa_url": "https://sbtfeventsott.stupaevents.com"
   }
  ],
- "kommande": [],
+ "kommande": [
+  {
+   "datum": "2027-01-16",
+   "tid": "10:00",
+   "serie_id": "501-7281-0",
+   "serie": "Division 6",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 9",
+   "hemma": "Sunne",
+   "borta": "Munkfors",
+   "hemma_klubb": "Sunne Bordtennisklubb",
+   "borta_klubb": "Munkfors Bordtennisklubb",
+   "plats": "Sunne",
+   "arrangor": "Sunne Bordtennisklubb",
+   "arrangorer": [
+    "Sunne Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1061/2/7/7"
+  },
+  {
+   "datum": "2027-02-13",
+   "tid": "10:00",
+   "serie_id": "501-7281-0",
+   "serie": "Division 6",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 11",
+   "hemma": "Carlstad 1",
+   "borta": "Sunne",
+   "hemma_klubb": "Carlstads Bordtennisklubb",
+   "borta_klubb": "Sunne Bordtennisklubb",
+   "plats": "Munkfors",
+   "arrangor": "Munkfors Bordtennisklubb",
+   "arrangorer": [
+    "Munkfors Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1061/2/7/7"
+  },
+  {
+   "datum": "2027-02-13",
+   "tid": "13:30",
+   "serie_id": "501-7281-0",
+   "serie": "Division 6",
+   "evenemang": "Värmlands BTF",
+   "omgang": "Round 12",
+   "hemma": "Carlstad 2",
+   "borta": "Sunne",
+   "hemma_klubb": "Carlstads Bordtennisklubb",
+   "borta_klubb": "Sunne Bordtennisklubb",
+   "plats": "Munkfors",
+   "arrangor": "Munkfors Bordtennisklubb",
+   "arrangorer": [
+    "Munkfors Bordtennisklubb"
+   ],
+   "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1061/2/7/7"
+  }
+ ],
  "resultat": [
   {
    "datum": "",
@@ -178,7 +233,38 @@
    "borta_poang": 0
   }
  ],
- "arrangerar": [],
+ "arrangerar": [
+  {
+   "datum": "2027-01-16",
+   "platser": [
+    "Sunne"
+   ],
+   "serier": [
+    "Division 6"
+   ],
+   "antal": 1,
+   "matcher": [
+    {
+     "datum": "2027-01-16",
+     "tid": "10:00",
+     "serie_id": "501-7281-0",
+     "serie": "Division 6",
+     "evenemang": "Värmlands BTF",
+     "omgang": "Round 9",
+     "hemma": "Sunne",
+     "borta": "Munkfors",
+     "hemma_klubb": "Sunne Bordtennisklubb",
+     "borta_klubb": "Munkfors Bordtennisklubb",
+     "plats": "Sunne",
+     "arrangor": "Sunne Bordtennisklubb",
+     "arrangorer": [
+      "Sunne Bordtennisklubb"
+     ],
+     "stupa_url": "https://sbtfeventsott.stupaevents.com/events/501/1061/2/7/7"
+    }
+   ]
+  }
+ ],
  "tabeller": [
   {
    "serie_id": "501-7281-0",
